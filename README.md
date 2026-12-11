@@ -1,6 +1,6 @@
 # WeInterpret: Lexical Annotation and Evaluation of Embedding Coordinates
 
-Replication package for the journal manuscript by Navid Nobani, Filippo Pallucchini and Fabio Mercorio. WeInterpret leaves the supplied vectors unchanged and assigns WordNet relations to their coordinates. These labels are hypotheses about **differences between word pairs**, not established meanings of individual coordinates.
+WeInterpret leaves the supplied vectors unchanged and assigns WordNet relations to their coordinates. These labels are hypotheses about **differences between word pairs**, not established meanings of individual coordinates.
 
 The paper tests four different questions:
 
