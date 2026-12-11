@@ -1,0 +1,31 @@
+question,mapping,list,intruder
+1,peculiar_df_glove_20NG,"['clothing', 'bootleg', 'coat', 'fabric']",Bootleg
+2,peculiar_df_all-MiniLM-L12-v2_20NG,"['comet', 'extraterrestrial_object', 'penalty', 'gallbladder']",Gallbladder
+3,peculiar_df_all-distilroberta-v1_20NG,"['Entelea', 'compartment', 'location', 'cell']",Entelea
+4,peculiar_df_all-MiniLM-L6-v2_20NG,"['quantization', 'change_of_integrity', 'Mysore thorn', 'division']",Mysore thorn
+5,peculiar_df_multi-qa-mpnet-base-dot-v1_20NG,"['compensation', 'irreligiousness', 'costs', 'payment']",Irreligiousness
+6,peculiar_df_paraphrase-MiniLM-L6-v2_20NG,"['Graham', 'direction', 'orientation', 'horizontal']",Graham
+7,peculiar_df_paraphrase-MiniLM-L6-v2_20NG,"['booklet', 'screen', 'book', 'load line']",Load line
+8,peculiar_df_paraphrase-MiniLM-L6-v2_20NG,"['orbit', 'planet', 'path', 'index register']",Index register
+9,peculiar_df_all-MiniLM-L12-v2_emotion,"['cast', 'toasting', 'county', 'region']",Toasting
+10,peculiar_df_all-MiniLM-L12-v2_emotion,"['athlete', 'demand', 'basketball_player', 'contestant']",Demand
+11,peculiar_df_multi-qa-mpnet-base-dot-v1_emotion,"['bellbird', 'implementation', 'means', 'knowing']",Bellbird
+12,peculiar_df_all-mpnet-base-v2_emotion,"['garage', 'outbuilding', 'shed', 'conduct']",Conduct
+13,peculiar_df_all-distilroberta-v1_emotion,"['educator', 'chain', 'teacher', 'professional']",Chain
+14,peculiar_df_all-distilroberta-v1_emotion,"['spondylolisthesis', 'narration', 'telling', 'report']",Spondylolisthesis
+15,peculiar_df_all-distilroberta-v1_emotion,"['sorting', 'desert paintbrush', 'data_processing', 'process']",Desert paintbrush
+16,peculiar_df_all-distilroberta-v1_emotion,"['married', 'marathon', 'brackishness', 'undertaking']",Brackishness
+17,peculiar_df_all-distilroberta-v1_emotion,"['handbook', 'Ming', 'reference_book', 'guidebook']",Ming
+18,peculiar_df_fasttext_emotion,"['report', 'Menyanthes', 'sports_equipment', 'skate']",Menyanthes
+19,peculiar_df_all-MiniLM-L6-v2_emotion,"['Pahlavi', 'ill_health', 'infirmity', 'unfitness']",Pahlavi
+20,peculiar_df_all-MiniLM-L6-v2_emotion,"['mother', 'progesterone', 'mommy', 'Blaia Zimondal']",Blaia Zimondal
+21,peculiar_df_all-MiniLM-L6-v2_emotion,"['melancholy', 'anxiety', 'extravagance', 'psychological_state']",Extravagance
+22,peculiar_df_all-MiniLM-L6-v2_emotion,"['exception', 'disregard', 'Asian Russia', 'inattention']",Asian russia
+23,peculiar_df_word2vec_emotion,"['flow', 'laparoscopic cholecystectomy', 'motion', 'overflow']",Laparoscopic cholecystectomy
+24,peculiar_df_word2vec_emotion,"['alcoholic', 'consumer', 'drinker', 'tranquilizer']",Tranquilizer
+25,peculiar_df_glove_emotion,"['knitter', 'wave', 'tsunami', 'movement']",Knitter
+26,peculiar_df_glove_emotion,"['flint corn', 'bible', 'sacred_text', 'writing']",Flint corn
+27,peculiar_df_glove_emotion,"['legal_document', 'control', 'art nouveau', 'license']",Art nouveau
+28,peculiar_df_glove_emotion,"['combination', 'office-bearer', 'amalgamation', 'change_of_integrity']",Office-bearer
+29,peculiar_df_paraphrase-MiniLM-L6-v2_emotion,"['promise', 'crowd', 'speech_act', 'throe']",Throe
+30,peculiar_df_paraphrase-MiniLM-L6-v2_emotion,"['hour', 'lunchtime', 'mealtime', 'statement']",Statement

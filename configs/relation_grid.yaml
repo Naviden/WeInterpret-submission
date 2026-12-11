@@ -1,0 +1,41 @@
+# Appendix: held-out relation recovery of native WeInterpret across rho and tau.
+# Fixed before running.
+#
+# Design of the Section 5.2 primary comparison (base_config), native coordinates
+# only. WeInterpret's top-percent rho and count threshold tau vary; everything
+# else - vocabulary, ten splits, method-independent relations, positives,
+# matched negatives, scale, k, readout - is unchanged. Relation selection does
+# not depend on rho or tau, so all settings share relations and pairs.
+# delta does not enter this benchmark (dimensions are selected by RSCA score).
+
+base_config: relation_comparison_primary.yaml
+models: [all-mpnet-base-v2, all-MiniLM-L6-v2]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+grid:
+  rho: [0, 5, 10, 15, 20]     # 0 = each pair's largest-difference coordinate only (percentile rule)
+  tau: [0, 50, 100, 150]      # 0 = no threshold (every relation with a positive count)
+reference: {rho: 5, tau: 100}  # the setting of the paper
+
+dims_per_relation: [2, 1, 3]   # 2 primary
+methods: [weinterpret_rsca, frequency_only]   # frequency_only recorded, secondary
+missing_scores: matched_random  # a relation removed by tau gets the matched random selection
+
+validation: |
+  Must hold before any other result is read: the (5, 100) weinterpret_rsca and
+  frequency_only rows equal the Section 5.2 native rows
+  (results/relation_comparison/primary) for k = 1, 2, 3.
+
+analysis: |
+  Metric: held-out relation AUC at k = 2; relations averaged within split, split
+  means averaged.
+  Primary: each of the 19 other settings minus the reference, per model, paired by
+  split and relation.
+  Intervals: hierarchical percentile bootstrap (10,000 resamples; splits, then
+  relations within splits), Bonferroni over 38 comparisons (19 settings x 2 models):
+  1 - 0.05/38 = 99.868%.
+  Verdicts: better / worse = interval above / below 0; equivalent = interval within
+  +-0.02; otherwise inconclusive.
+  Secondary: each setting minus matched random (unadjusted 95% hierarchical
+  bootstrap); number of relations receiving the random fallback per setting;
+  k = 1 and k = 3; frequency_only per setting.

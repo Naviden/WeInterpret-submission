@@ -1,0 +1,61 @@
+{
+  "source_sha256": {
+    "archived_geometry_result": "be5a634fb351bf33bd6e104cc587274f982a04962335c814754a513ea26534ad",
+    "archived_geometry_csv": "6c043573c24cd03e510940702db12e9d801af2656089fb6a67ac9caad03fc4fe",
+    "archived_coverage_csv": "13233bdc9b123fe0e27be8f6e8905c7ebff543535715bc69a813374260344a7a",
+    "axis_run_manifest": "a5f41a125a337231c3dc61ae05bd96a80e1809e17f75b5d32719cd3c61a442c8",
+    "axis_raw_archive": "256d06498d9e2192fa1d4ce6346e20b3ae5eb9804f0e6a78a84bfcadb6873af7",
+    "shap_archived_check": "fd449e0938369f41d22d3a4abd48b816d79a3071d95da4c165a8ca4de29657c7",
+    "banking_archived_check": "9813c8c3550ecb2e1cb1695c816b5652ef130420848439551a02453ae263668c",
+    "manuscript_version": "60b7fa553b251bba76f94b3c0efa0f63f239afdbb12c8739b096b1ffc9848a83"
+  },
+  "geometry": {
+    "universe_size": 97204,
+    "universe_declared_sha256": "3afb5e6cf04974aecf45e8591fd5985b14d6ae9fac6e82fd3d55a153084b21f9",
+    "universe_file_sha256": "33890fde688e2ffb63934a550c34ccb79720175aff032b40455bb9274ce975c0",
+    "sample_size": 5000,
+    "sample_seed": 20261124,
+    "sample_vocabulary_sha256": "eaa69b9efa9ae7a2668ff61040d854cd3b3b301e97991e7867077a566e60fb68",
+    "models": {
+      "all-mpnet-base-v2": {
+        "native_name": "all-mpnet-base-v2__3afb5e6cf04974ae.npy",
+        "native_sha256": "6ef346e7caea0387b606f9e5720e1203db0e8118fda7e6239fdd0db361e3116e",
+        "spine": {
+          "name": "spine__all-mpnet-base-v2__3afb5e6cf04974ae__9e3054fa7806.npz",
+          "sha256": "593dc5ef49b35678976ca7a355ebc40b192d9b474977426007833fb2c53e7210"
+        },
+        "polar": {
+          "name": "polar__all-mpnet-base-v2__3afb5e6cf04974ae__7b06ddae37dc.npz",
+          "sha256": "103e05442453241929e8577ea0305f3c9b00760f31cda5d2bc2828babb32b74f"
+        }
+      },
+      "all-MiniLM-L6-v2": {
+        "native_name": "all-MiniLM-L6-v2__3afb5e6cf04974ae.npy",
+        "native_sha256": "e9184806e2f127eafe45a6865b093ae5f72e3c809a0bb2ca1daa415caee8f648",
+        "spine": {
+          "name": "spine__all-MiniLM-L6-v2__3afb5e6cf04974ae__9e3054fa7806.npz",
+          "sha256": "c3ec72655b9cc1150dfffed56daa6d00cbe969047b7a086343568ffc4e16b0ea"
+        },
+        "polar": {
+          "name": "polar__all-MiniLM-L6-v2__3afb5e6cf04974ae__7b06ddae37dc.npz",
+          "sha256": "58893e8c9087f9a4cb2ea2c0345d02d7d289c5d192a37e4fd678e199c5208d59"
+        }
+      }
+    }
+  },
+  "axis": {
+    "archive_name": "axis_identifiability_1e9e5b2_20260813T052451Z.tar.gz",
+    "commit": "1e9e5b207a8dfeb50d73278ca79a7feffb63b773",
+    "config_sha256": "b3775491d0d3788cf0ed10709c31a822cea2f35b3ac9c48ff434fe96456f9ad3",
+    "wordnet_path_policy": [
+      "deterministic_v1"
+    ],
+    "data_versions": {
+      "corpus": "wordnet-glosses",
+      "wordnet": "3.0"
+    },
+    "distinct_native": 3,
+    "distinct_rotations": 90,
+    "contributing_records": 465
+  }
+}

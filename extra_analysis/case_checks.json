@@ -1,0 +1,86 @@
+{
+  "shap": {
+    "statistic": "mean of per-coordinate median cosine to sadness",
+    "reference": "10,000 random ten-coordinate sets, excluding top ten; sample without replacement within each set, matching each set on the exact number of retained sense words at each selected coordinate",
+    "seed": 42,
+    "n_draws": 10000,
+    "snapshot": "4569997a1c68e3098eb72cbde91a93621d20ccfb",
+    "top_medians": [
+      0.46347934007644653,
+      0.37128324061632156,
+      0.1596643514931202,
+      0.44745340198278427,
+      0.3574221432209015,
+      0.07421422749757767,
+      0.05782554857432842,
+      0.1042163036763668,
+      0.02329949662089348,
+      0.012383708730340004
+    ],
+    "observed": 0.20712417624890805,
+    "random_mean": 0.10015342746935901,
+    "random_95_reference": [
+      0.05066101664793678,
+      0.1632168728718534
+    ],
+    "n_random_at_least_observed": 16,
+    "rank_correlation": 0.9030303030303028
+  },
+  "banking": {
+    "provenance": {
+      "archived_commit": "2a31b2f",
+      "config_sha256": "093595486e5e7de2b69525ba17dc94346c7784e7bcbb12f81605d4acf9cf7420",
+      "mapping_csv_sha256": "4bebc6106cf7db6f80f41102c793399d1f2fc3d6425350481520804b36d6f6ee",
+      "encoder_revision": "17997f24dca0df1a4fed68894fb0e1e133e60482",
+      "dataset_csv_sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+      "versions": {
+        "scikit-learn": "1.9.0",
+        "sentence-transformers": "5.7.0",
+        "torch": "2.13.0",
+        "transformers": "5.15.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "metric_order": [
+      "accuracy",
+      "macro-F1"
+    ],
+    "archived": {
+      "boost_dampen": [
+        1.8,
+        0.8
+      ],
+      "test_deltas_pp": [
+        0.166667,
+        3.960922
+      ]
+    },
+    "cpu": {
+      "boost_dampen": [
+        1.8,
+        0.8
+      ],
+      "train_val_test_sizes": [
+        1800,
+        600,
+        600
+      ],
+      "baseline_test_scores_pct": [
+        94.333333,
+        89.818213
+      ],
+      "selected_test_scores_pct": [
+        94.333333,
+        89.562167
+      ],
+      "test_deltas_pp": [
+        0.0,
+        -0.256046
+      ],
+      "correct_baseline_and_selected": [
+        566,
+        566
+      ]
+    }
+  }
+}

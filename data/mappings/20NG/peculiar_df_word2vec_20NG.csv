@@ -1,0 +1,598 @@
+level_0,level_1,flagged_columns
+device,electronic_device,"80, 120, 255, 268, 285"
+electronic_device,generator,"80, 120, 255, 268, 285"
+Gregorian_calendar_month,dec,"26, 51, 138, 183, 266"
+generator,oscillator,"80, 120, 255, 268, 285"
+formation,raster,"43, 82, 85, 127"
+cryptography,encryption,"79, 96, 167, 269"
+investigation,wiretap,"37, 88, 146, 203"
+formation,placement,"43, 82, 85, 127"
+comet,extraterrestrial_object,"47, 75, 108, 153"
+extraterrestrial_object,natural_object,"47, 75, 108, 153"
+activity,writing,"79, 96, 167, 269"
+cryptography,writing,"79, 96, 167, 269"
+fabric,macintosh,"52, 93, 178, 235"
+echo,reflection,"22, 89, 164, 200"
+medicine,placebo,"55, 62, 101, 150"
+physical_property,reflection,"22, 89, 164, 200"
+salt,tartar,"105, 113, 140"
+cesarean,delivery,"1, 65, 148"
+force,troops,"141, 229, 289"
+alloy,mixture,"131, 152, 222"
+agreement,written_agreement,"20, 64, 160"
+alloy,solder,"131, 152, 222"
+agreement,statement,"20, 64, 160"
+min,time_unit,"39, 133, 247"
+compound,salt,"105, 113, 140"
+act,delivery,"1, 65, 148"
+electrical_device,transducer,"100, 101, 105"
+electro-acoustic_transducer,mike,"100, 101, 105"
+electro-acoustic_transducer,transducer,"100, 101, 105"
+penalty,social_control,"91, 205, 262"
+point,topographic_point,"157, 162, 249"
+mercury,metallic_element,"48, 157, 243"
+covering,natural_object,"77, 126, 274"
+covering,sheath,"77, 126, 274"
+husk,sheath,"77, 126, 274"
+cod,husk,"77, 126, 274"
+command,commandment,"76, 192, 294"
+temp,worker,"63, 86, 207"
+library,room,"19, 192, 277"
+enforcement,social_control,"61, 283, 298"
+holy,topographic_point,"157, 162, 249"
+fat-soluble_vitamin,vitamin,"166, 252, 265"
+retinol,vitamin_A,"166, 252, 265"
+fat-soluble_vitamin,vitamin_A,"166, 252, 265"
+administrative_unit,council,"4, 209, 232"
+council,soviet,"4, 209, 232"
+rate,rpm,"86, 210"
+bacteria,microorganism,"201, 252"
+benefactor,savior,"82, 124"
+messiah,savior,"82, 124"
+annual,plant,"82, 94"
+ammunition,shell,"83, 203"
+child,juvenile,"87, 151"
+amorphous_shape,shape,"210, 297"
+juvenile,person,"87, 151"
+disease,liver_disease,"90, 227"
+microorganism,organism,"201, 252"
+animal,young,"195, 202"
+hepatitis,liver_disease,"90, 227"
+bullock,young_mammal,"195, 202"
+fatality,killing,"97, 278"
+death,fatality,"97, 278"
+young,young_mammal,"195, 202"
+body_part,shoulder,"204, 248"
+shareware,software,"220, 235"
+amorphous_shape,space,"210, 297"
+sailor,skilled_worker,"191, 281"
+pause,wait,"271, 272"
+letter,phi,"66, 175"
+dead,people,"67, 87"
+Asian,inhabitant,"71, 134"
+Asian,Turki,"71, 134"
+Turk,Turki,"71, 134"
+Turk,ottoman,"71, 134"
+area,bullpen,"72, 189"
+measure,time_interval,"271, 272"
+pause,time_interval,"271, 272"
+choice,willing,"261, 273"
+document,patent,"255, 270"
+law,legal_document,"77, 98"
+constitution,law,"77, 98"
+book,booklet,"250, 264"
+orbit,path,"235, 282"
+line,path,"235, 282"
+line,location,"235, 282"
+structure,tower,"229, 249"
+head,secretary,"194, 263"
+ballplayer,batter,"187, 244"
+mariner,sailor,"191, 281"
+room,seats,"155, 187"
+compression,concentration,"142, 163"
+concentration,increase,"142, 163"
+concrete,paving,"163, 273"
+change,increase,"142, 163"
+device,indicator,"143, 264"
+cursor,indicator,"143, 264"
+jewelry,pin,"146, 164"
+unit_of_measurement,volume_unit,"150, 247"
+metric_capacity_unit,volume_unit,"150, 247"
+metric_capacity_unit,ml,"150, 247"
+fairy,puck,"160, 176"
+fairy,spiritual_being,"160, 176"
+official,umpire,"153, 221"
+adjudicator,person,"153, 221"
+adjudicator,official,"153, 221"
+position,room,"155, 187"
+big_cat,feline,"159, 214"
+big_cat,panther,"159, 214"
+carnivore,feline,"159, 214"
+artifact,paving,"163, 273"
+military_vehicle,tank,"165, 270"
+liquid_body_substance,serum,"137, 298"
+foreign_policy,policy,"118, 161"
+relation,relationship,"173, 286"
+algorithm,rule,"107, 279"
+activity,procedure,"107, 279"
+procedure,rule,"107, 279"
+beta,letter,"108, 123"
+American,wolverine,"114, 182"
+American,inhabitant,"114, 182"
+flight,formation,"115, 156"
+argumentation,policy,"118, 161"
+cancer,malignant_tumor,"132, 202"
+foreign_policy,interference,"118, 161"
+argumentation,reasoning,"118, 161"
+reasoning,thinking,"118, 161"
+car,convertible,"121, 193"
+leaven,yeast,"128, 219"
+leaven,substance,"128, 219"
+person,slave,"61, 159"
+disease,malignancy,"132, 202"
+malignancy,malignant_tumor,"132, 202"
+dose,medicine,"137, 188"
+automatic,automatic_firearm,"23, 279"
+odd-toed_ungulate,ungulate,"56, 73"
+commercial_enterprise,shipping,"7, 295"
+mustang,pony,"56, 73"
+massacre,murder,"3, 78"
+innings,turn,"11, 81"
+horse,pony,"56, 73"
+activity,turn,"11, 81"
+shack,shelter,"53, 180"
+examination,medical,"10, 170"
+communicator,transmitter,"17, 225"
+religion,theism,"53, 76"
+edition,impression,"44, 292"
+container,cup,"24, 253"
+chromium,metallic_element,"25, 174"
+impression,publication,"44, 292"
+haven,shelter,"38, 77"
+cloud,physical_phenomenon,"48, 120"
+station,terminal,"14, 227"
+inquiry,investigation,"4, 51"
+psalm,sacred_text,"1, 100"
+responsibility,social_control,"13, 24"
+process,processing,"46, 227"
+large_indefinite_quantity,mint,"13, 137"
+equine,odd-toed_ungulate,"56, 73"
+equine,horse,"56, 73"
+stuff,widget,"31, 123"
+autoloader,automatic_firearm,"23, 279"
+object,stuff,"31, 123"
+alcohol,liquid,"40, 211"
+cholesterol,sterol,"40, 211"
+firearm,gun,"23, 279"
+day,yesterday,"4, 212"
+news,report,"21, 28"
+passenger,traveler,"58, 284"
+fuel,substance,"2, 284"
+autoloader,firearm,"23, 279"
+compound,whole,"12, 135"
+newsletter,report,"21, 28"
+alcohol,sterol,"40, 211"
+formation,rear,"39, 245"
+component,pixel,"41, 248"
+escrow,written_agreement,"20, 64"
+commerce,commercial_enterprise,"7, 295"
+letter,mu,"57, 77"
+indefinite_quantity,large_indefinite_quantity,"13, 137"
+degenerative_disorder,disorder,210
+degenerative_disorder,ms,210
+ma,mother,210
+cipher,message,6
+disorder,physical_condition,210
+diet,fare,211
+fare,food,211
+physicist,scientist,60
+ballplayer,hitter,213
+organ,sense_organ,5
+logic,philosophy,230
+bin,container,230
+hypothesis,proposal,230
+distance,elevation,230
+altitude,elevation,230
+ear,sense_organ,5
+strip,tape,228
+commodity,export,226
+detector,device,225
+dullness,matt,224
+dullness,visual_property,224
+atheism,religious_orientation,223
+orientation,religious_orientation,223
+aloneness,reclusiveness,219
+activity,worship,214
+aloneness,disposition,219
+disposition,nature,219
+nature,trait,219
+attribute,trait,219
+privacy,reclusiveness,219
+natural_object,rock,218
+rock,tor,218
+offer,special,217
+message,offer,217
+natural_object,universe,209
+domain,region,215
+domain,empire,215
+prayer,worship,214
+circuit,clipper,216
+body,natural_object,203
+branch,division,208
+pub,tavern,190
+causing,influence,193
+product,quantity,192
+multiple,product,192
+evil,transgression,192
+nutriment,vitamin,192
+food,nutriment,192
+awareness,sense,191
+male,person,11
+male,male_offspring,11
+building,tavern,190
+movement,social_group,189
+collection,packet,9
+artistic_movement,movement,189
+artistic_movement,van,189
+currency,medium_of_exchange,189
+coin,coinage,189
+coinage,currency,189
+male_offspring,son,11
+buy,purchase,186
+acquisition,transferred_property,186
+button,fastener,185
+justice,righteousness,184
+influence,manipulation,193
+greeting,hi,195
+doctrine,religious_doctrine,207
+physical_property,weight,200
+dogma,religious_doctrine,207
+correction,improvement,206
+amendment,correction,206
+clock,timepiece,205
+weather,wind,231
+communications,discipline,203
+ballplayer,fielder,202
+jewel,jewelry,8
+diamond,jewel,8
+natural_object,world,200
+fundamental_quantity,period,199
+acknowledgment,greeting,195
+document,resolution,199
+movement,wave,198
+arachnid,spider,198
+arachnid,arthropod,198
+error,nonaccomplishment,198
+receiver,set,197
+electronic_equipment,set,197
+instrument,scientific_instrument,196
+magnifier,scientific_instrument,196
+magnifier,telescope,196
+humanistic_discipline,philosophy,230
+conductor,musician,237
+canon,rule,233
+direction,rule,233
+electronic_communication,email,279
+electronic_communication,transmission,279
+communication,transmission,279
+complex,whole,278
+complex,syndrome,278
+convert,person,277
+quality,worth,276
+price,value,276
+value,worth,276
+large_person,person,275
+hulk,large_person,275
+distance,mileage,275
+feature,movie,274
+feature,western,274
+movie,show,274
+stuff,substance,273
+bible,sacred_text,2
+businessperson,controller,2
+boards,theater_stage,268
+stage,theater_stage,268
+platform,stage,268
+horizontal_surface,platform,268
+horizontal_surface,surface,268
+measuring_instrument,radar,267
+cable,telegram,266
+large_integer,thou,280
+crystal,ice,283
+diesel,engineer,284
+achromatic_color,color,290
+pad,paper,299
+attorney,professional,298
+location,space,297
+cell,compartment,297
+compartment,space,297
+absence,default,296
+absence,nonattendance,296
+group_action,nonattendance,296
+increase,supplementation,293
+amount,increase,293
+animation,being,291
+achromatic_color,black,290
+engineer,person,284
+department,division,289
+sound,sound_property,288
+defender,lawman,288
+lawman,policeman,288
+defender,preserver,288
+person,preserver,288
+cop,policeman,288
+electronic_equipment,modem,287
+comic,performer,285
+broadcast,show,284
+broadcast,serial,284
+message,telegram,266
+coverage,sum,266
+assets,sum,266
+goalie,soccer_player,238
+apparition,ghost,242
+appearance,representation,242
+appearance,illusion,242
+apparition,illusion,242
+artifact,weight,241
+load,weight,241
+computer_network,internet,240
+broadcasting,tv,240
+change,switching,239
+control,switch,239
+athlete,soccer_player,238
+shift,translation,237
+business,processor,246
+change_of_location,translation,237
+bandleader,miller,237
+employee,stagehand,183
+bandleader,conductor,237
+internal_organ,liver,236
+printing,writing,235
+happening,incident,4
+career,occupation,5
+design,marking,234
+marking,patch,234
+direction,message,233
+film_maker,ford,244
+image,visualization,248
+chromatic_color,green,265
+king,sovereign,257
+fundamental_quantity,mass,262
+pat,sound,262
+chance,possibility,261
+language_unit,name,260
+brand,name,260
+aircraft,craft,260
+aircraft,lighter-than-air_craft,260
+balloon,lighter-than-air_craft,260
+area,center,259
+happening,marvel,259
+means,wings,258
+person,ruler,257
+originator,pioneer,250
+ruler,sovereign,257
+chain,series,256
+bill,menu,254
+bill,list,254
+speech,speech_act,253
+depository,facility,253
+archive,depository,253
+food,produce,251
+edible_fruit,produce,251
+gm,metric_weight_unit,251
+creator,originator,250
+morality,righteousness,184
+clothing,garment,171
+shifter,stagehand,183
+boxer,combatant,103
+door,movable_barrier,102
+obstruction,structure,102
+barrier,obstruction,102
+barrier,movable_barrier,102
+cult,religion,102
+actor,person,39
+manner_of_speaking,tone,99
+expressive_style,manner_of_speaking,99
+passage,structure,99
+orifice,os,99
+orifice,passage,99
+input,signal,97
+depression,psychological_state,97
+origin,point,95
+attachment,ligament,92
+ligament,wire,92
+connection,instrumentality,92
+attachment,connection,92
+genocide,killing,91
+criminal,runner,42
+investigation,research,43
+clergyman,priest,89
+leader,spiritual_leader,89
+combatant,person,103
+base,military_installation,104
+creed,testament,35
+facility,military_installation,104
+dust,particulate,113
+nonreligious_person,person,112
+disbeliever,nonreligious_person,112
+atheist,disbeliever,112
+bus,public_transport,111
+projectile,weapon,110
+bullet,projectile,110
+brake,brakes,109
+riding,sport,108
+creed,doctrine,35
+bubble,foam,107
+bubble,globule,107
+ball,globule,107
+ball,sphere,107
+round_shape,sphere,107
+device,remote,36
+difference,quality,38
+baptism,sacrament,106
+activity,ceremony,106
+ceremony,religious_ceremony,106
+religious_ceremony,sacrament,106
+actor,eager_beaver,39
+eager_beaver,gopher,39
+clergyman,spiritual_leader,89
+Holy_Order,status,89
+Holy_Order,priest,89
+latest,news,43
+information,secret,76
+crystal,twins,76
+connector,instrumentality,74
+evolution,process,56
+mph,rate,71
+metric_linear_unit,nm,71
+notation,writing,70
+musical_notation,notation,70
+musical_notation,note,70
+note,pedal,70
+interrupt,signal,69
+electricity,signal,69
+electricity,energy,69
+activity,job,68
+author,communicator,68
+military_unit,militia,59
+letter,text,64
+auto,motor_vehicle,63
+band,strip,59
+hoop,tire,59
+band,hoop,59
+placental,rodent,60
+mouse,rodent,60
+enrollee,person,76
+enrollee,student,76
+interface,surface,54
+electromagnetic_unit,unit_of_measurement,80
+satellite,spacecraft,44
+earth,terrestrial_planet,84
+planet,terrestrial_planet,84
+costs,reimbursement,83
+compensation,reimbursement,83
+compensation,recompense,83
+payment,recompense,83
+form,word,82
+beginning,birth,45
+beginning,point,45
+current_unit,electromagnetic_unit,80
+penetration,raid,53
+amp,current_unit,80
+attempt,batting,80
+partition,structure,46
+partition,wall,46
+cover,covering,48
+lander,town,49
+en,linear_unit,50
+order,state,77
+order,peace,77
+attack,penetration,53
+material,particulate,113
+fundamental_quantity,temperature,35
+bat,placental,182
+Godhead,hypostasis,169
+effects,personal_property,168
+personal_property,property,168
+legal_status,marital_status,13
+legal_status,status,13
+marital_status,marriage,13
+achiever,great,165
+case,patient,165
+action,operation,165
+idle,operation,165
+action,state,165
+equipment,photographic_equipment,160
+camera,photographic_equipment,160
+laser,optical_device,15
+collection,traffic,16
+administration,management,18
+ill_health,pathology,158
+infarct,mi,158
+infarct,pathology,158
+astronomy,physics,19
+code,written_communication,19
+lack,need,19
+audience,multitude,154
+audience,viewers,154
+God,Godhead,169
+Son,hypostasis,169
+ethnic,person,114
+Son,christ,169
+crime,transgression,181
+chi,energy,180
+energy,good_health,180
+good_health,physical_condition,180
+memory,representation,179
+force,propulsion,179
+person,thrower,177
+pitcher,thrower,177
+acrobatic_stunt,stunt,172
+feat,stunt,172
+acrobatic_stunt,split,172
+entrance,gateway,172
+access,way,172
+access,entrance,172
+person,scientist,60
+coat,overgarment,171
+coat,raincoat,171
+mac,raincoat,171
+garment,overgarment,171
+clothing,covering,171
+medical_science,medicine,170
+Jew,christ,169
+Jew,person,169
+picture,representation,20
+bodily_process,sex,151
+lean,position,149
+asking,speech_act,148
+calcium,metallic_element,29
+city,municipality,130
+expedition,exploration,129
+expedition,journey,129
+concept,rule,30
+comp,examination,125
+contact,interaction,124
+action,interaction,124
+light,ray,124
+person,user,123
+killing,suicide,122
+hydrocarbon,organic_compound,119
+bitumen,tar,119
+bitumen,hydrocarbon,119
+screen,surface,31
+malaria,protozoal_infection,32
+infection,protozoal_infection,32
+fat,lipid,33
+clutch,grasping,33
+European,frank,117
+ball_game,baseball,116
+ball_game,field_game,116
+elements,weather,34
+effect,phenomenon,28
+info,message,132
+job_action,strike,28
+time_period,week,27
+planning,programming,147
+planning,preparation,147
+activity,preparation,147
+cryptography,science,145
+causing,sending,144
+sending,transmission,144
+content,issue,142
+directory,reference_book,25
+insurance,security,26
+assets,security,26
+assault,battle,139
+direct_action,job_action,28
+battle,military_action,139
+group_action,resistance,28
+direct_action,protest,28
+magnetic_disk,memory_device,136
+floppy,magnetic_disk,136
+payment,penalty,135
+fine,penalty,135
+area,storage_space,134
+cache,storage_space,134
+protest,resistance,28
+dealer,merchant,300

@@ -1,0 +1,530 @@
+level_0,level_1,flagged_columns
+19,large_integer,"93, 94, 163, 186, 210, 211, 213, 230, 241, 281"
+20,large_integer,"93, 94, 130, 163, 186, 210, 211, 213, 230, 272"
+15,large_integer,"93, 94, 130, 163, 186, 210, 211, 213, 230"
+14,large_integer,"93, 94, 163, 186, 210, 211, 213, 230, 241"
+16,large_integer,"93, 94, 163, 186, 210, 211, 213, 230, 241"
+17,large_integer,"93, 94, 163, 186, 210, 211, 213, 230, 241"
+13,large_integer,"93, 94, 163, 186, 210, 211, 213, 230, 241"
+21,large_integer,"93, 94, 163, 186, 210, 211, 213, 230, 241"
+22,large_integer,"93, 94, 163, 186, 210, 211, 213, 230, 241"
+23,large_integer,"93, 94, 163, 186, 210, 211, 213, 230, 241"
+18,large_integer,"93, 94, 163, 186, 210, 211, 213, 230"
+27,large_integer,"93, 94, 124, 130, 186, 213, 230, 281"
+12,large_integer,"93, 94, 130, 163, 186, 188, 210, 230"
+25,large_integer,"93, 94, 124, 130, 163, 186, 213, 230"
+11,large_integer,"93, 94, 186, 188, 213, 230, 241"
+10,large_integer,"94, 130, 163, 186, 188, 213, 230"
+metric_linear_unit,nm,"21, 130, 132, 188, 238, 264, 290"
+29,large_integer,"93, 94, 124, 186, 213, 230, 281"
+24,large_integer,"93, 94, 124, 130, 186, 188, 213"
+26,large_integer,"93, 94, 124, 186, 213, 230, 281"
+infarct,pathology,"91, 130, 159, 177, 188, 200, 212"
+South_Korean_monetary_unit,monetary_unit,"42, 78, 193, 235, 258, 268, 281"
+infarct,mi,"91, 130, 159, 177, 188, 200, 212"
+monetary_unit,unit_of_measurement,"42, 78, 193, 235, 258, 268, 281"
+South_Korean_monetary_unit,won,"42, 78, 193, 235, 258, 268, 281"
+ma,mother,"8, 63, 119, 176, 188, 201"
+cd,metallic_element,"97, 133, 170, 183, 221, 273"
+30,large_integer,"94, 124, 130, 163, 186, 213"
+gm,metric_weight_unit,"44, 119, 156, 176, 188, 273"
+metric_weight_unit,mg,"119, 130, 157, 187, 264, 275"
+la,metallic_element,"34, 42, 188, 210, 215, 285"
+fairy,spiritual_being,"62, 98, 158, 170, 200, 290"
+fairy,puck,"62, 98, 158, 170, 200, 290"
+28,large_integer,"93, 94, 186, 213, 230, 281"
+ill_health,pathology,"91, 130, 159, 177, 188, 212"
+en,linear_unit,"50, 68, 151, 188, 255"
+ar,chemical_element,"59, 80, 119, 135, 188"
+broadcasting,tv,"84, 155, 159, 179, 209"
+50,large_integer,"94, 124, 130, 163, 210"
+40,large_integer,"94, 124, 130, 163, 210"
+good_health,physical_condition,"15, 146, 204, 226, 229"
+coat,raincoat,"1, 153, 164, 249, 267"
+mac,raincoat,"1, 153, 164, 249, 267"
+chi,energy,"15, 146, 204, 226, 229"
+clothing,garment,"1, 153, 164, 249, 267"
+coat,overgarment,"1, 153, 164, 249, 267"
+garment,overgarment,"1, 153, 164, 249, 267"
+clothing,covering,"1, 153, 164, 249, 267"
+rate,rpm,"136, 150, 183, 188, 209"
+energy,good_health,"15, 146, 204, 226, 229"
+90,large_integer,"130, 163, 240, 250, 251"
+light,ray,"3, 16, 64, 236"
+god,spiritual_being,"6, 156, 249, 278"
+min,time_unit,"82, 147, 212, 256"
+haven,shelter,"81, 154, 210, 233"
+military_vehicle,tank,"66, 102, 110, 296"
+acknowledgment,greeting,"53, 85, 228, 244"
+greeting,hi,"53, 85, 228, 244"
+coinage,currency,"166, 189, 231, 234"
+film_maker,lee,"34, 88, 129, 250"
+building,tavern,"236, 239, 284, 292"
+pub,tavern,"236, 239, 284, 292"
+fabric,felt,"49, 211, 233, 281"
+lipid,oil,"47, 100, 140, 226"
+conversation,talk,"92, 94, 112, 230"
+gay,person,"41, 169, 223, 254"
+coin,coinage,"166, 189, 231, 234"
+currency,medium_of_exchange,"166, 189, 231, 234"
+defender,lawman,"10, 30, 180, 190"
+metric_linear_unit,mm,"130, 188, 212, 264"
+cop,policeman,"10, 30, 180, 190"
+person,preserver,"10, 30, 180, 190"
+defender,preserver,"10, 30, 180, 190"
+lawman,policeman,"10, 30, 180, 190"
+60,large_integer,"124, 125, 130, 163"
+metric_capacity_unit,volume_unit,"117, 130, 188"
+mph,rate,"130, 133, 264"
+bill,list,"38, 243, 260"
+linear_unit,metric_linear_unit,"130, 188, 264"
+metric_capacity_unit,ml,"117, 130, 188"
+unit_of_measurement,volume_unit,"117, 130, 188"
+extraterrestrial_object,natural_object,"49, 109, 214"
+comet,extraterrestrial_object,"49, 109, 214"
+dipterous_insect,insect,"55, 131, 148"
+psalm,sacred_text,"47, 208, 253"
+mail,message,"114, 198, 260"
+position,room,"113, 197, 266"
+room,seats,"113, 197, 266"
+icon,symbol,"112, 194, 283"
+dipterous_insect,fly,"55, 131, 148"
+liquid_body_substance,serum,"226, 259, 278"
+arthropod,insect,"55, 131, 148"
+mo,time,"80, 122, 188"
+area,storage_space,"172, 203, 229"
+bit,small_indefinite_quantity,"181, 199, 276"
+disorder,physical_condition,"188, 208, 273"
+large_integer,thou,"89, 155, 179"
+pain,symptom,"87, 160, 178"
+time,time_period,"80, 122, 188"
+sound,tap,"71, 134, 174"
+drop,small_indefinite_quantity,"58, 99, 296"
+hole,pit,"69, 137, 269"
+hole,natural_depression,"69, 137, 269"
+geological_formation,natural_depression,"69, 137, 269"
+degenerative_disorder,ms,"188, 208, 273"
+cache,storage_space,"172, 203, 229"
+drop,tear,"58, 99, 296"
+degenerative_disorder,disorder,"188, 208, 273"
+internal_organ,liver,"100, 139, 205"
+hardware,memory,"25, 51, 103"
+memory,volatile_storage,"25, 51, 103"
+bad,quality,"29, 109, 276"
+male,male_offspring,"12, 37, 255"
+time_period,week,"34, 46, 232"
+age,property,"24, 65, 184"
+artistic_movement,movement,"35, 141, 252"
+artistic_movement,van,"35, 141, 252"
+locomotion,motion,"29, 60, 118"
+movement,social_group,"35, 141, 252"
+container,cup,"26, 107, 144"
+electrical_phenomenon,voltage,"20, 31, 229"
+locomotion,walk,"29, 60, 118"
+ram,volatile_storage,"25, 51, 103"
+male_offspring,son,"12, 37, 255"
+cardinal_compass_point,east,"12, 99, 112"
+Gregorian_calendar_month,dec,"10, 46, 89"
+component,hardware,"25, 51, 103"
+advice,proposal,"9, 225, 251"
+compass_point,direction,"12, 99, 112"
+cardinal_compass_point,compass_point,"12, 99, 112"
+male,person,"12, 37, 255"
+relative_quantity,zip,"13, 145, 187"
+measure,relative_quantity,"13, 145, 187"
+bill,menu,"38, 243, 260"
+eager_beaver,gopher,"90, 182"
+bandleader,miller,"88, 286"
+john,room,"88, 244"
+actor,person,"90, 182"
+conductor,musician,"88, 286"
+actor,eager_beaver,"90, 182"
+bandleader,conductor,"88, 286"
+inning,part,"78, 276"
+70,large_integer,"130, 163"
+force,men,"132, 259"
+musical_notation,note,"83, 123"
+musical_notation,notation,"83, 123"
+notation,writing,"83, 123"
+cult,religion,"79, 279"
+crystal,ice,"79, 277"
+geographic_point,port,"217, 261"
+concept,part,"78, 276"
+bat,placental,"134, 143"
+wife,woman,"192, 255"
+computer_network,net,"75, 206"
+ethnic,person,"74, 196"
+pat,sound,"138, 151"
+note,pedal,"83, 123"
+current_unit,electromagnetic_unit,"21, 40"
+course,path,"91, 207"
+action,course,"91, 207"
+alloy,mixture,"116, 203"
+button,fastener,"218, 243"
+metric_unit,unit_of_measurement,"119, 188"
+metric_unit,metric_weight_unit,"119, 188"
+bike,motor_vehicle,"120, 300"
+time_of_life,years,"106, 281"
+time_of_life,time_period,"106, 281"
+alignment,placement,"105, 192"
+alignment,true,"105, 192"
+awareness,feel,"211, 250"
+note,written_record,"224, 256"
+bear,carnivore,"99, 265"
+magnitude,size,"97, 250"
+100,large_integer,"124, 163"
+expectation,feeling,"94, 211"
+anticipation,hope,"94, 211"
+anticipation,expectation,"94, 211"
+large_integer,meg,"1, 183"
+band,social_group,"237, 246"
+school,tech,"243, 253"
+air_mass,low,"245, 293"
+air_mass,atmosphere,"245, 293"
+atmosphere,weather,"245, 293"
+amp,current_unit,"21, 40"
+ab,bachelor's_degree,"72, 119"
+electromagnetic_unit,unit_of_measurement,"21, 40"
+comp,examination,"22, 190"
+80,large_integer,"130, 163"
+collection,law,"130, 156"
+emotion,fear,"138, 209"
+alloy,solder,"116, 203"
+award,symbol,"72, 119"
+ligament,wire,"61, 150"
+attachment,connection,"61, 150"
+connection,instrumentality,"61, 150"
+charge,levy,"33, 47"
+charge,liabilities,"33, 47"
+ball,game_equipment,"158, 172"
+choice,vote,"280, 294"
+Britisher,English_person,"44, 101"
+noise,sound,"175, 198"
+hell,region,"160, 239"
+pay,regular_payment,"161, 270"
+payment,regular_payment,"161, 270"
+Britisher,European,"44, 101"
+pause,wait,"36, 69"
+activity,try,"55, 96"
+levy,tax,"33, 47"
+liabilities,possession,"33, 47"
+academic_degree,award,"72, 119"
+shareware,software,"54, 113"
+bitumen,tar,"166, 234"
+examination,oral,"45, 68"
+attack,penetration,"46, 91"
+penetration,raid,"46, 91"
+breast,external_body_part,"169, 243"
+measure,time_interval,"36, 69"
+formation,line,"51, 272"
+memory,memory_device,"51, 103"
+bitumen,hydrocarbon,"166, 234"
+attachment,ligament,"61, 150"
+equipment,game_equipment,"158, 172"
+duplicator,fax,"62, 86"
+association,league,"28, 266"
+academic_degree,bachelor's_degree,"72, 119"
+alarm,fear,"138, 209"
+medicine,placebo,"191, 252"
+orientation,view,"70, 248"
+fat,lipid,"3, 246"
+army,military_service,"142, 204"
+force,military_service,"142, 204"
+apparatus,equipment,"62, 86"
+degree,property,"37, 293"
+bus,public_transport,"4, 167"
+association,organization,"28, 266"
+degree,high,"37, 293"
+verse,writing_style,"68, 160"
+dust,particulate,"185, 263"
+apparatus,duplicator,"62, 86"
+English_person,pom,"44, 101"
+lack,need,"5, 288"
+equipment,orbiter,"43, 287"
+leaven,yeast,"43, 238"
+hydrocarbon,organic_compound,"166, 234"
+leaven,substance,"43, 238"
+pause,time_interval,"36, 69"
+material,particulate,"185, 263"
+guess,opinion,211
+external_body_part,face,203
+astonishment,feeling,211
+area,space,203
+seat,space,203
+disagreement,dispute,168
+action,taking,203
+explanation,theory,216
+explanation,thinking,216
+timepiece,watch,204
+military_unit,militia,204
+astonishment,wonder,211
+message,opinion,211
+cognitive_state,doubt,211
+atmosphere,sky,6
+dramatic_composition,writing,202
+dramatic_composition,play,202
+church,religion,190
+acknowledgment,thanks,192
+property,trust,3
+organ,sense_organ,195
+ear,sense_organ,195
+large_indefinite_quantity,mint,196
+linear_unit,unit_of_measurement,188
+indefinite_quantity,large_indefinite_quantity,196
+passenger,traveler,197
+boot,footwear,183
+star,sun,182
+guy,man,179
+accretion,increase,198
+clutch,grasping,173
+atmosphere,gas,6
+increase,process,198
+accretion,backup,198
+leader,trainer,199
+coach,trainer,199
+cod,husk,200
+husk,sheath,200
+covering,sheath,200
+covering,natural_object,200
+fine,penalty,171
+payment,penalty,171
+ground,object,168
+disagreement,speech_act,168
+bullet,projectile,39
+bodily_process,sex,243
+causal_agent,operator,217
+person,user,266
+computer,digital_computer,273
+direction,rule,271
+canon,rule,271
+direction,message,271
+molecule,unit,270
+thing,unit,270
+macromolecule,molecule,270
+being,life,269
+chips,potato,262
+floppy,magnetic_disk,258
+food,foodstuff,262
+foodstuff,starches,262
+potato,starches,262
+success,victory,262
+happening,success,262
+victory,win,262
+Gregorian_calendar_month,march,259
+category,sort,258
+bbs,digital_computer,273
+day,yesterday,274
+American,inhabitant,277
+American,wolverine,277
+order,peace,299
+experiment,test,298
+experiment,inquiry,298
+holy,topographic_point,297
+point,topographic_point,297
+disk,round_shape,295
+component,pixel,291
+person,slave,290
+letter,phi,289
+electronic_equipment,phone,287
+child,juvenile,286
+juvenile,person,286
+lost,people,282
+device,indicator,282
+cursor,indicator,282
+condition,guilt,282
+flight,formation,280
+magnetic_disk,memory_device,258
+penalty,social_control,257
+driver,operator,217
+audio_system,system,222
+physical_property,reflection,2
+era,time_period,225
+assertion,avowal,224
+affirmative,avowal,224
+affirmative,yes,224
+duty,social_control,222
+duty,guardianship,222
+guardianship,hands,222
+audio_system,reproducer,222
+feat,stunt,254
+reproducer,stereo,222
+arms,instrumentality,222
+military_action,war,220
+leaf,sheet,219
+leaf,page,219
+paper,sheet,219
+partition,structure,218
+partition,wall,218
+force,police,227
+happening,incident,227
+grasping,hold,235
+echo,reflection,2
+acrobatic_stunt,stunt,254
+acrobatic_stunt,split,254
+loss,transferred_property,253
+box,container,248
+brake,restraint,247
+brake,brakes,247
+diet,fare,246
+fare,food,246
+comic,performer,243
+quarrel,tiff,168
+advocate,person,242
+advocate,supporter,242
+supporter,voucher,242
+rider,traveler,242
+fuel,substance,240
+morality,righteousness,237
+justice,righteousness,237
+dispute,quarrel,168
+goalie,soccer_player,126
+management,steering,7
+gas,state_of_matter,20
+chemical_phenomenon,natural_phenomenon,20
+artifact,weight,23
+load,weight,23
+speech,speech_act,23
+content,issue,23
+injustice,wrong,25
+assumption,given,83
+assumption,hypothesis,83
+grace,state,83
+injustice,unrighteousness,25
+adult,conservative,27
+fascist,rightist,27
+large_person,person,77
+hulk,large_person,77
+capital,stock,76
+chemical_phenomenon,state_of_matter,20
+influence,power,19
+buy,purchase,73
+force,influence,19
+demo,visual_communication,97
+area,enclosure,97
+cage,enclosure,97
+asking,speech_act,17
+chromatic_color,red,95
+round_shape,sphere,18
+ball,sphere,18
+ball,globule,18
+bubble,foam,18
+bubble,globule,18
+king,sovereign,18
+person,ruler,18
+ruler,sovereign,18
+base,military_installation,19
+facility,military_installation,19
+assets,capital,76
+acquisition,transferred_property,73
+mother,parent,8
+passage,structure,58
+gamma,letter,57
+auto,motor_vehicle,56
+run,score,55
+score,success,55
+design,motif,33
+beta,letter,54
+object,stuff,33
+stuff,widget,33
+depository,facility,52
+archive,depository,52
+time_period,year,34
+area,bullpen,48
+branch,division,44
+lander,town,43
+danger,risk,40
+part,rest,57
+orifice,passage,58
+conservative,rightist,27
+orifice,os,58
+communication,display,70
+display,viewing,70
+collection,packet,69
+line,shaft,69
+line,mark,69
+indication,mark,69
+pulse,wave,69
+fascist,nazi,27
+letter,mu,67
+force,propulsion,62
+badminton_equipment,sports_equipment,62
+badminton_equipment,shuttle,62
+cable,telegram,62
+message,telegram,62
+film_maker,ford,32
+lens,optical_device,100
+contestant,player,16
+amorphous_shape,shape,104
+idle,operation,145
+electrical_device,transducer,139
+electro-acoustic_transducer,transducer,139
+prayer,worship,134
+activity,worship,134
+folks,kin,132
+kin,social_group,132
+days,life,132
+life,time_period,132
+leave,time_off,11
+time_off,time_period,11
+European,frank,128
+balloon,lighter-than-air_craft,127
+aircraft,lighter-than-air_craft,127
+aircraft,craft,127
+athlete,soccer_player,126
+electro-acoustic_transducer,mike,139
+action,operation,145
+amorphous_shape,space,104
+action,state,145
+formation,raster,165
+formation,placement,165
+discussion,speech,164
+conference,session,164
+conference,discussion,164
+large_integer,million,163
+500,large_integer,163
+investigation,wiretap,162
+propulsion,throw,158
+composition,mixture,156
+composition,paste,156
+commissioned_military_officer,major,152
+crystal,twins,149
+motion,visual_communication,148
+input,signal,148
+projectile,weapon,39
+baseball_team,team,126
+baseball_team,club,126
+outside,region,125
+propulsion,shot,13
+pad,paper,14
+distance,mileage,111
+font,type,109
+character,type,109
+club_drug,gamma_hydroxybutyrate,108
+gamma_hydroxybutyrate,max,108
+controlled_substance,drug,108
+club_drug,controlled_substance,108
+hours,work_time,106
+implement,tool,105
+electronic_equipment,modem,104
+compartment,space,104
+cell,compartment,104
+location,space,104
+force,torque,115
+adult,host,115
+barrier,movable_barrier,116
+celestial_body,satellite,123
+nature,trait,123
+disposition,nature,123
+aloneness,disposition,123
+privacy,reclusiveness,123
+attribute,trait,123
+aloneness,reclusiveness,123
+moon,satellite,123
+obstruction,structure,116
+bacteria,microorganism,121
+microorganism,organism,121
+cipher,message,121
+region,west,12
+door,movable_barrier,116
+barrier,obstruction,116
+order,state,299

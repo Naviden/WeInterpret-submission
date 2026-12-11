@@ -1,0 +1,122 @@
+# Task 3: classification via dimension tuning (paper Section 5.3, Table 3 and Table 6).
+#
+# For every (dataset, model) cell: embed the first 3,000 training texts, boost the
+# coordinates whose WeInterpret sense words occur in a text and dampen the others,
+# retrain logistic regression, and compare with the untuned classifier.
+# The boost/dampen setting is selected on a validation split by macro-F1; the test
+# split is scored once. The null repeats the identical procedure with the
+# dimension labels randomly permuted (1,000 draws).
+
+datasets:
+  20_newsgroups:
+    loader: sklearn.fetch_20newsgroups
+    subset: train
+    remove: []
+    first_n: 3000
+    mapping_dir: data/mappings/20NG
+    mapping_suffix: 20NG
+  emotion:
+    loader: pinned_parquet
+    hf_id: dair-ai/emotion
+    revision: cab853a1dbdf4c42c2b3ef2173804746df8825fe
+    file: split/train-00000-of-00001.parquet
+    text_column: text
+    label_column: label
+    first_n: 3000
+    mapping_dir: data/mappings/emotion
+    mapping_suffix: emotion
+  banking77:
+    # The dataset is distributed as a loading script that reads this CSV in file
+    # order and maps category names through ClassLabel; the runner does the same
+    # without executing the script. The first 3,000 rows cover 24 of the 77
+    # intents, one of them with a single training example, so the validation
+    # split for this dataset is unstratified (see splits.validation).
+    loader: pinned_github_csv
+    hf_id: PolyAI/banking77
+    revision: 90d4e2ee5521c04fc1488f065b8b083658768c57
+    label_script: banking77.py
+    source_url: https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data/train.csv
+    local_file: data/external/banking77/train.csv
+    sha256: b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b
+    first_n: 3000
+    mapping_dir: data/mappings/banking
+    mapping_suffix: banking
+  sms_spam:
+    loader: pinned_parquet
+    hf_id: ucirvine/sms_spam
+    revision: cae486f927c250fe1d4a5b55f11357964ed1646c
+    file: plain_text/train-00000-of-00001.parquet
+    text_column: sms
+    label_column: label
+    first_n: 3000
+    mapping_dir: data/mappings/sms_spam
+    mapping_suffix: sms_spam
+  trec:
+    loader: pinned_parquet
+    hf_id: CogComp/trec
+    revision: 65752bf53af25bc935a0dce92fb5b6c930728450     # the Hub's parquet conversion
+    file: default/train/0000.parquet
+    text_column: text
+    label_column: coarse_label
+    first_n: 3000
+    mapping_dir: data/mappings/trec
+    mapping_suffix: trec
+
+# Sentence embeddings through SentenceTransformer at pinned revisions.
+# roberta-base-emotion has no sentence-transformers configuration and is wrapped
+# with mean pooling; it is evaluated on Emotion only.
+models:
+  all-MiniLM-L12-v2:          {mapping_file: "peculiar_df_{model}_{suffix}.csv"}
+  all-MiniLM-L6-v2:           {mapping_file: "peculiar_df_{model}_{suffix}.csv"}
+  all-distilroberta-v1:       {mapping_file: "peculiar_df_{model}_{suffix}.csv"}
+  all-mpnet-base-v2:          {mapping_file: "peculiar_df_{model}_{suffix}.csv"}
+  multi-qa-mpnet-base-dot-v1: {mapping_file: "peculiar_df_{model}_{suffix}.csv"}
+  paraphrase-MiniLM-L6-v2:    {mapping_file: "peculiar_df_{model}_{suffix}.csv"}
+  bhadresh-savani/roberta-base-emotion:
+    mapping_file: "roberta-base-emotion_{suffix}.csv"
+    datasets: [emotion]
+model_revisions:
+  all-MiniLM-L6-v2:           1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+  all-distilroberta-v1:       842eaed40bee4d61673a81c92d5689a8fed7a09f
+  all-mpnet-base-v2:          e8c3b32edf5434bc2275fc9bab85f82640a19130
+  all-MiniLM-L12-v2:          a50ef00143b4d5391434df20ae11632588ac25be
+  multi-qa-mpnet-base-dot-v1: 17997f24dca0df1a4fed68894fb0e1e133e60482
+  paraphrase-MiniLM-L6-v2:    c9a2bfebc254878aee8c3aca9e6844d5bbb102d1
+  bhadresh-savani/roberta-base-emotion: 4569997a1c68e3098eb72cbde91a93621d20ccfb
+
+grid:
+  boost: {linspace: [1.0, 3.0, 6]}
+  dampen: {linspace: [0.0, 1.0, 6]}
+
+# Each dimension's sense words: the 10 words of its relations that occur least
+# often in relations of other dimensions. A text matches a dimension when it
+# contains one of those words (lower-cased word tokens).
+sense_map:
+  top_n: 10
+  tokenizer: "re.findall(r'\\b\\w+\\b', text.lower())"
+
+classifier:
+  class: LogisticRegression
+  max_iter: 1000
+  random_state: 42
+
+splits:
+  test: {test_size: 0.2, random_state: 42}
+  validation: {fraction_of_train: 0.25, random_state: 20260915, stratify: true,
+               fallback_if_any_class_below_2: unstratified}
+
+selection:
+  metric: validation macro-F1
+  tie_break: [identity_first, smallest_abs_boost_minus_1_plus_1_minus_dampen]
+
+"null":
+  construction: random permutation of dimension labels in the sense map
+  n_draws: 1000
+  seed: sha256("table2_null", dataset, model, draw)
+
+statistics:
+  bootstrap_resamples: 10000
+  bootstrap_unit: "test example, paired untuned vs tuned predictions"
+  confidence_level: 0.95
+  null_p_value: "(1 + #draws with test dF1 >= observed) / (1 + n_draws), one-sided"
+  multiplicity: {family: "null p-values for macro-F1, all 31 cells", correction: holm, alpha: 0.05}

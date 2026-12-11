@@ -1,0 +1,148 @@
+mapping,list,intruder
+peculiar_df_glove_20NG,"['clothing', 'bootleg', 'coat', 'fabric']",bootleg
+peculiar_df_glove_20NG,"['boost', 'shortfin mako', 'activity', 'aid']",shortfin mako
+peculiar_df_glove_20NG,"['chromium', 'metallic_element', 'loanword', 'loss']",loanword
+peculiar_df_fasttext_20NG,"['split', 'flying gurnard', 'acrobatic_stunt', 'feat']",flying gurnard
+peculiar_df_fasttext_20NG,"['inferior colliculus', 'fly', 'dipterous_insect', 'arthropod']",inferior colliculus
+peculiar_df_fasttext_20NG,"['written_record', 'Bermuda plan', 'min', 'time_unit']",Bermuda plan
+peculiar_df_fasttext_20NG,"['pat', 'sound', 'en', 'mortgage application']",mortgage application
+peculiar_df_fasttext_20NG,"['10', '30', 'Grand Canyon National Park', '28']",Grand Canyon National Park
+peculiar_df_all-MiniLM-L12-v2_20NG,"['comet', 'extraterrestrial_object', 'penalty', 'gallbladder']",gallbladder
+peculiar_df_all-MiniLM-L12-v2_20NG,"['voucher', 'supporter', 'up-tick', 'advocate']",up-tick
+peculiar_df_word2vec_20NG,"['latest', 'news', 'sublime', 'research']",sublime
+peculiar_df_word2vec_20NG,"['medical', 'maximum', 'examination', 'medical_science']",maximum
+peculiar_df_word2vec_20NG,"['measure', 'freelancer', 'wait', 'pause']",freelancer
+peculiar_df_all-distilroberta-v1_20NG,"['Entelea', 'compartment', 'location', 'cell']",Entelea
+peculiar_df_all-distilroberta-v1_20NG,"['Rome Beauty', 'play', '70', 'dramatic_composition']",Rome Beauty
+peculiar_df_all-mpnet-base-v2_20NG,"['pyrogen', 'ear', 'sense_organ', 'organ']",pyrogen
+peculiar_df_all-mpnet-base-v2_20NG,"['swimming kick', 'right', 'abstraction', 'puck']",swimming kick
+peculiar_df_all-MiniLM-L6-v2_20NG,"['electro-acoustic_transducer', 'mike', 'underact', 'electrical_device']",underact
+peculiar_df_all-MiniLM-L6-v2_20NG,"['quantization', 'change_of_integrity', 'Mysore thorn', 'division']",Mysore thorn
+peculiar_df_multi-qa-mpnet-base-dot-v1_20NG,"['compensation', 'irreligiousness', 'costs', 'payment']",irreligiousness
+peculiar_df_multi-qa-mpnet-base-dot-v1_20NG,"['Cercospora', 'division', 'branch', 'red']",Cercospora
+peculiar_df_paraphrase-MiniLM-L6-v2_20NG,"['artlessness', 'external_body_part', 'hand', 'extremity']",artlessness
+peculiar_df_paraphrase-MiniLM-L6-v2_20NG,"['Graham', 'direction', 'orientation', 'horizontal']",Graham
+peculiar_df_paraphrase-MiniLM-L6-v2_20NG,"['booklet', 'screen', 'book', 'load line']",load line
+peculiar_df_paraphrase-MiniLM-L6-v2_20NG,"['militia', 'co-opt', 'walk', 'physical_property']",co-opt
+peculiar_df_paraphrase-MiniLM-L6-v2_20NG,"['orbit', 'planet', 'path', 'index register']",index register
+peculiar_df_all-MiniLM-L12-v2_emotion,"['round_shape', 'drop', 'shape', 'puff']",puff
+peculiar_df_all-MiniLM-L12-v2_emotion,"['cast', 'toasting', 'county', 'region']",toasting
+peculiar_df_all-MiniLM-L12-v2_emotion,"['athlete', 'demand', 'basketball_player', 'contestant']",demand
+peculiar_df_all-MiniLM-L12-v2_emotion,"['Rhone', 'aesthetic', 'belief', 'engagement']",Rhone
+peculiar_df_all-mpnet-base-v2_emotion,"['homo', 'humans', 'hominid', 'calcimine']",calcimine
+peculiar_df_all-mpnet-base-v2_emotion,"['conga', 'throat', 'cavity', 'tubular_cavity']",conga
+peculiar_df_all-mpnet-base-v2_emotion,"['garage', 'outbuilding', 'shed', 'conduct']",conduct
+peculiar_df_all-distilroberta-v1_emotion,"['educator', 'chain', 'teacher', 'professional']",chain
+peculiar_df_all-distilroberta-v1_emotion,"['spondylolisthesis', 'narration', 'telling', 'report']",spondylolisthesis
+peculiar_df_all-distilroberta-v1_emotion,"['sorting', 'desert paintbrush', 'data_processing', 'process']",desert paintbrush
+peculiar_df_all-distilroberta-v1_emotion,"['married', 'marathon', 'brackishness', 'undertaking']",brackishness
+peculiar_df_all-distilroberta-v1_emotion,"['handbook', 'Ming', 'reference_book', 'guidebook']",Ming
+peculiar_df_fasttext_emotion,"['report', 'Menyanthes', 'sports_equipment', 'skate']",Menyanthes
+peculiar_df_fasttext_emotion,"['helping', 'western white pine', 'drink', 'conveyance']",western white pine
+peculiar_df_fasttext_emotion,"['pull', 'theological_virtue', 'pul', 'tug']",pul
+peculiar_df_all-MiniLM-L6-v2_emotion,"['Pahlavi', 'ill_health', 'infirmity', 'unfitness']",Pahlavi
+peculiar_df_all-MiniLM-L6-v2_emotion,"['mother', 'progesterone', 'mommy', 'Blaia Zimondal']",Blaia Zimondal
+peculiar_df_all-MiniLM-L6-v2_emotion,"['melancholy', 'anxiety', 'extravagance', 'psychological_state']",extravagance
+peculiar_df_all-MiniLM-L6-v2_emotion,"['exception', 'disregard', 'Asian Russia', 'inattention']",Asian Russia
+peculiar_df_word2vec_emotion,"['flow', 'laparoscopic cholecystectomy', 'motion', 'overflow']",laparoscopic cholecystectomy
+peculiar_df_word2vec_emotion,"['dream', 'basic_cognitive_process', 'animal_material', 'sale']",sale
+peculiar_df_word2vec_emotion,"['alcoholic', 'consumer', 'drinker', 'tranquilizer']",tranquilizer
+peculiar_df_glove_emotion,"['knitter', 'wave', 'tsunami', 'movement']",knitter
+peculiar_df_glove_emotion,"['flint corn', 'bible', 'sacred_text', 'writing']",flint corn
+peculiar_df_glove_emotion,"['legal_document', 'control', 'art nouveau', 'license']",art nouveau
+peculiar_df_glove_emotion,"['combination', 'office-bearer', 'amalgamation', 'change_of_integrity']",office-bearer
+peculiar_df_paraphrase-MiniLM-L6-v2_emotion,"['promise', 'crowd', 'speech_act', 'throe']",throe
+peculiar_df_paraphrase-MiniLM-L6-v2_emotion,"['hour', 'lunchtime', 'mealtime', 'statement']",statement
+peculiar_df_paraphrase-MiniLM-L6-v2_emotion,"['bore', 'revolve around', 'unpleasant_person', 'unwelcome_person']",revolve around
+peculiar_df_paraphrase-MiniLM-L6-v2_emotion,"['performing_arts', 'heroine', 'club', 'acting']",club
+peculiar_df_paraphrase-MiniLM-L6-v2_emotion,"['lord', 'God', 'crossbar', 'japan']",crossbar
+peculiar_df_multi-qa-mpnet-base-dot-v1_emotion,"['Bryum', 'tang', 'spiciness', 'taste_property']",Bryum
+peculiar_df_multi-qa-mpnet-base-dot-v1_emotion,"['day', 'resume', 'vibration', 'yesterday']",resume
+peculiar_df_multi-qa-mpnet-base-dot-v1_emotion,"['bellbird', 'implementation', 'means', 'knowing']",bellbird
+peculiar_df_multi-qa-mpnet-base-dot-v1_emotion,"['attainment', 'ancient history', 'heaven', 'football_play']",ancient history
+roberta-base-emotion_emotion,"['professional', 'teacher', 'beneficiate', 'educator']",beneficiate
+roberta-base-emotion_emotion,"['chrysanthemum', 'mum', 'Trogoniformes', 'flower']",Trogoniformes
+roberta-base-emotion_emotion,"['death', 'cycad', 'killing', 'fatality']",cycad
+roberta-base-emotion_emotion,"['disaster', 'eighty', 'fortune', 'groundspeed']",groundspeed
+roberta-base-emotion_emotion,"['activity', 'preparation', 'planning', 'alkalinize']",alkalinize
+peculiar_df_all-mpnet-base-v2_banking,"['code', 'affect', 'Gandhi', 'software']",Gandhi
+peculiar_df_all-mpnet-base-v2_banking,"['physical_phenomenon', 'electrical_phenomenon', 'current', 'Lule Burgas']",Lule Burgas
+peculiar_df_all-mpnet-base-v2_banking,"['cautery', 'waterspout', 'cryocautery', 'instrument']",waterspout
+peculiar_df_all-MiniLM-L12-v2_banking,"['carrier', 'metro', 'business', 'spray']",spray
+peculiar_df_all-MiniLM-L12-v2_banking,"['regularization', 'proceeding', 'lawsuit', 'quilted bedspread']",quilted bedspread
+peculiar_df_all-MiniLM-L12-v2_banking,"['meal', 'lunch', 'left ventricle', 'real']",left ventricle
+peculiar_df_all-MiniLM-L12-v2_banking,"['brightness', 'glare', 'examination', 'visual_property']",examination
+peculiar_df_all-distilroberta-v1_banking,"['high', 'warning', 'informing', 'Aristarchus']",Aristarchus
+peculiar_df_all-distilroberta-v1_banking,"['battle', 'combat', 'topple', 'hostilities']",topple
+peculiar_df_all-distilroberta-v1_banking,"['open', 'osteoarthritis', 'real', 'nihil_obstat']",osteoarthritis
+peculiar_df_fasttext_banking,"['regular_payment', 'tinsel', 'pay', 'plan']",tinsel
+peculiar_df_fasttext_banking,"['higher cognitive process', 'item', 'fix', 'difficulty']",higher cognitive process
+peculiar_df_fasttext_banking,"['time_unit', 'gift shop', 'agon', 'year']",gift shop
+peculiar_df_fasttext_banking,"['court', 'room', 'locker', 'compartment']",court
+peculiar_df_all-MiniLM-L6-v2_banking,"['phrasing', 'client', 'Culiacan', 'case']",Culiacan
+peculiar_df_all-MiniLM-L6-v2_banking,"['pantile', 'Secretary_of_Housing_and_Urban_Development', 'concoction', 'foodstuff']",pantile
+peculiar_df_all-MiniLM-L6-v2_banking,"['fear', 'apprehension', 'sacrifice', 'emotion']",sacrifice
+peculiar_df_word2vec_banking,"['reader', 'intellectual', 'osteopathy', 'immobilization']",osteopathy
+peculiar_df_word2vec_banking,"['fixing', 'allowance', 'radio station', 'reset']",radio station
+peculiar_df_word2vec_banking,"['natural_object', 'earth', 'cause', 'celestial_body']",cause
+peculiar_df_paraphrase-MiniLM-L6-v2_banking,"['sitting', 'newborn', 'baby', 'Aureolaria']",Aureolaria
+peculiar_df_glove_banking,"['Lippmann', 'scattering', 'pencil', 'small_indefinite_quantity']",Lippmann
+peculiar_df_glove_banking,"['marital_status', 'ceremony', 'legal_status', 'dragoon']",dragoon
+peculiar_df_glove_banking,"['clarity', 'quality', 'comprehensibility', 'thoroughbred racing']",thoroughbred racing
+peculiar_df_glove_banking,"['legal_document', 'fiat', 'second fiddle', 'act']",second fiddle
+peculiar_df_multi-qa-mpnet-base-dot-v1_banking,"['inquiry', 'vote', 'fiction', 'casting_vote']",fiction
+peculiar_df_multi-qa-mpnet-base-dot-v1_banking,"['design', 'emblem', 'pyxie', 'flag']",pyxie
+peculiar_df_multi-qa-mpnet-base-dot-v1_banking,"['supervisor', 'inferior court', 'boss', 'job']",inferior court
+peculiar_df_word2vec_sms_spam,"['person', 'myosarcoma', 'erotic', 'sensualist']",myosarcoma
+peculiar_df_word2vec_sms_spam,"['field', 'cinematize', 'tract', 'campus']",cinematize
+peculiar_df_word2vec_sms_spam,"['fraction', 'proper_fraction', 'decimal', 'liturgy']",liturgy
+peculiar_df_all-MiniLM-L12-v2_sms_spam,"['negative_stimulus', 'care', 'Phoronida', 'worry']",Phoronida
+peculiar_df_all-MiniLM-L12-v2_sms_spam,"['bachelor party', 'punctuation', 'mark', 'quote']",bachelor party
+peculiar_df_all-MiniLM-L12-v2_sms_spam,"['postcode', 'code', 'round_shape', 'see']",see
+peculiar_df_all-MiniLM-L6-v2_sms_spam,"['auto', 'folks', 'blue sage', 'kin']",blue sage
+peculiar_df_all-MiniLM-L6-v2_sms_spam,"['anthropologist', 'arrangement', 'flower_arrangement', 'lei']",anthropologist
+peculiar_df_glove_sms_spam,"['kiss', 'fraction', 'decimal', 'proper_fraction']",kiss
+peculiar_df_glove_sms_spam,"['brain', 'conciseness', 'neural_structure', 'structure']",conciseness
+peculiar_df_glove_sms_spam,"['morality', 'federal tax lien', 'cardinal_virtue', 'good']",federal tax lien
+peculiar_df_glove_sms_spam,"['colours', 'emblem', 'suicide pact', 'animal']",suicide pact
+peculiar_df_glove_sms_spam,"['Alexandrian laurel', 'river', 'box', 'mobile']",Alexandrian laurel
+peculiar_df_multi-qa-mpnet-base-dot-v1_sms_spam,"['digit', 'integer', 'Cartagena', 'seven']",Cartagena
+peculiar_df_multi-qa-mpnet-base-dot-v1_sms_spam,"['church', 'cinema', 'abbey', 'religion']",abbey
+peculiar_df_multi-qa-mpnet-base-dot-v1_sms_spam,"['mineral', 'subtract', 'concentrate', 'ore']",subtract
+peculiar_df_multi-qa-mpnet-base-dot-v1_sms_spam,"['slap', 'monounsaturated fatty acid', 'blow', 'impact']",monounsaturated fatty acid
+peculiar_df_paraphrase-MiniLM-L6-v2_sms_spam,"['urn', 'vase', 'breach of contract', 'jar']",breach of contract
+peculiar_df_paraphrase-MiniLM-L6-v2_sms_spam,"['municipality', 'number', 'town', 'Melia']",Melia
+peculiar_df_paraphrase-MiniLM-L6-v2_sms_spam,"['variability', 'vote', 'burger', 'chief_justice']",variability
+peculiar_df_paraphrase-MiniLM-L6-v2_sms_spam,"['idea', 'Jude', 'fancy', 'misconception']",Jude
+peculiar_df_all-distilroberta-v1_sms_spam,"['yes', 'assertion', 'affirmative', 'cadmium yellow']",cadmium yellow
+peculiar_df_all-distilroberta-v1_sms_spam,"['Gustavus', 'room', 'position', 'parking']",Gustavus
+peculiar_df_all-distilroberta-v1_sms_spam,"['football', 'sport', 'naivete', 'reference']",naivete
+peculiar_df_all-distilroberta-v1_sms_spam,"['pub', 'building', 'hill', 'tavern']",hill
+peculiar_df_fasttext_sms_spam,"['occupation', 'dampen', 'nap', 'biz']",dampen
+peculiar_df_fasttext_sms_spam,"['issue', 'civilize', 'matter', 'content']",civilize
+peculiar_df_fasttext_sms_spam,"['28', '24', '26', 'promenade']",promenade
+peculiar_df_multi-qa-mpnet-base-dot-v1_trec,"['distance', 'hockey', 'wine', 'orchis']",orchis
+peculiar_df_multi-qa-mpnet-base-dot-v1_trec,"['distance', 'requirement', 'social_control', 'comb-out']",comb-out
+peculiar_df_multi-qa-mpnet-base-dot-v1_trec,"['round_shape', 'setting', 'disk', 'neon']",neon
+peculiar_df_all-MiniLM-L6-v2_trec,"['crash', 'jersey', 'rhetorical question', 'American_state']",rhetorical question
+peculiar_df_all-MiniLM-L6-v2_trec,"['activity', 'boy', 'chickweed phlox', 'job']",chickweed phlox
+peculiar_df_all-MiniLM-L6-v2_trec,"['fear', 'emotion', 'outcome', 'manacle']",manacle
+peculiar_df_all-MiniLM-L6-v2_trec,"['school', 'blood', 'academy', 'secondary_school']",blood
+peculiar_df_all-mpnet-base-v2_trec,"['religious', 'nun', 'religious_person', 'character']",character
+peculiar_df_all-mpnet-base-v2_trec,"['perception', 'dancer', 'basic_cognitive_process', 'Talleyrand']",Talleyrand
+peculiar_df_all-mpnet-base-v2_trec,"['quern', 'treatment', 'care', 'work']",quern
+peculiar_df_all-distilroberta-v1_trec,"['die', 'nationality', 'artifact', 'alcoholic']",alcoholic
+peculiar_df_all-distilroberta-v1_trec,"['reading', 'rhea', 'higher_cognitive_process', 'linguistic_process']",rhea
+peculiar_df_all-distilroberta-v1_trec,"['state_capital', 'capital', 'drippings', 'phoenix']",drippings
+peculiar_df_word2vec_trec,"['heavier-than-air_craft', 'airplane', 'aircraft', 'raise']",raise
+peculiar_df_word2vec_trec,"['camera', 'hark back', 'equipment', 'photographic_equipment']",hark back
+peculiar_df_fasttext_trec,"['surfing', 'visual_communication', 'water_sport', 'competition']",competition
+peculiar_df_fasttext_trec,"['form', 'steps', 'turpentine', 'acronym']",turpentine
+peculiar_df_fasttext_trec,"['Sikorsky', 'old', 'past', 'talk']",Sikorsky
+peculiar_df_all-MiniLM-L12-v2_trec,"['leader', 'security', 'cold', 'fever']",security
+peculiar_df_all-MiniLM-L12-v2_trec,"['Bolshevism', 'general_officer', 'general', 'commissioned_military_officer']",Bolshevism
+peculiar_df_glove_trec,"['fax', 'duplicator', 'apparatus', 'blow']",blow
+peculiar_df_glove_trec,"['craft', 'Permic', 'vessel', 'ship']",Permic
+peculiar_df_glove_trec,"['president', 'executive', 'CD-ROM', 'corporate_executive']",CD-ROM
+peculiar_df_paraphrase-MiniLM-L6-v2_trec,"['workplace', 'farm', 'vineyard', 'adhesion']",adhesion
+peculiar_df_paraphrase-MiniLM-L6-v2_trec,"['freedom', 'independence', 'snailflower', 'liberty']",snailflower

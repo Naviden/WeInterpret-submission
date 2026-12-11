@@ -1,0 +1,1202 @@
+level_0,level_1,flagged_columns
+definition,explanation,"147, 260, 283, 337, 341, 443, 503, 714"
+explanation,statement,"147, 260, 283, 337, 341, 443, 503, 714"
+shrub,subshrub,"14, 179, 289, 407, 635, 642"
+myrtle,periwinkle,"14, 179, 289, 407, 635, 642"
+compensation,recompense,"262, 343, 357, 384, 391, 632"
+periwinkle,subshrub,"14, 179, 289, 407, 635, 642"
+time_period,year,"104, 138, 493, 510, 555, 587"
+costs,reimbursement,"262, 343, 357, 384, 391, 632"
+payment,recompense,"262, 343, 357, 384, 391, 632"
+compensation,reimbursement,"262, 343, 357, 384, 391, 632"
+old,past,"253, 284, 334, 524, 591"
+inside,region,"11, 158, 605, 703, 763"
+scoundrel,unwelcome_person,"294, 566, 611, 652, 729"
+person,unwelcome_person,"294, 566, 611, 652, 729"
+little,small_indefinite_quantity,"309, 399, 703, 726, 743"
+broadcast,message,"5, 99, 275, 664, 754"
+leave,time_off,"214, 404, 680, 746, 765"
+time_off,time_period,"214, 404, 680, 746, 765"
+hominid,human,"200, 302, 355, 431, 561"
+household,unit,"31, 220, 339, 359, 513"
+ending,outcome,"113, 305, 419, 426, 619"
+Son,hypostasis,"99, 239, 470, 574"
+Son,christ,"99, 239, 470, 574"
+Godhead,hypostasis,"99, 239, 470, 574"
+time_period,week,"110, 273, 413, 666"
+canal,channel,"108, 361, 446, 500"
+God,Godhead,"99, 239, 470, 574"
+common,tract,"425, 456, 531, 707"
+flavorer,sweetening,"121, 189, 325, 575"
+aspartame,sweetening,"121, 189, 325, 575"
+difference,quality,"161, 281, 523, 744"
+kind,type,"134, 263, 322, 754"
+aquatic_mammal,cetacean,"474, 483, 662, 730"
+cetacean,whale,"474, 483, 662, 730"
+musical_instrument,percussion_instrument,"180, 226, 438, 633"
+bones,percussion_instrument,"180, 226, 438, 633"
+dolphin,toothed_whale,"474, 483, 662, 730"
+dolphin,orca,"474, 483, 662, 730"
+aquatic_mammal,placental,"474, 483, 662, 730"
+toothed_whale,whale,"474, 483, 662, 730"
+covering,perianth,"198, 256, 449, 736"
+mayor,politician,"2, 342, 405, 578"
+falls,perianth,"198, 256, 449, 736"
+artifact,fixture,"32, 163, 360, 593"
+message,tale,"199, 553, 572, 622"
+indefinite_quantity,worth,"316, 391, 455, 550"
+bodily_property,build,"1, 105, 470, 656"
+bodily_property,property,"1, 105, 470, 656"
+criticism,disapproval,"66, 498, 667, 724"
+conditioning,learning,"45, 418, 475, 501"
+fixture,plumbing_fixture,"32, 163, 360, 593"
+plumbing_fixture,sink,"32, 163, 360, 593"
+disapproval,message,"66, 498, 667, 724"
+building,restaurant,"53, 152, 215, 355"
+cut_of_pork,ham,"288, 290, 560, 580"
+medical_science,medicine,"299, 450, 566, 583"
+distance,remove,"489, 535, 752, 766"
+cut,cut_of_pork,"288, 290, 560, 580"
+cut,meat,"288, 290, 560, 580"
+24,large_integer,"231, 336, 459, 505"
+life_science,medical_science,"299, 450, 566, 583"
+life_science,natural_science,"299, 450, 566, 583"
+natural_science,science,"299, 450, 566, 583"
+council,soviet,"231, 276, 440, 741"
+combatant,victor,"102, 266, 497, 642"
+hominid,homo,"302, 561, 645"
+magnitude,size,"221, 456, 521"
+boundary,outline,"248, 382, 719"
+coastline,outline,"248, 382, 719"
+lipid,oil,"238, 321, 736"
+attempt,best,"251, 512, 760"
+action,operation,"229, 333, 546"
+helping,small_indefinite_quantity,"205, 391, 588"
+drink,helping,"205, 391, 588"
+developing,processing,"200, 414, 450"
+action,state,"229, 333, 546"
+homo,humans,"302, 561, 645"
+grammatical_category,tense,"278, 364, 515"
+movie,musical,"234, 550, 758"
+fame,honor,"276, 298, 303"
+travel,walk,"271, 576, 591"
+regular_payment,wage,"224, 507, 579"
+benefactor,patron,"48, 67, 127"
+godfather,godparent,"48, 67, 127"
+service,work,"49, 423, 742"
+hike,walk,"271, 576, 591"
+bovine,cattle,"560, 637, 705"
+financial_gain,gain,"57, 260, 589"
+godparent,patron,"48, 67, 127"
+assets,sum,"57, 260, 589"
+financial_gain,income,"57, 260, 589"
+political_system,republic,"55, 435, 551"
+beverage,coffee,"207, 236, 277"
+political_system,social_group,"55, 435, 551"
+camel,even-toed_ungulate,"339, 482, 749"
+ivy,vine,"34, 418, 676"
+artifact,plaything,"41, 130, 412"
+business,firm,"40, 240, 435"
+process,processing,"200, 414, 450"
+golfer,player,"184, 259, 519"
+chemical_element,neon,"327, 365, 437"
+disease,malignancy,"198, 270, 521"
+malignancy,malignant_tumor,"198, 270, 521"
+cancer,malignant_tumor,"198, 270, 521"
+excavation,working,"594, 643, 668"
+gain,sum,"57, 260, 589"
+depository,museum,"88, 162, 323"
+depository,facility,"88, 162, 323"
+starting,turn,"57, 173, 540"
+artifact,excavation,"594, 643, 668"
+alley,street,"41, 630, 685"
+fever,symptom,"285, 404, 450"
+plaything,teddy,"41, 130, 412"
+act,causing,"25, 300, 318"
+dog,puppy,"476, 590, 683"
+island,land,"326, 429, 503"
+hit,touch,"167, 246, 663"
+duct,passage,"168, 547, 675"
+century,time_period,"169, 312, 533"
+bad,liability,"175, 613, 749"
+information,news,"190, 400, 429"
+channel,strait,"193, 338, 710"
+foodstuff,juice,"163, 206, 744"
+fly,liner,"167, 246, 663"
+fly,hit,"167, 246, 663"
+magazine,press,"353, 423, 532"
+apparatus,generator,"356, 707, 734"
+timepiece,watch,"189, 490, 496"
+news,report,"190, 400, 429"
+exclusive,report,"190, 400, 429"
+cabinet_minister,chancellor,"157, 536, 679"
+avoirdupois_unit,cwt,"387, 611, 747"
+disadvantage,drawback,"175, 613, 749"
+limit,reach,"153, 495, 757"
+duct,vagina,"168, 547, 675"
+discharge,eruption,"177, 225, 487"
+field_game,hockey,"23, 270, 752"
+clean,weightlift,"22, 498, 573"
+animal,domestic_animal,"377, 640, 643"
+dog,domestic_animal,"377, 640, 643"
+catch,drawback,"175, 613, 749"
+bad,quality,"175, 613, 749"
+disadvantage,liability,"175, 613, 749"
+absentee,traveler,"452, 454, 768"
+absentee,exile,"452, 454, 768"
+painter,pollock,"457, 531, 711"
+bodybuilding,exercise,"22, 498, 573"
+season,winter,"22, 54, 196"
+elevation,rise,"77, 87, 761"
+change_of_location,rise,"77, 87, 761"
+part,rest,"100, 462, 560"
+body_of_water,main,"101, 158, 508"
+force,men,"72, 655, 673"
+physical_condition,pregnancy,"372, 688, 739"
+bovid,bovine,"560, 637, 705"
+daughter,female_offspring,"134, 251, 647"
+bull,cattle,"560, 637, 705"
+cabinet_minister,minister,"157, 536, 679"
+buy,purchase,"133, 331, 575"
+baby,child,"134, 544, 739"
+female,female_offspring,"134, 251, 647"
+executive,minister,"157, 536, 679"
+extremity,limit,"153, 495, 757"
+investigation,research,"118, 237, 293"
+astonishment,wonder,"438, 729, 750"
+astonishment,feeling,"438, 729, 750"
+speech,words,"116, 618, 726"
+identity,personality,"117, 321, 545"
+cannabis,shrub,"144, 229, 650"
+cannabis,marijuana,"144, 229, 650"
+lawyer,professional,"146, 480, 582"
+destination,end,"19, 181, 305"
+solanaceous_vegetable,tomato,"25, 65, 686"
+musician,singer,"461, 505, 595"
+musician,performer,"461, 505, 595"
+solanaceous_vegetable,vegetable,"25, 65, 686"
+11,large_integer,"93, 183, 608"
+limit,peak,"95, 435, 703"
+indefinite_quantity,limit,"95, 435, 703"
+business,manufacturer,"263, 627, 697"
+examination,medical,"280, 653, 709"
+commercial_document,ticket,"279, 286, 440"
+commercial_document,document,"279, 286, 440"
+class,grammatical_category,"278, 364, 515"
+graduate,scholar,"92, 160, 401"
+perfect,tense,"278, 364, 515"
+sacred_text,writing,"110, 202, 584"
+bible,sacred_text,"110, 202, 584"
+musical_performance,playing,"128, 320, 508"
+ballplayer,player,"268, 538, 737"
+football,soccer,"142, 362, 534"
+ballplayer,ruth,"268, 538, 737"
+county,region,"122, 372, 578"
+humanistic_discipline,performing_arts,"128, 320, 508"
+musical_performance,performing_arts,"128, 320, 508"
+place,point,"129, 219, 394"
+artifact,strip,"430, 464, 497"
+leading,strip,"430, 464, 497"
+degenerative_disorder,ms,"265, 352, 596"
+disorder,physical_condition,"265, 352, 596"
+communication,intercommunication,"13, 62, 70"
+degenerative_disorder,disorder,"265, 352, 596"
+giving,sharing,"7, 39, 432"
+distribution,sharing,"7, 39, 432"
+intercommunication,intercourse,"13, 62, 70"
+function,trigonometric_function,"257, 583, 612"
+victory,win,"261, 422, 539"
+lipid,macromolecule,"238, 321, 736"
+bowl,vessel,"29, 626, 690"
+bodybuilding,weightlift,"22, 498, 573"
+award,medal,"30, 517, 629"
+award,symbol,"30, 517, 629"
+governor,politician,"244, 407, 726"
+environment,setting,"26, 557, 581"
+crowbar,lever,"242, 344, 439"
+happening,marvel,"27, 376, 602"
+bar,lever,"242, 344, 439"
+crowbar,jimmy,"242, 344, 439"
+property,style,"589, 661, 694"
+cos,trigonometric_function,"257, 583, 612"
+examination,investigation,"280, 653, 709"
+age,property,"286, 441, 633"
+stadium,structure,"17, 307, 673"
+bar,implement,"242, 344, 439"
+coinage,currency,"2, 136"
+equal,person,"18, 270"
+duty,requirement,"18, 535"
+gift,prize,"18, 30"
+South_American_country,brazil,"680, 756"
+South_American_country,country,"680, 756"
+businessperson,importer,"29, 113"
+album,medium,"29, 93"
+South_Korean_monetary_unit,monetary_unit,"30, 356"
+South_Korean_monetary_unit,won,"30, 356"
+alcohol,wine,"740, 752"
+apparatus,copier,"692, 727"
+musical_composition,song,"696, 711"
+cereal,oat,"578, 680"
+experiment,inquiry,"534, 723"
+experiment,test,"534, 723"
+benny,herb,"537, 720"
+evil,vice,"541, 542"
+immorality,quality,"541, 542"
+commerce,commercial_enterprise,"591, 698"
+daily,newspaper,"598, 759"
+flight,formation,"33, 135"
+legislator,senator,"36, 239"
+legislator,politician,"36, 239"
+hero,leader,"37, 306"
+condition,need,"54, 368"
+person,white,"38, 691"
+gay,person,"38, 433"
+angular_distance,latitude,"577, 733"
+hominid,primate,"302, 561"
+atmospheric_phenomenon,storm,"606, 632"
+extremity,hand,"553, 700"
+crystal,twins,"50, 600"
+direction,message,"52, 168"
+direction,recipe,"52, 168"
+lack,need,"54, 368"
+coup,group_action,"50, 157"
+explorer,person,"222, 737"
+layer,region,"222, 644"
+crust,layer,"222, 644"
+ability,faculty,"216, 624"
+time_period,times,"300, 559"
+organization,union,"301, 670"
+idea,program,"307, 323"
+gain,indefinite_quantity,"271, 345"
+church,place_of_worship,"114, 708"
+furnishing,furniture,"109, 511"
+landmark,position,"98, 610"
+diviner,visionary,"458, 559"
+intellectual,visionary,"458, 559"
+diviner,prophet,"458, 559"
+memory,memory_device,"463, 686"
+latex,rubber,"421, 659"
+boxer,combatant,"111, 468"
+radical,terrorist,"112, 398"
+person,radical,"112, 398"
+coating,paint,"113, 374"
+coating,covering,"113, 374"
+coloring_material,material,"113, 374"
+coloring_material,paint,"113, 374"
+cathedral,church,"114, 708"
+decision,move,"106, 416"
+maneuver,measure,"106, 416"
+choice,decision,"106, 416"
+cabinet,furniture,"109, 511"
+time_of_life,time_period,"104, 340"
+general,general_officer,"140, 615"
+collection,set,"141, 581"
+furnishing,instrumentality,"109, 511"
+commodity,export,"123, 310"
+babe,child,"124, 678"
+seafood,shellfish,"117, 434"
+capital,national_capital,"130, 487"
+berlin,national_capital,"130, 487"
+time_of_life,years,"104, 340"
+maneuver,move,"106, 416"
+action,choice,"106, 416"
+indicator,signal,"159, 671"
+reference_point,target,"159, 671"
+indicator,reference_point,"159, 671"
+assembly,group_action,"162, 354"
+meeting,visit,"162, 354"
+assembly,meeting,"162, 354"
+group_action,vote,"162, 582"
+election,vote,"162, 582"
+defensive_structure,fortress,"440, 533"
+map,representation,"425, 677"
+stateswoman,thatcher,"448, 767"
+statesman,stateswoman,"448, 767"
+undertaking,work,"396, 610"
+enterprise,undertaking,"396, 610"
+metallic_element,strontium,"403, 632"
+central,workplace,"158, 208"
+lobster,shellfish,"117, 434"
+achromatic_color,color,"145, 620"
+food,seafood,"117, 434"
+noise,trouble,"120, 130"
+happening,trouble,"120, 130"
+crosstalk,noise,"120, 130"
+bastille,fortress,"440, 533"
+defensive_structure,structure,"440, 533"
+achromatic_color,black,"145, 620"
+activity,job,"147, 381"
+morning,time_period,"148, 477"
+commissioned_military_officer,general_officer,"140, 615"
+archosaur,dinosaur,"117, 735"
+diapsid,reptile,"117, 735"
+reptile,vertebrate,"117, 735"
+archosaur,diapsid,"117, 735"
+admiral,flag_officer,"483, 635"
+commissioned_naval_officer,commissioned_officer,"483, 635"
+commissioned_naval_officer,flag_officer,"483, 635"
+line,railroad,"483, 632"
+bee,hymenopterous_insect,"486, 730"
+hymenopterous_insect,insect,"486, 730"
+meter,metric_linear_unit,"451, 525"
+metric_linear_unit,metric_unit,"451, 525"
+body_of_water,ocean,"75, 690"
+killer,person,"76, 675"
+containerful,teaspoon,"77, 126"
+explosive_compound,trinitrotoluene,"78, 641"
+explosive,explosive_compound,"78, 641"
+chemical,explosive,"78, 641"
+animal,male,"79, 227"
+passage,way,"72, 197"
+discharge,exudate,"421, 659"
+brown,chromatic_color,"371, 449"
+status,terms,"372, 741"
+document,patent,"375, 380"
+end,tip,"101, 705"
+check,draft,"96, 568"
+Jew,person,"99, 671"
+assembly,court,"75, 255"
+associate,member,"139, 591"
+peer,person,"139, 591"
+associate,peer,"139, 591"
+crystal,ice,"409, 684"
+billy,club,"411, 471"
+club,stick,"411, 471"
+number,score,"411, 636"
+exudate,latex,"421, 659"
+municipality,town,"192, 515"
+higher_cognitive_process,linguistic_process,"188, 472"
+ending,stop,"164, 725"
+majority,number,"170, 373"
+monument,structure,"173, 340"
+propulsion,shot,"358, 580"
+analysis,investigation,"351, 408"
+noise,thunder,"363, 383"
+affect,feeling,"385, 495"
+brush,vegetation,"376, 636"
+file,record,"389, 441"
+chemical_analysis,dating,"351, 408"
+analysis,chemical_analysis,"351, 408"
+leg,limb,"354, 411"
+extremity,limb,"354, 411"
+people,poor,"355, 385"
+creature,organism,"182, 419"
+principal,wrongdoer,"152, 418"
+bad_person,person,"152, 418"
+bad_person,wrongdoer,"152, 418"
+criminal,principal,"152, 418"
+agenda,fare,"153, 590"
+agenda,plan,"153, 590"
+maria,region,"381, 699"
+admiral,nelson,"483, 635"
+politician,statesman,"448, 767"
+par,score,"411, 636"
+19,large_integer,"378, 690"
+blunder,snafu,"175, 303"
+blunder,mistake,"175, 303"
+mistake,nonaccomplishment,"175, 303"
+act,nonaccomplishment,"175, 303"
+motto,saying,"64, 724"
+Jew,christ,"99, 671"
+metallic_element,sodium,"100, 329"
+avoirdupois_unit,pound,"100, 453"
+dipterous_insect,mosquito,"329, 430"
+nutriment,treat,"334, 668"
+arrangement,structure,"324, 614"
+biological_group,group,"197, 585"
+term,word,"90, 372"
+cardinal_compass_point,east,"80, 143"
+better,good,"57, 521"
+good,quality,"57, 521"
+foundation,relation,"59, 393"
+natural_object,stone,"60, 617"
+market,monopoly,"60, 497"
+saying,speech,"64, 724"
+pole,rod,"468, 484"
+conflict,revolt,"80, 223"
+candle,lamp,"81, 442"
+earth,terrestrial_planet,"83, 264"
+planet,terrestrial_planet,"83, 264"
+region,territory,"85, 383"
+martin,saint,"86, 678"
+containerful,indefinite_quantity,"77, 126"
+feature,movie,"364, 410"
+feature,western,"364, 410"
+curve,turn,"366, 585"
+hour,time_unit,"367, 541"
+cognition,structure,"324, 614"
+constellation,design,"324, 614"
+goal,purpose,"477, 604"
+content,goal,"477, 604"
+fastener,restraint,"213, 256"
+catch,fastener,"213, 256"
+device,restraint,"213, 256"
+sense,sensitivity,"216, 624"
+faculty,sense,"216, 624"
+erectile_organ,penis,"194, 764"
+erectile_organ,organ,"194, 764"
+bust,failure,"197, 711"
+achiever,natural,"314, 480"
+date,day,"315, 351"
+day,time_unit,"315, 351"
+attribute,trait,"317, 320"
+maker,producer,"311, 524"
+career,occupation,"208, 491"
+official,skilled_worker,"212, 610"
+head,secretary,"204, 538"
+linguistic_process,reading,"188, 472"
+monkey,primate,"338, 402"
+physical_condition,sleep,"340, 492"
+cop,policeman,"342, 386"
+lunch,meal,"349, 657"
+lamp,lantern,"335, 742"
+occupation,profession,"313, 473"
+captain,commissioned_military_officer,"345, 615"
+activity,practice,"200, 643"
+mistreatment,using,"200, 643"
+mistreatment,practice,"200, 643"
+choice,favorite,"184, 518"
+choice,decision_making,"184, 518"
+ceremony,potlatch,"185, 494"
+chromatic_color,yellow,"185, 753"
+cognition,equivalent,"186, 528"
+alcohol,brew,"44, 622"
+beer,brew,"44, 622"
+merchant,seller,"549, 651"
+nation,political_unit,"551, 704"
+jewel,pearl,"552, 623"
+night,time_period,"492, 721"
+pig,swine,"504, 514"
+even-toed_ungulate,swine,"504, 514"
+alkaloid,caffeine,"68, 89"
+dead,people,"69, 616"
+case,time,"69, 82"
+film_maker,lee,"70, 257"
+dealer,merchant,"61, 239"
+corridor,hall,"72, 197"
+corridor,passageway,"72, 197"
+passage,passageway,"72, 197"
+performance,presentation,"320, 419"
+entertainment,show,"320, 419"
+musical_performance,performance,"320, 419"
+engineering,profession,"313, 473"
+activity,aid,"322, 647"
+evil,immorality,"541, 542"
+cork,plant_material,"543, 733"
+alkaloid,organic_compound,"68, 89"
+failure,happening,"197, 711"
+catch,hook,"213, 256"
+biological_group,taxonomic_group,"197, 585"
+species,taxonomic_group,"197, 585"
+belief,religion,"197, 343"
+indiscipline,trait,"317, 320"
+indiscipline,indulgence,"317, 320"
+presentation,show,"320, 419"
+dancer,performer,"203, 552"
+non-standard_speech,speech,"247, 476"
+dialect,non-standard_speech,"247, 476"
+journey,trip,"250, 376"
+journey,travel,"250, 376"
+cards,game,"252, 341"
+reactivity,sensitivity,"216, 624"
+lens,optical_device,"218, 323"
+air_travel,flying,"291, 751"
+basketball,court_game,"227, 751"
+left,position,"228, 250"
+editor,skilled_worker,"231, 570"
+equation,mathematical_statement,"232, 431"
+discrimination,distinction,"233, 682"
+duplicator,fax,"201, 249"
+apparatus,duplicator,"201, 249"
+corporate_executive,president,"322, 400"
+corporate_executive,executive,"322, 400"
+arrangement,design,"324, 614"
+indulgence,luxury,"317, 320"
+air_travel,travel,"291, 751"
+lost,people,"292, 768"
+diversion,entertainment,"320, 419"
+door,movable_barrier,"298, 554"
+country,political_unit,"526, 551"
+implement,rod,"468, 484"
+genetic_disease,monogenic_disorder,"469, 643"
+monogenic_disorder,thalassemia,"469, 643"
+numeral,symbol,"470, 637"
+aid,service,"322, 647"
+childcare,service,"322, 647"
+childcare,daycare,"322, 647"
+plant_organ,sprout,"234, 389"
+ill_health,infection,"285, 669"
+force,troops,"6, 594"
+ad,commercial,"6, 165"
+male,man,"15, 431"
+acquisition,gift,"18, 30"
+complex_number,real,"712, 747"
+film,show,"702, 714"
+shoot,sprout,"234, 389"
+precipitation,weather,"235, 684"
+precipitation,snow,"235, 684"
+middle,point,"236, 690"
+deep,middle,"236, 690"
+herb,sang,"238, 499"
+disturbance,havoc,"267, 674"
+leader,superman,"241, 257"
+book,numbers,"20, 370"
+auditory_communication,utterance,"41, 397"
+accomplishment,pass,"24, 178"
+horsepower,power_unit,"599, 683"
+commercial_enterprise,industry,"591, 698"
+electromagnetic_unit,power_unit,"599, 683"
+condensation,dew,"257, 685"
+disturbance,motion,"267, 674"
+imaginary_being,monster,"38, 209"
+macromolecule,protein,"40, 516"
+dickens,exclamation,"41, 397"
+exclamation,utterance,"41, 397"
+military_officer,noncommissioned_officer,"42, 457"
+noncommissioned_officer,sergeant,"42, 457"
+physical_property,weight,"44, 355"
+book,section,"20, 370"
+coin,dime,"2, 136"
+crash,noise,"4, 665"
+highway,road,"17, 210"
+origin,point,"426, 713"
+medium,transmission,"428, 546"
+broadcasting,medium,"428, 546"
+discharge,material,"421, 659"
+jack,small_indefinite_quantity,"121, 298"
+duty,role,"8, 201"
+junction,rotary,"9, 119"
+junction,topographic_point,"9, 119"
+bird,passerine,"12, 617"
+oscine,passerine,"12, 617"
+robin,thrush,"12, 617"
+oscine,thrush,"12, 617"
+coin,coinage,"2, 136"
+output,production,"591, 698"
+crop,output,"591, 698"
+God,creator,"287, 576"
+atmospheric_phenomenon,condensation,"257, 685"
+sound,voice,"259, 493"
+athlete,pro,"259, 462"
+athlete,contestant,"259, 462"
+duty,work,"8, 201"
+rational_motive,reason,"646, 661"
+motivation,psychological_feature,"646, 661"
+motivation,rational_motive,"646, 661"
+movement,wave,"620, 631"
+broadcasting,tv,"632, 659"
+act,leaving,"638, 646"
+body_of_water,gulf,"644, 733"
+industry,production,"591, 698"
+conveyance,public_transport,715
+Egyptologist,archeologist,733
+hearing,proceeding,10
+percentage,proportion,763
+la,metallic_element,26
+result,sequel,28
+ending,result,28
+minutes,written_record,28
+coach,trainer,682
+common_fraction,half,685
+common_fraction,fraction,685
+fraction,rational_number,685
+Egyptologist,carter,733
+conductor,material,733
+conductor,silver,733
+journal,writing,737
+feast_day,thanksgiving,738
+fabric,piece_of_cloth,7
+clue,sign,31
+clue,evidence,31
+emptying,removal,741
+removal,separation,741
+solid,stamp,741
+body_part,small,743
+fiction,novel,743
+fiber_bundle,nervous_tissue,745
+fiber_bundle,nerve,745
+anthropologist,archeologist,733
+motion,visual_communication,687
+change,movement,687
+activity,search,687
+astronaut,traveler,693
+person,religious_person,695
+religious,religious_person,695
+nun,religious,695
+leader,trainer,682
+death,organic_phenomenon,269
+loss,transferred_property,269
+celestial_body,planet,264
+large,size,279
+contact_sport,football,270
+100,large_integer,272
+external_body_part,face,274
+farm,vineyard,277
+bounty,reward,282
+change,revolution,282
+laser,optical_device,284
+cause,origin,285
+farm,workplace,277
+natural_object,world,243
+natural_phenomenon,organic_phenomenon,269
+death,necrosis,269
+deterioration,wear,255
+condition,unsoundness,255
+decay,deterioration,255
+decay,unsoundness,255
+beginning,origin,285
+line,railway,290
+railway,subway,290
+payment,reward,282
+doctor,medical_practitioner,728
+health_professional,medical_practitioner,728
+health_professional,professional,728
+nationality,people,729
+limited,public_transport,715
+archipelago,japan,258
+archipelago,land,258
+miss,woman,254
+oral_sex,perversion,207
+cunnilingus,oral_sex,207
+bibliography,list,202
+culture,taste,204
+culture,letters,204
+discrimination,taste,204
+insect,queen,230
+levy,tax,223
+broadcasting,television,252
+experience,living,245
+content,experience,245
+geological_process,wearing,249
+natural_process,process,249
+building,hotel,207
+perversion,sexual_activity,207
+bodily_process,sexual_activity,207
+charge,liabilities,223
+liabilities,possession,223
+10,large_integer,218
+anniversary,day,219
+anniversary,birthday,219
+regular_payment,salary,220
+geological_process,natural_process,249
+attribute,personality,251
+cardinal_compass_point,eastward,303
+beetle,insect,303
+adult,important_person,307
+celebrity,important_person,307
+geographical_area,south,308
+occultist,witch,295
+angular_position,el,222
+charge,levy,223
+hard_drug,narcotic,211
+drug,narcotic,211
+area,middle,212
+hulk,large_person,314
+large_person,person,314
+cd,metallic_element,311
+minimum,small_indefinite_quantity,312
+symbol,written_symbol,313
+cowboy,ranch_hand,198
+hired_hand,ranch_hand,198
+expectancy,expectation,194
+expectation,feeling,194
+conversation,talk,195
+conversation,speech,195
+fundamental_quantity,period,208
+cocaine,hard_drug,211
+dish,nutriment,296
+inventor,zeppelin,297
+law,legal_document,293
+constitution,law,293
+army,military_service,294
+collection,galaxy,319
+employee,worker,198
+employee,workman,198
+medium_of_exchange,money,224
+object,web,228
+computer,website,228
+angular_position,position,222
+occultist,person,295
+sandwich,snack_food,296
+hamburger,sandwich,296
+dish,snack_food,296
+hired_hand,laborer,198
+brand,name,199
+cardiopulmonary_exercise,conditioner,329
+cardiopulmonary_exercise,exercise,329
+ball_game,baseball,330
+ball_game,field_game,330
+king,sovereign,332
+morality,righteousness,325
+agent,representative,187
+negotiator,representative,187
+communicator,negotiator,187
+biome,desert,183
+desert,tract,183
+enrollee,person,200
+enrollee,student,200
+laborer,workman,198
+championship,high_status,348
+badminton_equipment,sports_equipment,336
+badminton_equipment,shuttle,336
+card,paper,341
+measure,probability,328
+liquor,rum,187
+secret_agent,spy,187
+agent,secret_agent,187
+character,written_symbol,313
+initial,letter,313
+character,letter,313
+number,prime,346
+gourd,vine,347
+gourd,melon,347
+cucumber,melon,347
+high_status,status,348
+adhesive_material,material,190
+cement,putty,190
+alcohol,liquor,187
+girl,woman,353
+success,winning,356
+legislature,senate,349
+meaning,moral,349
+defamation,names,350
+apple,edible_fruit,166
+fuel,substance,190
+completion,consummation,190
+consummation,orgasm,190
+completion,termination,190
+box,container,191
+orthography,spelling,192
+adhesive_material,cement,190
+address,residence,359
+address,geographic_point,359
+hindrance,prevention,360
+act,hindrance,360
+active,chemical_agent,171
+animal_tissue,transplant,172
+eye,sense_organ,174
+mathematics,science,163
+justice,righteousness,325
+morality,quality,325
+prevention,save,360
+plant_material,wood,366
+log,wood,366
+architect,creator,357
+administrator,director,359
+home,residence,359
+community,group,183
+biome,community,183
+capital,stock,378
+airfield,airport,379
+airfield,facility,379
+calendar_month,time_period,379
+animal,female,368
+comic,performer,369
+conflict,state,155
+disagreement,divide,155
+administrative_unit,division,156
+department,division,156
+inquiry,poll,150
+curl,round_shape,151
+connective_tissue,marrow,176
+band,social_group,177
+making,production,390
+Gregorian_calendar_month,calendar_month,379
+Gregorian_calendar_month,march,379
+ben,mountain,383
+fascist,nazi,386
+fascist,rightist,386
+adult,conservative,386
+conflict,disagreement,155
+defamation,disparagement,350
+disrespect,message,350
+disparagement,disrespect,350
+conservative,rightist,386
+personal_property,property,388
+effects,personal_property,388
+chemoreceptor,sense_organ,388
+chemoreceptor,nose,388
+hedonist,sensualist,402
+effect,phenomenon,402
+emptiness,vacuum,402
+condition,emptiness,402
+assets,investment,403
+bison,buffalo,392
+bison,bovid,392
+canyon,ravine,393
+chain,series,132
+aircraft,heavier-than-air_craft,135
+aircraft,craft,135
+applied_mathematics,mathematics,163
+applied_mathematics,statistics,163
+element,part,158
+concept,part,158
+hedonist,playboy,402
+gamble,speculation,403
+monarch,ruler,406
+region,west,410
+person,sensualist,402
+conference,meeting,137
+gathering,meeting,137
+golf,outdoor_game,138
+28,large_integer,138
+mission,nongovernmental_organization,371
+nongovernmental_organization,organization,371
+duration,time_period,415
+duration,span,415
+hypothesis,model,417
+line,rank,420
+purchase,steal,421
+investment,speculation,403
+ad,promotion,131
+message,promotion,131
+mansion,palace,120
+level,property,125
+arch,curve,427
+act,legal_document,430
+castle,mansion,421
+future,time,424
+belief,opinion,149
+organic_process,ripening,141
+airplane,heavier-than-air_craft,135
+mutiny,rebellion,108
+conflict,rebellion,108
+attitude,inclination,109
+attitude,cognition,109
+devices,inclination,109
+remark,statement,447
+reign,time_period,436
+gas,hydrogen,436
+chemical_element,hydrogen,436
+cartoon,wit,118
+message,wit,118
+independence,liberty,115
+eyes,opinion,149
+ravine,valley,393
+broadcasting,radio,395
+chromatic_color,pink,397
+format,information,441
+artist,master,444
+administrator,manager,444
+cent,fractional_monetary_unit,445
+reference,remark,447
+gas,state_of_matter,456
+chemical_phenomenon,state_of_matter,456
+care,treatment,458
+care,work,458
+citrus,edible_fruit,448
+citrus,orange,448
+commerce,selling,453
+electronic_equipment,phone,483
+horseman,rider,91
+horseman,jockey,91
+musical_instrument,stringed_instrument,94
+piano,stringed_instrument,94
+air,gas,112
+person,tiger,107
+acronym,form,455
+chemical_phenomenon,natural_phenomenon,456
+commissioned_military_officer,major,465
+john,room,466
+stage,time_period,467
+formation,rear,458
+acid,compound,460
+abbreviation,form,455
+change,damage,97
+cranberry,shrub,98
+artifact,block,424
+block,cube,424
+cube,die,424
+hardware,memory,463
+component,hardware,463
+component,part,463
+ram,volatile_storage,463
+memory,volatile_storage,463
+horse,mount,58
+Holy_Order,status,86
+Holy_Order,priest,86
+contest,race,87
+contest,social_event,87
+propulsion,pull,89
+economy,system,84
+bug,insect,475
+American_state,state,103
+American_state,jersey,103
+border,boundary,100
+large_indefinite_quantity,maximum,63
+indefinite_quantity,large_indefinite_quantity,63
+articulator,speaker,66
+dictator,speaker,66
+articulator,communicator,66
+electronic_equipment,modem,73
+guardianship,hands,74
+duty,guardianship,74
+digit,integer,102
+digit,seven,102
+compound,oxide,103
+ferric_oxide,rust,103
+ferric_oxide,oxide,103
+dwarf,small_person,479
+person,small_person,479
+classical,music_genre,479
+basic_cognitive_process,representational_process,481
+badge,stripes,481
+badge,emblem,481
+representational_process,symbol,481
+emblem,symbol,481
+electronic_communication,email,488
+business,partnership,489
+brain,neural_structure,493
+neural_structure,structure,493
+finding,judgment,549
+finding,verdict,549
+battle,military_action,550
+political_unit,unit,551
+asset,quality,497
+advantage,lead,497
+advantage,asset,497
+juvenile,kid,502
+garment,neckwear,506
+neckwear,tie,506
+star,sun,486
+electronic_communication,transmission,488
+payment,regular_payment,507
+dramatic_composition,play,509
+eggs,foodstuff,516
+electrical_phenomenon,physical_phenomenon,516
+current,electrical_phenomenon,516
+appearance,beauty,520
+plant_fiber,plant_product,523
+cotton,plant_fiber,523
+rolling,sound,478
+Asian_country,china,526
+Asian_country,country,526
+meaning,message,527
+being,state,529
+being,life,529
+season,summer,530
+congress,legislature,530
+time_period,work_time,541
+bark,covering,543
+bark,cork,543
+city,municipality,530
+attack,penetration,532
+invasion,penetration,532
+duty,social_control,535
+group_action,social_control,535
+elite,upper_class,46
+correctional_institution,prison,47
+Italian,roman,71
+European,Italian,71
+European,inhabitant,71
+dramatic_composition,script,72
+screenplay,script,72
+inhabitant,person,71
+due_process,judgment,549
+hours,work_time,541
+housing,living_quarters,48
+living_quarters,military_quarters,48
+camp,military_quarters,48
+class,upper_class,46
+cream,elite,46
+class,people,46
+river,stream,553
+body_of_water,stream,553
+animal_product,animal_skin,543
+animal_material,animal_product,543
+animal_skin,fur,543
+beaver,fur,543
+animal_material,material,543
+crabgrass,grass,548
+housing,structure,48
+herb,pineapple,561
+chromatic_color,red,562
+blood,liquid_body_substance,562
+body_substance,substance,562
+body_substance,liquid_body_substance,562
+property,real_property,563
+land,real_property,563
+access,right,38
+abstraction,concept,38
+abstraction,right,38
+government,polity,38
+community,gathering,56
+female_sibling,kinswoman,50
+female_sibling,sister,50
+kinswoman,relative,50
+assertion,claim,565
+declaration,statement,565
+assertion,declaration,565
+cognitive_state,curiosity,566
+concern,matter,566
+curiosity,interest,566
+group,humans,561
+achiever,great,37
+concern,interest,566
+beginning,start,571
+emperor,sovereign,576
+numerical_quantity,quantity,579
+concept,quantity,579
+numerical_quantity,value,579
+ammunition,weaponry,563
+ammunition,round,563
+organization,polity,38
+child,silly,37
+birthplace,topographic_point,592
+administrative_district,province,594
+beverage,milk,597
+automobile,motor_vehicle,598
+fractional_monetary_unit,penny,580
+architecture,building,583
+outside,region,605
+military_service,navy,24
+bottle,vessel,21
+scarf,stole,21
+garment,scarf,21
+headquarters,office,43
+dressing,sauce,44
+dressing,mayonnaise,44
+equilibrium,situation,607
+month,time_period,608
+means,wings,609
+binary_compound,water,601
+binary_compound,compound,601
+demonstration,visual_communication,601
+demonstration,display,601
+author,communicator,604
+combination,mixing,555
+change_of_integrity,combination,555
+disk,round_shape,557
+actor,performer,558
+composer,musician,606
+artist,musician,606
+situation,state,607
+balance,equilibrium,607
+request,speech_act,615
+complex,whole,615
+concept,whole,615
+complex,syndrome,615
+courier,traveler,617
+fullness,infestation,658
+infestation,pediculosis,658
+condition,fullness,658
+beginning,point,621
+celestial_body,satellite,621
+moon,satellite,621
+sauce,white_sauce,625
+blanc,white_sauce,625
+park,tract,612
+prayer,request,615
+collect,prayer,615
+person,thrower,631
+pitcher,thrower,631
+cross,structure,631
+sale,sell,633
+sale,selling,633
+mother,parent,634
+boxing,contact_sport,619
+beginning,birth,621
+site,tract,586
+baking,creating_from_raw_materials,636
+creating_from_raw_materials,creation,636
+activity,process,639
+feast_day,movable_feast,640
+easter,movable_feast,640
+intellectual,mentor,642
+chromatic_color,green,628
+state,unemployment,649
+body,university,650
+proposition,statement,695
+bowling,game,701
+film,product,702
+kitchen_appliance,oven,703
+home_appliance,kitchen_appliance,703
+capital,corpus,704
+computer_network,internet,650
+instrumentality,system,650
+communicable_disease,contagious_disease,651
+pox,venereal_disease,651
+contagious_disease,venereal_disease,651
+bowling_equipment,game_equipment,648
+bowling_equipment,bowling_pin,648
+bowling_pin,tenpin,648
+25,large_integer,654
+possibility,possible,655
+decision_making,option,655
+option,possibility,655
+crabs,pediculosis,658
+grasping,hold,650
+control,grasping,650
+computer_network,network,650
+continent,landmass,659
+land,landmass,659
+instrument,weapon,660
+bomb,weaponry,660
+genetic_disease,polygenic_disorder,664
+elephant,pachyderm,652
+pachyderm,placental,652
+method,technique,654
+coming,motion,706
+clothing,headdress,706
+cap,headdress,706
+married,person,708
+foot,vertebrate_foot,710
+extremity,vertebrate_foot,710
+change_of_integrity,separation,741
+innings,turn,1
+follower,person,16
+channel,transmission,717
+doodle,drawing,718
+drawing,representation,718
+explanation,thinking,719
+explanation,theory,719
+code,written_communication,720
+size,tall,722
+command,speech_act,681
+disciple,follower,16
+peter,saint,16
+correctional_institution,jail,6
+divorce,separation,15
+group_action,separation,15
+Apostle,peter,16
+Apostle,disciple,16
+complex_number,real_number,685
+rational_number,real_number,685
+direction,path,687
+diabetes,polygenic_disorder,664
+serving,small_indefinite_quantity,666
+colors,flag,670
+large_integer,million,671
+force,organization,673
+scientist,social_scientist,733
+anthropologist,social_scientist,733
+person,scientist,733
+artifact,fabric,7
+environment,habitat,723
+manservant,servant,725
+butler,manservant,725
+project,work,725
+drain,emptying,741
+fathom,linear_unit,9
+due_process,proceeding,10
+barrier,rail,7
+activity,music,731
+music,vocal_music,731
+singing,vocal_music,731
+cover,covering,732
+animal_tissue,nervous_tissue,745
+cranial_nerve,nerve,745
+cranial_nerve,facial,745
+military_action,war,748
+21,large_integer,750
+elm,tree,753
+beach,geological_formation,755
+novelist,writer,755
+character,imaginary_being,5
+unit_of_measurement,volume_unit,761
+liquid_unit,volume_unit,761
+United_States_liquid_unit,liquid_unit,761
+United_States_liquid_unit,fifth,761
+piece,piece_of_cloth,762
+royal,sail,762
+piece_of_cloth,sail,762

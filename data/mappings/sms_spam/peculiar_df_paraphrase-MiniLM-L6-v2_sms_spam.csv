@@ -1,0 +1,809 @@
+level_0,level_1,flagged_columns
+block,cake,"24, 94, 294, 344"
+moon,satellite,"41, 163, 183, 305"
+celestial_body,satellite,"41, 163, 183, 305"
+beverage,coffee,"4, 67, 271, 350"
+choice,vote,"85, 125, 195"
+attribute,space,"90, 159, 377"
+adornment,decoration,"80, 269, 323"
+horizontal_surface,platform,"68, 250, 349"
+deck,platform,"68, 250, 349"
+drug,narcotic,"73, 198, 282"
+large_indefinite_quantity,loads,"6, 242, 263"
+narcotic,opiate,"73, 198, 282"
+morphine,opiate,"73, 198, 282"
+tree,woody_plant,"111, 233, 310"
+address,code,"121, 177, 194"
+map,representation,"13, 127, 384"
+gathering,rally,"144, 185, 188"
+action,fetch,"160, 277, 365"
+lunch,meal,"44, 52, 206"
+laptop,portable_computer,"179, 249, 351"
+digital_computer,personal_computer,"179, 249, 351"
+computer,digital_computer,"179, 249, 351"
+burger,chief_justice,"47, 125, 163"
+feed,food,"51, 193, 336"
+cud,feed,"51, 193, 336"
+passage,way,"40, 78, 299"
+passage,passageway,"40, 78, 299"
+arcade,passageway,"40, 78, 299"
+crustacean,decapod_crustacean,"40, 81, 169"
+arthropod,crustacean,"40, 81, 169"
+crab,decapod_crustacean,"40, 81, 169"
+adornment,jewelry,"80, 269, 323"
+jewelry,pin,"80, 269, 323"
+father,pop,"248, 288, 365"
+mini,skirt,"219, 296, 312"
+garment,skirt,"219, 296, 312"
+personal_computer,portable_computer,"179, 249, 351"
+urn,vase,"33, 74"
+box,mailbox,"29, 355"
+head_of_state,premier,"26, 97"
+head_of_state,representative,"26, 97"
+babe,child,"26, 168"
+life,time_period,"23, 232"
+days,life,"23, 232"
+jar,vase,"33, 74"
+park,tract,"25, 80"
+dog,doggy,"25, 269"
+colour,material,"242, 284"
+decoration,hanging,"238, 349"
+homicide,killing,"231, 257"
+change_of_state,termination,"231, 257"
+killing,termination,"231, 257"
+homicide,murder,"231, 257"
+bay,body_of_water,"221, 306"
+divorce,separation,"224, 309"
+group_action,separation,"224, 309"
+jar,vessel,"33, 74"
+vascular_plant,weed,"32, 151"
+cooking,frying,"217, 361"
+chemical,fraction,"218, 285"
+attempt,best,"211, 227"
+enlisted_man,enlisted_person,"212, 285"
+enlisted_person,serviceman,"212, 285"
+enlisted_man,private,"212, 285"
+attack,charge,"204, 276"
+activity,operation,"204, 276"
+month,time_period,"205, 325"
+idealist,romantic,"200, 378"
+person,visionary,"200, 378"
+attack,operation,"204, 276"
+breaker,quarryman,"197, 199"
+compartment,space,"200, 259"
+cell,compartment,"200, 259"
+idealist,visionary,"200, 378"
+large_indefinite_quantity,lots,"251, 328"
+group,system,"260, 286"
+bathing,diversion,"266, 276"
+fee,toll,"291, 298"
+car,motor_vehicle,"290, 374"
+scale,standard,"301, 369"
+craftsman,skilled_worker,"301, 373"
+craftsman,potter,"301, 373"
+hostel,hotel,"36, 194"
+emblem,flag,"37, 85"
+athletic_facility,facility,"39, 120"
+athletic_facility,gym,"39, 120"
+Holy_Order,priest,"35, 238"
+archpriest,usher,"35, 238"
+archpriest,priest,"35, 238"
+thing,unit,"193, 248"
+macromolecule,molecule,"193, 248"
+quarryman,worker,"197, 199"
+crystal,solid,"189, 226"
+molecule,unit,"193, 248"
+cross,structure,"186, 207"
+crystal,ice,"189, 226"
+account,record,"180, 284"
+cook,skilled_worker,"181, 372"
+index,scale,"301, 369"
+liquor,vodka,"307, 346"
+part,rest,"48, 135"
+artifact,marker,"50, 167"
+bookmark,marker,"50, 167"
+term,time_period,"46, 120"
+school_term,term,"46, 120"
+school_term,semester,"46, 120"
+alcohol,liquor,"307, 346"
+break,happening,"48, 342"
+badminton,doubles,"48, 308"
+cube,die,"43, 340"
+block,cube,"43, 340"
+conversation,talking,"344, 358"
+blow,kick,"45, 313"
+animation,being,"330, 368"
+draw,gully,"11, 142"
+gully,valley,"11, 142"
+natural_depression,valley,"11, 142"
+electronic_communication,email,"177, 313"
+news,update,"177, 216"
+stolen_property,transferred_property,"164, 365"
+booty,stolen_property,"164, 365"
+surfing,water_sport,"16, 194"
+beginning,start,"161, 319"
+liliaceous_plant,tulip,"151, 308"
+impression,intuition,"143, 145"
+idea,impression,"143, 145"
+season,summer,"15, 205"
+heart,intuition,"143, 145"
+army_unit,military_unit,"136, 288"
+artillery,battery,"136, 288"
+character,type,"137, 238"
+bold,font,"137, 238"
+font,type,"137, 238"
+person,straight,"138, 281"
+context,environment,"130, 166"
+army_unit,artillery,"136, 288"
+beginning,birth,"61, 263"
+beginning,point,"61, 263"
+blemish,nick,"62, 160"
+blank,character,"57, 353"
+bird,meat,"59, 200"
+chicken,poultry,"59, 200"
+bird,poultry,"59, 200"
+aerosol,smoke,"56, 210"
+cloud,physical_phenomenon,"56, 210"
+aerosol,cloud,"56, 210"
+chemical,explosive,"56, 269"
+insufficiency,shortage,"56, 127"
+amount,insufficiency,"56, 127"
+garden,orchard,"54, 159"
+drop,tear,"129, 203"
+drop,small_indefinite_quantity,"129, 203"
+conditions,context,"130, 166"
+band,social_group,"126, 294"
+bus,public_transport,"128, 350"
+cut,share,"117, 289"
+bailiff,official,"117, 158"
+sleep,sleeping,"118, 209"
+connection,instrumentality,"356, 364"
+commercial_enterprise,shipping,"115, 280"
+commerce,commercial_enterprise,"115, 280"
+sound,tick,"116, 138"
+dining,eating,"112, 133"
+booking,employment,"112, 162"
+body_waste,vomit,"113, 238"
+holiday,legal_holiday,"107, 133"
+coca,shrub,"110, 146"
+express,mail,"2, 70"
+legal_holiday,thanksgiving,"107, 133"
+channel,transmission,"2, 58"
+costa,structure,"1, 338"
+pig,swine,"6, 202"
+paper,wallpaper,"75, 187"
+even-toed_ungulate,swine,"6, 202"
+detective,policeman,"69, 134"
+defender,lawman,"69, 134"
+detective,dick,"69, 134"
+lawman,policeman,"69, 134"
+gold,precious_metal,"71, 111"
+precious_metal,valuable,"71, 111"
+disputant,reformer,"65, 272"
+disputant,person,"65, 272"
+invitation,letter,"65, 358"
+invitation,invite,"65, 358"
+equipment,photographic_equipment,"5, 220"
+appearance,blemish,"62, 160"
+invitation,request,"65, 358"
+dry,reformer,"65, 272"
+ass,body_part,"101, 124"
+fever,symptom,"102, 293"
+physical_property,weight,"97, 114"
+indefinite_quantity,limit,"93, 383"
+limit,peak,"93, 383"
+floppy,magnetic_disk,"12, 152"
+readiness,ready,"88, 255"
+cd,metallic_element,"84, 343"
+camera,photographic_equipment,"5, 220"
+feeling,sadness,"86, 357"
+regret,sadness,"86, 357"
+beverage,tea,"82, 234"
+device,key,"77, 123"
+la,metallic_element,"338, 354"
+capital,stock,"337, 377"
+bag,container,"335, 362"
+cabin,compartment,"10, 157"
+compartment,room,"10, 157"
+plan,schedule,"11, 71"
+den,habitation,"19, 339"
+habitat,habitation,"19, 339"
+screen,surface,"22, 259"
+environment,habitat,"19, 339"
+environment,geographical_area,"19, 339"
+device,memory_device,"12, 152"
+magnetic_disk,memory_device,"12, 152"
+landline,telephone_line,"356, 364"
+geological_formation,natural_depression,"11, 142"
+idiot,simpleton,"6, 99"
+feast_day,holiday,"8, 227"
+feast_day,movable_feast,"8, 227"
+easter,movable_feast,"8, 227"
+clear,innocence,"9, 264"
+condition,innocence,"9, 264"
+connection,telephone_line,"356, 364"
+beverage,milk,383
+act,leaving,1
+chain,series,1
+desire,wishing,3
+desire,feeling,3
+contestant,player,4
+flash,happening,5
+precipitation,rain,5
+actor,heavy,6
+copy,written_record,18
+negative_stimulus,worry,18
+people,poor,20
+concept,rule,21
+cavity,structure,22
+cavity,tubular_cavity,22
+throat,tubular_cavity,22
+blah,grandiosity,333
+gratification,satisfaction,11
+intemperance,spree,11
+change,satisfaction,11
+bathe,swimming,14
+internal_organ,stomach,16
+internal_organ,organ,16
+ammunition,round,17
+ammunition,weaponry,17
+religious_ceremony,rite,332
+activity,ceremony,332
+boundary,line,333
+boundary,margin,333
+expressive_style,grandiosity,333
+container,cup,11
+indulgence,intemperance,11
+gratification,indulgence,11
+propulsion,throw,329
+area,body_part,330
+area,quick,330
+club_drug,controlled_substance,331
+gamma_hydroxybutyrate,max,331
+club_drug,gamma_hydroxybutyrate,331
+large_indefinite_quantity,maximum,331
+ceremony,religious_ceremony,332
+land,plain,90
+flat,plain,90
+freak,mutant,90
+mutant,organism,90
+music,vocal_music,91
+activity,music,91
+singing,vocal_music,91
+karaoke,singing,91
+magnitude_relation,relation,87
+magnitude_relation,rate,87
+sale,sell,87
+assets,sum,89
+gain,sum,89
+financial_gain,gain,89
+financial_gain,income,89
+income,profit,89
+process,processing,81
+operation,sorting,81
+data_processing,processing,81
+data_processing,operation,81
+bin,container,81
+precipitation,snow,83
+gender,grammatical_category,83
+1000,large_integer,87
+heading,line,376
+commissioned_military_officer,major,379
+mother,mummy,380
+camcorder,television_camera,381
+baseball_team,club,76
+mountain,natural_elevation,79
+ben,mountain,79
+category,sort,81
+British_monetary_unit,monetary_unit,64
+accomplishment,pass,65
+big_cat,feline,66
+big_cat,panther,66
+American_state,id,70
+condition,wetness,72
+wet,wetness,72
+night,time_period,75
+end,expiry,100
+mall,walk,103
+attraction,force,104
+force,physical_phenomenon,104
+crazy,lunatic,63
+lunatic,sick_person,63
+point,source,63
+British_monetary_unit,bob,64
+environment,sphere,97
+locomotion,walk,97
+growing,organic_process,98
+external_body_part,extremity,99
+extremity,hand,99
+guardianship,hands,99
+duty,social_control,99
+duty,guardianship,99
+electromagnetic_unit,inductance_unit,92
+henry,inductance_unit,92
+act,stay,92
+doctor,medical_practitioner,94
+disorder,physical_condition,95
+disorder,ill,95
+large_indefinite_quantity,pack,96
+kingdom,sphere,97
+airfield,airport,121
+airfield,facility,121
+husk,sheath,122
+husk,pod,122
+covering,sheath,122
+stand,support,122
+sec,time_unit,123
+culture,taste,123
+ocean_trip,water_travel,114
+cruise,ocean_trip,114
+travel,water_travel,114
+partner,relative,114
+indefinite_quantity,worth,114
+board,surface,117
+board,dartboard,117
+animal_skin,fell,119
+100,large_integer,108
+action,aggression,109
+aggression,violence,109
+acoustic_device,device,110
+acoustic_device,bell,110
+flight,formation,111
+noise,sound,112
+din,noise,112
+baseball_team,team,76
+attraction,gravity,104
+body_part,tissue,105
+animal_tissue,connective_tissue,105
+bone,connective_tissue,105
+animal_tissue,tissue,105
+bone,tooth,105
+driving,golf_stroke,106
+accusation,charge,57
+charge,pleading,57
+pleading,statement,57
+aircraft,heavier-than-air_craft,60
+aircraft,craft,60
+heavier-than-air_craft,plane,60
+prey,victim,61
+unfortunate,victim,61
+friendship,relationship,55
+relationship,state,55
+bovid,ruminant,55
+bovid,goat_antelope,55
+goat_antelope,takin,55
+even-toed_ungulate,ruminant,55
+macho,male,57
+accusation,blame,57
+percept,representation,128
+click,sound,128
+cry,screaming,129
+consumer,customer,129
+ending,morpheme,130
+language_unit,morpheme,130
+building,medical_building,54
+hospital,medical_building,54
+basic_cognitive_process,discrimination,123
+discrimination,taste,123
+culture,letters,123
+dinner,meal,124
+educational_institution,institution,124
+educational_institution,school,124
+percept,visual_percept,128
+sight,visual_percept,128
+causing,sending,147
+fee,tuition,148
+budget,fund,148
+God,spiritual_being,148
+God,lord,148
+fact,truth,149
+cast,gathering,150
+flower,reproductive_structure,151
+bad_person,wrongdoer,144
+bad_person,person,144
+deceiver,phony,144
+deceiver,wrongdoer,144
+time_period,work_time,145
+hours,work_time,145
+payment,spending,146
+act,causing,147
+deal,transaction,138
+garage,outbuilding,139
+building,outbuilding,139
+clothing,woman's_clothing,140
+dress,woman's_clothing,140
+belly,body_part,140
+gathering,meeting,141
+attribute,personality,144
+crack,opening,131
+opening,space,131
+chatter,talk,132
+armament,weaponry,133
+armament,arsenal,133
+collection,package,135
+gent,gentleman,138
+coldness,cool,138
+boat,vessel,172
+craft,vessel,172
+motivation,psychological_feature,173
+rational_motive,reason,173
+motivation,rational_motive,173
+fancy,misconception,174
+idea,misconception,174
+bundle,collection,175
+aristocrat,princess,168
+journey,ride,170
+good,morality,171
+morality,quality,171
+good,virtue,171
+cardinal_virtue,virtue,171
+cardinal_virtue,theological_virtue,171
+religion,theological_virtue,171
+material,rock,157
+change_of_location,movement,161
+advance,change_of_location,161
+action,taking,161
+Gregorian_calendar_month,sept,164
+simpleton,stupid,164
+14,large_integer,164
+colours,emblem,165
+bud,flower,151
+feeling,shame,153
+norm,standard,154
+alcohol,wine,155
+bat,placental,156
+batholith,igneous_rock,157
+igneous_rock,rock,157
+batholith,granite,157
+group,multitude,53
+following,multitude,53
+injury,wound,179
+ill_health,injury,179
+ache,pain,181
+dad,father,182
+card,paper,184
+electronic_communication,messaging,185
+management,social_control,49
+duty,role,49
+duty,work,49
+polo,traveler,50
+butt,stock,51
+handle,stock,51
+format,information,53
+contents,table,53
+bite,wound,179
+mariner,officer,41
+facial_expression,smiling,42
+bowl,vessel,43
+meal,nutriment,44
+hour,twilight,48
+ken,knowing,48
+people,sick,49
+innings,turn,176
+gay,person,176
+emotion,fear,176
+office,place_of_business,177
+announcement,statement,177
+embrace,hug,178
+time_period,week,178
+message,reminder,178
+disk,dot,38
+disk,round_shape,38
+church,religion,40
+institution,religion,40
+person,ruler,41
+ruler,sovereign,41
+king,sovereign,41
+mariner,sailor,41
+blow,impact,196
+island,java,35
+island,land,35
+edible_fruit,fruit,36
+citrus,orange,36
+citrus,edible_fruit,36
+breathing,smoking,36
+bodily_process,breathing,36
+acquiring,receipt,190
+caring,love,190
+drive,propulsion,191
+chill,coldness,192
+road,thoroughfare,194
+street,thoroughfare,194
+blow,slap,196
+contact,impact,196
+laugh,utterance,185
+captain,commissioned_military_officer,186
+meaning,moral,187
+drupe,drupelet,189
+drupe,fruit,189
+blackberry,drupelet,189
+berry,edible_fruit,189
+berry,blackberry,189
+gardener,horticulturist,216
+viola,violet,219
+herb,viola,219
+monthly,series,220
+pic,show,220
+pic,product,220
+photo,representation,220
+affair,ceremony,221
+change,change_of_integrity,208
+nap,time_period,209
+physical_condition,sleep,209
+city,municipality,213
+motion,sitting,214
+mom,mother,215
+expert,person,216
+expert,horticulturist,216
+common,tract,201
+area_unit,unit_of_measurement,202
+area_unit,em,202
+amp,current_unit,204
+current_unit,electromagnetic_unit,204
+commerce,marketing,206
+change_of_integrity,separation,208
+removal,separation,208
+mate,officer,41
+sailor,skilled_worker,41
+nutriment,treat,197
+Lady,female_aristocrat,200
+aristocrat,female_aristocrat,200
+Lady,duchess,200
+computer_memory_unit,kb,201
+computer_memory_unit,unit_of_measurement,201
+emotional_state,happiness,239
+emotion,emotional_state,239
+decision_making,pick,239
+aunty,kinswoman,239
+bill,list,240
+bill,menu,240
+amount,number,241
+municipality,town,241
+cumin,herb,235
+browse,vegetation,236
+collection,vegetation,236
+access,code,237
+access,backdoor,237
+public_transport,train,238
+child,juvenile,238
+juvenile,person,238
+award,symbol,225
+drinker,drunk,226
+consumer,drinker,226
+function,operator,228
+badminton,singles,229
+bodily_process,breath,230
+goal,purpose,232
+mistreatment,using,232
+ceremony,wedding,221
+affair,social_event,221
+message,request,221
+blind,people,222
+honey,sweetening,223
+academic_degree,award,225
+academic_degree,bachelor's_degree,225
+ab,bachelor's_degree,225
+biz,occupation,32
+Gregorian_calendar_month,march,34
+abstinence,self-denial,245
+abstinence,fast,245
+sugar,sweetening,246
+sup,taste,246
+small_indefinite_quantity,taste,246
+Holy_Order,exorcist,246
+daddy,father,29
+analysis,investigation,30
+chemical_analysis,dating,30
+analysis,chemical_analysis,30
+folks,kin,30
+message,offering,31
+ad,promotion,31
+message,promotion,31
+contact,touch,24
+regular_payment,salary,25
+building,theatre,26
+gift,prize,27
+doc,medical_practitioner,28
+disease,malignancy,29
+malignancy,malignant_tumor,29
+cancer,malignant_tumor,29
+quality,worth,243
+price,value,243
+value,worth,243
+bout,part,244
+concept,part,244
+happening,marvel,245
+control,self-denial,245
+moan,utterance,22
+caller,visitor,265
+artifact,fixture,266
+fixture,plumbing_fixture,266
+plumbing_fixture,shower,266
+creation,porn,267
+complex_number,real,267
+geological_process,wearing,268
+geological_process,natural_process,268
+intruder,unwelcome_person,261
+communication,exam,261
+carry,transportation,262
+dial,face,265
+side,surface,265
+front,side,265
+face,front,265
+traveler,visitor,265
+planning,preparation,255
+collecting,grouping,256
+activity,grouping,256
+barrier,obstruction,258
+barrier,movable_barrier,258
+door,movable_barrier,258
+obstruction,structure,258
+intruder,stranger,261
+strip,tape,247
+canary,informer,252
+assertion,claim,253
+fuel,petrol,254
+fuel,substance,254
+hydrocarbon,organic_compound,254
+hydrocarbon,petrol,254
+activity,preparation,255
+ending,result,285
+consequence,result,285
+consequence,reward,285
+promise,speech_act,287
+difference,inequality,289
+disparity,gap,289
+difference,quality,289
+disparity,inequality,289
+charge,levy,279
+charge,liabilities,279
+pressure_unit,unit_of_measurement,281
+atm,pressure_unit,281
+celestial_body,planet,282
+earth,terrestrial_planet,282
+planet,terrestrial_planet,282
+liquid,water,283
+euro,monetary_unit,275
+educator,teacher,275
+educator,professional,275
+activity,leadership,275
+floor_cover,mat,278
+covering,floor_cover,278
+levy,tax,279
+rates,tax,279
+assertion,avowal,268
+affirmative,avowal,268
+affirmative,yes,268
+parking,room,270
+position,room,270
+hop,jump,273
+jump,propulsion,273
+password,secret,274
+holding,possession,303
+physical_property,reflection,304
+echo,reflection,304
+creator,person,304
+film_maker,producer,304
+film_maker,warner,304
+creator,producer,304
+digit,seven,305
+annuity_in_advance,rent,301
+annuity,annuity_in_advance,301
+annuity,regular_payment,301
+fair,show,302
+commercial_document,ticket,302
+commercial_document,document,302
+South_Korean_monetary_unit,won,302
+South_Korean_monetary_unit,monetary_unit,302
+cat,feline,295
+positive_stimulus,stimulation,296
+bonus,positive_stimulus,296
+affairs,concern,297
+organization,party,298
+building,restaurant,299
+cafe,restaurant,299
+temp,worker,300
+American_state,jersey,289
+leave,time_off,289
+group_action,military_action,291
+fight,military_action,291
+field_game,hockey,292
+field_game,outdoor_game,292
+headache,negative_stimulus,293
+broadcasting,radio,294
+notation,writing,322
+concoction,foodstuff,322
+concoction,mix,322
+couple,pair,324
+gathering,pair,324
+spouse,wife,324
+chief_justice,jay,326
+daytime,time_period,327
+custom,ritual,318
+supporter,voucher,319
+content,issue,320
+activity,help,320
+common_fraction,half,321
+common_fraction,fraction,321
+cancel,musical_notation,322
+musical_notation,notation,322
+cc,metric_capacity_unit,315
+classic,creation,315
+natural_object,rock,316
+log,wood,317
+plant_material,wood,317
+material,plant_material,317
+bridal,marriage,318
+marriage,ritual,318
+digit,integer,305
+force,men,308
+action,state,311
+action,swing,311
+body,university,313
+computer_network,internet,314
+assets,security,315
+insurance,security,315
+electronic_equipment,television_equipment,381
+television_camera,television_equipment,381
+lingerie,underwear,382
+undergarment,underwear,382
+garment,undergarment,382
+language_unit,name,382
+brand,name,382
+organism,somebody,7
+Asian_country,country,347
+currency,medium_of_exchange,348
+cash,currency,348
+natural_process,phase_change,351
+freezing,phase_change,351
+cold,communicable_disease,351
+short,tract,352
+lifetime,time_period,356
+narration,telling,344
+narration,report,344
+informing,report,344
+cartoon,wit,345
+body_part,buns,346
+eggs,foodstuff,347
+Asian_country,china,347
+administrative_district,country,347
+approval,credit,334
+locomotion,motion,334
+locomotion,walking,334
+choice,willing,339
+final,match,340
+contest,match,340
+content,wisdom,341
+jazz,talk,343
+normal,practice,371
+content,thought,372
+decay,unsoundness,375
+decay,deterioration,375
+condition,unsoundness,375
+deterioration,wear,375
+heading,title,376
+line,text,376
+accountancy,cost_accounting,367
+body_covering,covering,367
+body_covering,hair,367
+avatar,personification,367
+person,personification,367
+costs,reimbursement,367
+compensation,reimbursement,367
+delivery,transportation,370
+decoration,flower_arrangement,360
+flower_arrangement,lei,360
+achromatic_color,color,360
+achromatic_color,black,360
+kind,type,363
+day,tomorrow,366
+accountancy,occupation,367
+cost_accounting,costing,367
+fine,penalty,9
+payment,penalty,9
+gamble,stake,11
+jackpot,stake,11
+miss,woman,357
+mercantile_establishment,shop,359
+mercantile_establishment,place_of_business,359
+arrangement,flower_arrangement,360

@@ -1,0 +1,58 @@
+# Section 4: mapping-parameter calibration on the STSBenchmark development split.
+# Fixed before running.
+#
+# The paper selects (rho, tau, delta) on the first 100 STSBenchmark *test* pairs
+# (Section 4). This experiment repeats the calibration on development pairs only,
+# with the same models, grid, tuning grid, flagging rule and selection criterion,
+# to test whether the selected configuration depends on test data.
+#
+# Seed words: a fixed 1,000-word subset of the Emotion seed list, in the order of
+# that list (data/seed_words/emotion_original_first1000.pkl).
+#
+# Mapping construction: scripts/calibration_dev/grid.py, which reproduces the
+# shipped 20 Newsgroups mappings of all-MiniLM-L6-v2 and all-mpnet-base-v2 with
+# assignment Jaccard 0.977 and 0.976 (results/calibration_dev/builder_validation.json).
+
+seed_words: data/seed_words/emotion_original_first1000.pkl
+
+models:
+  - bhadresh-savani/roberta-base-emotion       # final-layer [CLS] state, as in the original
+  - all-mpnet-base-v2
+  - all-distilroberta-v1
+  - all-MiniLM-L12-v2
+
+grid:
+  rho: [5, 10, 15, 20]
+  tau: [50, 100, 150]
+  delta: [0.01, 0.05, 0.1, 0.15]
+
+tuning:
+  boost: [1.0, 1.2, 1.5, 1.8, 2.0]
+  dampen: [0.5, 0.8, 1.0]          # the values used for selection in the paper
+  similarity_threshold: 0.7         # token-descriptor cosine, >=
+  tokenizer: "re.findall(r'\\b\\w+\\b', text.lower())"
+  stopwords: inline list of scripts/calibration/evaluate_grid_stsb.py
+
+data:
+  hf_id: PhilipMay/stsb_multi_mt
+  revision: 3acaa3dd8c91649e0b8e627ffad891f059e47c8c
+  gold_scale: 5.0
+
+splits:
+  primary: dev_all        # all 1,500 development pairs
+  secondary:
+    - dev_first100        # first 100 development pairs (same size as the original)
+    - test_first100       # first 100 test pairs: fidelity check against the original run only
+
+selection:
+  score: median over models and (boost, dampen) settings of the change in Pearson
+         correlation from the untuned embeddings
+  ties: grid points whose score equals the maximum within 1e-9
+  tie_break: [paper configuration (5, 100, 0.01) if tied, tau = 100, smaller rho, smaller delta]
+
+decision:
+  same: the selected point is (5, 100, 0.01) -> development-only calibration selects
+        the configuration used in the paper
+  different: report the development-selected configuration; evaluations built on the
+             paper configuration are then not reproduced by development-only calibration
+  fidelity: report whether test_first100 with the rebuilt mappings selects rho = 5, delta = 0.01

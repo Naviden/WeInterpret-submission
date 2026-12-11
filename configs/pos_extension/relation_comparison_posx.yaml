@@ -1,0 +1,67 @@
+# Experiment 7 (pos_extension), Part C, treatment arm X. Experiment 3 protocol with a
+# part-of-speech-extended 5,000-lemma pool and mfs-posx. Control arm: configs/method_comparison.yaml.
+research_question: does_weinterpret_find_more_informative_dimensions
+evidence_tier: publication_evidence
+dataset: wordnet-heldout-relations
+split: held_out
+primary_metric: held_out_relation_auc
+statistical_unit: relation
+top_level_replicate: seed
+embedding_models:
+- all-mpnet-base-v2
+- all-MiniLM-L6-v2
+sense_strategy: mfs-posx
+cache_paths: true
+vocabulary:
+  n_words: 1000
+  frame: pos_extended
+  composition:
+    n: 2500
+    v: 1250
+    a: 1000
+    r: 250
+  mode: random
+  seed: 42
+discovery_fraction: 0.6
+weinterpret:
+  top_percent: 5.0
+  min_count: 100
+  normalization: rsca
+  top_threshold: 0.05
+  tie_tolerance: 1.0e-12
+max_relations: 25
+min_target_pairs: 3
+min_pairs_per_class: 10
+max_pairs_per_class: 60
+max_abs_pair_smd: 0.1
+min_eligible_relations: 10
+dims_per_relation: 2
+secondary_dims_per_relation:
+- 1
+- 3
+primary_methods:
+- weinterpret_rsca
+- frequency_only
+- mean_difference
+- matched_random
+corpus: 20newsgroups
+corpus_window: document_level
+corpus_content_sha256: 66ac5979202d70007260c3163381816520a8a062c88cf673f5cb9c3537b9e2df
+enforce_structural_budget: true
+stability:
+  enabled: true
+  top_k: 5
+replication:
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+statistics:
+  paired_test: wilcoxon
+  alternative: greater
+  confidence_level: 0.95
+  bootstrap_resamples: 10000
+  correction: holm
+  alpha: 0.05

@@ -1,0 +1,42 @@
+{
+  "results/ablation": {
+    "n_original_files": 1,
+    "sha256_of_sorted_source_index": "a34ba95a2d98bee438c7e268c8fd947dd94feea97db7fdd2b5530ce4d679896d"
+  },
+  "results/classification": {
+    "n_original_files": 31,
+    "sha256_of_sorted_source_index": "b7e6a1b3d006190e82a4c74c85527323105ee9a1d540e67a7660709856c86be0"
+  },
+  "results/pos_extension/gate.json": {
+    "n_original_files": 1,
+    "sha256_of_sorted_source_index": "81a9ac59698e42306fd4b064cee30ae3f41351198f4e8243119e1e98c7c5132f"
+  },
+  "results/pos_extension/mapping_stability_nouns": {
+    "n_original_files": 574,
+    "sha256_of_sorted_source_index": "c5a0f3f479c08c207d387926c4c4aa85186f6fc8eadcb961da3ae45dbfd10808"
+  },
+  "results/pos_extension/mapping_stability_posx": {
+    "n_original_files": 574,
+    "sha256_of_sorted_source_index": "7328271ef6c4347eb975736f91908afcbabeac4b302aacfc7df2fe845dcd90fd"
+  },
+  "results/pos_extension/relation_comparison_nouns": {
+    "n_original_files": 1,
+    "sha256_of_sorted_source_index": "f4133dee9e6947a18e666ea9aab9465f0127f9bd65827fd6c5277c4f28010ec6"
+  },
+  "results/pos_extension/relation_comparison_posx": {
+    "n_original_files": 1,
+    "sha256_of_sorted_source_index": "7ac32e2b0659dd6bef5c63cb16195b042d6e1190919c785e2745bee61c00eec4"
+  },
+  "results/relation_comparison/primary": {
+    "n_original_files": 8,
+    "sha256_of_sorted_source_index": "41e9ccaf43d12198accc3e0c4bee603d2c5ce03f522fd97e54a833e359128018"
+  },
+  "results/relation_grid": {
+    "n_original_files": 20,
+    "sha256_of_sorted_source_index": "8a570591678061b42a0653e2a92e0dea7506dbc80515e9e9318fa46eedae4135"
+  },
+  "results/semantic_similarity": {
+    "n_original_files": 6,
+    "sha256_of_sorted_source_index": "441b835774b730a10e1b59afb6627fa81349aceaed3fb62638b62d98e1676df4"
+  }
+}

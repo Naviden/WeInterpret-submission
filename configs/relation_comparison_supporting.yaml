@@ -1,0 +1,74 @@
+# Section 5.2, supporting representation-space comparison: the complete
+# WeInterpret procedure applied to native, SPINE and POLAR coordinates, with
+# candidate relations ranked by WeInterpret's discovery mapping (five splits).
+# Unlike the primary comparison, relation selection here depends on the method.
+
+research_question: weinterpret_across_representation_spaces
+evidence_tier: publication_evidence
+dataset: wordnet-heldout-relations
+split: held_out
+
+primary_metric: held_out_relation_auc
+statistical_unit: relation
+top_level_replicate: seed
+
+embedding_models:
+  - all-mpnet-base-v2
+  - spine:all-mpnet-base-v2
+  - polar:all-mpnet-base-v2
+  - all-MiniLM-L6-v2
+  - spine:all-MiniLM-L6-v2
+  - polar:all-MiniLM-L6-v2
+
+transformed_spaces:
+  fit_vocabulary: data/fit_vocabulary/wordnet_nouns.json
+  spine: {hidden: 1000, rho: 0.15, lambda_asl: 1.0, lambda_psl: 1.0, epochs: 20, batch_size: 512,
+          learning_rate: 0.001, noise: 0.2, seed: 0}
+  polar: {n_axes: 500, selection: variance, seed: 0}
+
+sense_strategy: mfs
+cache_paths: true
+
+vocabulary: {n_words: 1000, pool_size: 5000, mode: random, seed: 42}
+discovery_fraction: 0.6
+
+weinterpret:
+  top_percent: 5.0
+  min_count: 100
+  normalization: rsca
+  top_threshold: 0.05          # delta used for the mapping that ranks candidate relations
+  tie_tolerance: 1.0e-12
+
+max_relations: 25
+min_target_pairs: 3
+min_pairs_per_class: 10
+max_pairs_per_class: 60
+max_abs_pair_smd: 0.10
+min_eligible_relations: 10
+
+dims_per_relation: 2
+secondary_dims_per_relation: [1, 3]
+
+primary_methods:
+  - weinterpret_rsca
+  - frequency_only
+  - mean_difference
+  - matched_random
+
+corpus: 20newsgroups
+corpus_window: document_level
+corpus_content_sha256: 66ac5979202d70007260c3163381816520a8a062c88cf673f5cb9c3537b9e2df
+enforce_structural_budget: true
+
+stability:
+  enabled: true
+  top_k: 5
+
+replication:
+  seeds: [0, 1, 2, 3, 4]
+
+statistics:
+  paired_test: wilcoxon
+  alternative: greater
+
+equivalence_margin: 0.02

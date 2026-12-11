@@ -1,0 +1,50 @@
+# Experiment 7 (pos_extension), Part B. Treatment arm X: part-of-speech-extended frame, mfs-posx.
+# Experiment 4 protocol, primary condition only. See configs/pos_extension/design.yaml.
+evidence_tier: publication_evidence
+research_question: are_the_mappings_stable_across_independent_samples
+dataset: wordnet-pos-extended
+split: independent_sample
+embedding_models:
+- all-mpnet-base-v2
+- all-MiniLM-L6-v2
+sense_strategy: mfs-posx
+cache_paths: true
+sample_mode: independent
+vocabulary:
+  n_words: 500
+  frame: pos_extended
+  composition:
+    n: 1000
+    v: 500
+    a: 400
+    r: 100
+  mode: random
+vocabulary_frame_sha256: 88dcb34f384b027f6502350ccdfe69fd68956a506bc58ea7e5895efa11db3b7d
+replicate_seed_base: 1000
+n_replicates: 20
+weinterpret:
+  top_percent: 5.0
+  min_count: 100
+  normalization: rsca
+  top_threshold: 0.05
+  tie_tolerance: 1.0e-12
+primary_methods:
+- weinterpret_rsca
+- frequency_only
+- mean_difference
+- matched_random
+dims_per_relation: 2
+secondary_dims_per_relation:
+- 1
+- 3
+min_shared_relations: 10
+statistical_unit: replicate_pair
+top_level_replicate: replicate_pair
+primary_metric: chance_corrected_topk_agreement
+statistics:
+  paired_test: wilcoxon
+  alternative: two-sided
+  confidence_level: 0.95
+  bootstrap_resamples: 10000
+  correction: holm
+  alpha: 0.05

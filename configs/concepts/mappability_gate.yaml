@@ -1,0 +1,40 @@
+# Experiment 6 - FROZEN mappability gate.
+#
+# Written and committed BEFORE the gate was run. Mappability is decided from
+# ontology and discovery information only: no validation accuracy, no classifier
+# coefficient, no test outcome enters any threshold below. A class that fails is
+# reported as unmappable; its concept specification is NOT revised afterwards.
+
+gate_version: 1
+frozen_before_running: true
+uses_downstream_performance: false
+
+thresholds:
+  # A class needs enough WordNet relations to define a dimension set at all.
+  min_eligible_relations: 10
+  # It must be able to supply the full preregistered dimension count.
+  min_eligible_dimensions: 8
+  # Stability across independent discovery-vocabulary samples: the same class
+  # should select overlapping dimensions when the vocabulary is redrawn.
+  n_discovery_samples: 3
+  discovery_sample_size: 500
+  # Chance-corrected top-k agreement, using the exact expected Jaccard of two
+  # independent uniform k-subsets (src/evaluation/mapping_reproducibility).
+  min_chance_corrected_topk_overlap: 0.20
+  # Polarity must not flip between samples.
+  min_polarity_consistency: 0.67
+  # Every method AND the matched-random control must supply the same count.
+  require_equal_dimension_count_across_methods: true
+
+dataset_rules:
+  emotion:
+    required: all_six_classes_pass
+    on_failure: emotion cannot be a primary dataset
+  ag_news:
+    four_pass: full primary replication
+    three_pass: >
+      analysis restricted to a preregistered mappable-class subset, reported as
+      SECONDARY
+    two_or_fewer_pass: >
+      AG News cannot support a dataset-level downstream claim; recorded as a
+      documented scope failure, not a forced experiment

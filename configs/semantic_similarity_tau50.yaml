@@ -1,0 +1,31 @@
+# Section 4: Task 4 (STS-B dimension tuning) with mappings built at tau = 50.
+# Fixed before running.
+#
+# Development-only calibration (configs/calibration_dev.yaml) selects rho = 5, tau = 50,
+# delta = 0.01; the paper's Task 4 uses tau = 100, chosen on STS-B test pairs.
+# Task 4 is the only evaluation scored on the STS-B test split, so repeating it
+# with tau = 50 mappings removes the dependence of its mapping parameters on test
+# data. Task 3 is scored on other datasets and is not repeated.
+#
+# Mappings: the 20 Newsgroups seed list (data/seed_words/list_all_words_for_20N.pkl,
+# 1,037 words) and the builder of scripts/calibration_dev/grid.py,
+# at (5, 50, 0.01) - primary - and at (5, 100, 0.01) - control, separating the effect
+# of rebuilding the mappings from the effect of tau.
+# Evaluation: the Task 4 runner (experiments/semantic_similarity/run.py) with configs/semantic_similarity.yaml
+# unchanged except for the mapping directory: pinned models and data, sigma = 0.7,
+# b, d selected on the development split by Spearman, one scoring of the 1,379 test
+# pairs, paired bootstrap (10,000), 1,000-draw random-dimension null with the same
+# seeds, Holm over six models.
+
+seed_words: data/seed_words/list_all_words_for_20N.pkl
+models: [multi-qa-mpnet-base-dot-v1, all-mpnet-base-v2, all-MiniLM-L12-v2,
+         all-MiniLM-L6-v2, paraphrase-MiniLM-L6-v2, all-distilroberta-v1]
+mappings:
+  primary: {rho: 5, tau: 50, delta: 0.01}
+  control: {rho: 5, tau: 100, delta: 0.01}
+report: |
+  For each model and both mapping sets: change in Spearman and Pearson from the
+  untuned embeddings with 95% intervals, one-sided null p and Holm-adjusted p;
+  assignment Jaccard between each rebuilt mapping and the released one.
+  The paper's Task 4 conclusion holds if no model's Holm-adjusted p is below 0.05
+  with the tau = 50 mappings.

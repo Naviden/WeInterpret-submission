@@ -1,0 +1,851 @@
+level_0,level_1,flagged_columns
+acupuncture,treatment,"31, 60, 123, 215"
+artificial_language,language,"9, 183, 273"
+communication,language,"9, 183, 273"
+artificial_language,programming_language,"9, 183, 273"
+action,taking,"11, 306, 332"
+attribute,personality,"144, 290, 295"
+identity,personality,"144, 290, 295"
+disorderliness,mess,"134, 221, 337"
+condition,disorderliness,"134, 221, 337"
+interest,security_interest,"154, 214, 281"
+mortgage,security_interest,"154, 214, 281"
+merchant,vendor,"157, 206, 270"
+impossibility,impossible,"175, 301, 363"
+art_class,course,"45, 105, 109"
+photogravure,rotogravure,"44, 263, 294"
+addition,increase,"69, 118, 315"
+addition,fluoridation,"69, 118, 315"
+impossibility,option,"175, 301, 363"
+current_intelligence,intelligence,"206, 241, 379"
+information_gathering,intelligence,"206, 241, 379"
+contact,interaction,"32, 87, 119"
+action,interaction,"32, 87, 119"
+basic,programming_language,"9, 183, 273"
+building,restaurant,"38, 97, 326"
+bloodletting,cupping,"33, 46, 162"
+addition,component,"51, 209, 261"
+allowance,share,"51, 258, 275"
+small_indefinite_quantity,tot,"230, 262, 349"
+intaglio_printing,printing,"44, 263, 294"
+intaglio_printing,photogravure,"44, 263, 294"
+bloodletting,medical_care,"33, 46, 162"
+practice,use,"249, 309"
+variola_minor_virus,variola_virus,"263, 327"
+happening,juncture,"253, 372"
+crisis,emergency,"253, 372"
+crisis,juncture,"253, 372"
+connection,relation,"264, 374"
+connection,linkage,"264, 374"
+feeling,pleasure,"260, 379"
+poxvirus,variola_virus,"263, 327"
+animal_virus,poxvirus,"263, 327"
+causal_agent,somebody,"237, 251"
+bathing,diversion,"263, 271"
+bathing,sun_bathing,"263, 271"
+link,linkage,"264, 374"
+medical_practice,practice,"249, 309"
+position,solicitorship,"34, 163"
+care,incubation,"34, 216"
+medical_practice,quackery,"249, 309"
+agenda,plan,"269, 351"
+sledding,sport,"40, 160"
+bobsledding,sledding,"40, 160"
+insight,perception,"19, 311"
+importance,significance,"23, 364"
+excursion,journey,"24, 244"
+acrodont,animal,"19, 151"
+countercoup,coup_d'etat,"19, 355"
+coup_d'etat,group_action,"19, 355"
+din,noise,"19, 82"
+cognition,perception,"19, 311"
+abbreviation,form,"246, 380"
+agenda,fare,"269, 351"
+information,stimulation,"229, 288"
+negative_stimulus,worry,"229, 288"
+negative_stimulus,stimulation,"229, 288"
+temp,worker,"216, 335"
+compartment,space,"211, 275"
+cell,compartment,"211, 275"
+fortune,misfortune,"221, 283"
+condition,fortune,"221, 283"
+energy,radiation,"202, 276"
+electromagnetic_radiation,radiation,"202, 276"
+adversity,misfortune,"221, 283"
+adversity,disaster,"221, 283"
+X-radiation,electromagnetic_radiation,"202, 276"
+energy,physical_phenomenon,"202, 276"
+bacillus,eubacteria,"56, 225"
+Bacillus_anthracis,bacillus,"56, 225"
+bad,quality,"268, 359"
+travel,walk,"311, 377"
+employment,services,"59, 94"
+employment,occupation,"59, 94"
+analysis,partitioning,"54, 292"
+analysis,reasoning,"54, 292"
+reasoning,thinking,"54, 292"
+communication,display,"308, 324"
+kiddie_porn,pornography,"57, 313"
+baby,newborn,"57, 252"
+failure,misplay,"57, 213"
+format,information,"306, 343"
+away_game,game,"39, 356"
+brightness,glare,"30, 330"
+brightness,light,"30, 330"
+stroll,walk,"311, 377"
+display,showing,"308, 324"
+standing,status,"29, 376"
+beginning,origination,"29, 360"
+deletion,expunging,"28, 149"
+enfilade_fire,gunfire,"210, 316"
+reader,scholar,"191, 277"
+intellectual,person,"191, 277"
+intellectual,scholar,"191, 277"
+football_play,pass,"197, 231"
+lateral_pass,pass,"197, 231"
+social_dancing,tarantelle,"193, 344"
+day,yesterday,"169, 341"
+goal-kick,kick,"196, 328"
+blow,kick,"196, 328"
+control,riot_control_operation,"27, 356"
+outside,region,"165, 222"
+burning,fire-raising,"166, 221"
+burning,change_of_integrity,"166, 221"
+implement,rod,"67, 259"
+locomotion,stroke,"65, 69"
+stroke,swimming_stroke,"65, 69"
+cryptography,encryption,"66, 182"
+activity,writing,"66, 182"
+cryptography,writing,"66, 182"
+journey,trip,"24, 135"
+excursion,field_trip,"24, 244"
+condition,regularization,"70, 152"
+light,visual_property,"30, 330"
+meaning,message,"30, 135"
+journey,ride,"170, 372"
+collection,set,"172, 229"
+group_action,internationalisation,"27, 49"
+note,written_record,"177, 321"
+leaner,throw,"157, 239"
+Neisseria_gonorrhoeae,bacteria,"303, 326"
+direct_primary,primary,"150, 285"
+aircraft_landing,landing,"159, 171"
+crash_landing,forced_landing,"159, 171"
+Babinski_reflex,reflex,"329, 372"
+disagreement,speech_act,"299, 334"
+aircraft_landing,forced_landing,"159, 171"
+arrival,landing,"159, 171"
+male,person,"138, 294"
+desk,table,"160, 326"
+furniture,table,"160, 326"
+disagreement,dispute,"299, 334"
+geological_phenomenon,natural_phenomenon,"101, 134"
+birth_control,planning,"136, 188"
+birth_control,contraception,"136, 188"
+motion,speeding,"76, 111"
+fight,slugfest,"79, 348"
+conflict,fight,"79, 348"
+dramatic_production,performance,"81, 186"
+days,life,"83, 232"
+life,time_period,"83, 232"
+quality,worthlessness,"64, 161"
+damn,worthlessness,"64, 161"
+transactions,written_record,"60, 101"
+deposit,geological_phenomenon,"101, 134"
+male,male_offspring,"138, 294"
+male_offspring,son,"138, 294"
+contact,touch,"139, 373"
+contact,wipe,"139, 373"
+implement,writing_implement,"142, 296"
+pencil,writing_implement,"142, 296"
+detail,respect,"142, 360"
+people,sick,"143, 282"
+surgical_contraception,tubal_ligation,"100, 189"
+quality,utility,"145, 185"
+avail,helpfulness,"145, 185"
+helpfulness,utility,"145, 185"
+act,judgment,"128, 153"
+judgment,logistic_assessment,"128, 153"
+adjustment,calibration,"123, 155"
+adjustment,synchronising,"123, 155"
+administrative_district,country,"127, 366"
+Asian_country,china,"127, 366"
+Asian_country,country,"127, 366"
+decrease,depletion,"110, 212"
+depletion,drain,"110, 212"
+placard,sign,"130, 289"
+perversion,sexual_activity,"91, 333"
+paraphilia,perversion,"91, 333"
+paraphilia,voyeurism,"91, 333"
+attribute,concept,"95, 219"
+quotient,ratio,"96, 362"
+proportion,quotient,"96, 362"
+magnitude_relation,ratio,"96, 362"
+percentage,proportion,"96, 362"
+nervousness,psychological_state,"97, 199"
+nervousness,strain,"97, 199"
+strain,tension,"97, 199"
+lighter,match,"78, 117"
+device,lighter,"78, 117"
+hypnoanalysis,psychoanalysis,"74, 184"
+criminal,principal,"115, 314"
+criminal,thief,"115, 314"
+drain,drawing_off,"110, 212"
+courtesy,politeness,"120, 243"
+extremity,hand,"113, 139"
+person,suspect,"115, 119"
+bad_person,wrongdoer,"115, 314"
+principal,wrongdoer,"115, 314"
+fastening,tying,"100, 189"
+change_of_integrity,joining,"100, 189"
+extremity,limb,"99, 247"
+sterilization,surgical_contraception,"100, 189"
+defeat,drubbing,"11, 339"
+defeat,ending,"11, 339"
+bioweapon,weapon_of_mass_destruction,"12, 56"
+Bacillus_anthracis,bioweapon,"12, 56"
+run,score,"14, 149"
+arousal,awakening,"4, 217"
+enfilade,gunfire,"6, 383"
+ligation,tying,"100, 189"
+ligation,tubal_ligation,"100, 189"
+fastening,joining,"100, 189"
+arm,limb,"99, 247"
+defense,military_action,"9, 22"
+defense,minelaying,"9, 22"
+animalcule,organism,"13, 365"
+weapon,weapon_of_mass_destruction,"12, 56"
+athletic_game,hockey_game,10
+cut,opening,3
+bag,pouch,3
+pocket,pouch,3
+grandchild,grandson,4
+grandchild,offspring,4
+essential,thing,5
+dude,man,6
+change_of_state,degradation,7
+home,residence,362
+offer,speech_act,363
+compensation,recompense,367
+payment,recompense,367
+costs,reimbursement,367
+compensation,reimbursement,367
+oppression,persecution,368
+belief,opinion,369
+action,resistance,356
+completion,graduation,357
+completion,termination,357
+angular_shape,shape,358
+angular_shape,forking,358
+mobile,river,361
+combat,hostilities,362
+battle,combat,362
+blackmail,extortion,352
+medium,print_media,331
+instrumentality,medium,331
+little,small_indefinite_quantity,332
+40,large_integer,336
+pitch,submarine_ball,337
+contact_sport,sport,337
+blue_wall_of_silence,cover-up,338
+activity,concealment,338
+concealment,cover-up,338
+gun,weapon,339
+firearm,gun,339
+autoloader,firearm,339
+autoloader,automatic_firearm,339
+automatic,automatic_firearm,339
+motion,sitting,340
+ceremony,induction,340
+appearance,reappearance,341
+appearance,happening,341
+emersion,reappearance,341
+brainstorming,group_action,341
+SCNT,biological_research,342
+mortal_sin,sin,344
+sin,transgression,344
+mortal_sin,superbia,344
+attractiveness,beguilement,344
+attractiveness,beauty,344
+appearance,beauty,344
+golf_stroke,putting,344
+pony-trekking,riding,345
+hang,reverse_hang,345
+piked_reverse_hang,reverse_hang,345
+gathering,pair,346
+large,size,101
+property,size,101
+bit,small_indefinite_quantity,102
+chronology,timeline,99
+chronology,written_record,99
+motion,return,116
+reentry,return,116
+animal-worship,worship,118
+flux,rate,103
+refuse,waste,103
+commodity,product,104
+South_Korean_monetary_unit,won,105
+South_Korean_monetary_unit,monetary_unit,105
+garment,undergarment,106
+foundation_garment,stays,106
+foundation_garment,undergarment,106
+implement,stick,106
+conflict,revolt,106
+order,taxonomic_group,107
+Actinomycetales,animal_order,107
+animal_order,order,107
+abstraction,right,107
+access,right,107
+abstraction,concept,107
+offer,special,85
+message,offer,85
+lied,song,86
+filling,material,88
+50,large_integer,88
+job_action,work_to_rule,89
+West_Nile_encephalitis_virus,flavivirus,90
+animal_virus,flavivirus,90
+line,railway,97
+carrier,line,97
+pressure_unit,unit_of_measurement,90
+atm,pressure_unit,90
+status,terms,92
+disparagement,disrespect,113
+defamation,disparagement,113
+ambush,surprise_attack,108
+animal_material,animal_product,74
+animal_material,material,74
+metro,railway,97
+business,carrier,97
+growing,organic_process,98
+awareness,sense,98
+awareness,knowing,98
+advance,change_of_location,94
+informing,warning,112
+appendage,handle,113
+appendage,part,113
+anniversary,day,73
+calendar_day,day,73
+anniversary,birthday,73
+animal_skin,fell,74
+animal_product,animal_skin,74
+opposition,relation,118
+opposition,reverse,118
+benefit,sake,120
+benefit,good,120
+defamation,names,113
+input,signal,114
+planning,programming,110
+battle_of_Hastings,pitched_battle,112
+endowment,natural_ability,122
+endowment,hang,122
+ability,aptitude,122
+spectacles,sunglasses,122
+instrument,optical_instrument,122
+cognition,mind,145
+lunch,meal,146
+complex_number,real,146
+employee,worker,123
+clerk,employee,123
+block_vote,vote,124
+stuff,substance,124
+budget,fund,125
+visit,visiting,121
+exhibition_game,game,121
+aptitude,natural_ability,122
+basting,sewing_stitch,131
+sewing_stitch,stitch,131
+defect,glitch,132
+demand,request,133
+anticipation,hope,126
+expectation,feeling,126
+anticipation,expectation,126
+optical_instrument,spectacles,122
+attack,surprise_attack,108
+verbal_creation,writing,109
+creating_by_mental_acts,verbal_creation,109
+creating_by_mental_acts,creation,109
+breathing,eupnoea,110
+act,fiat,129
+act,legal_document,129
+sewing,stitch,131
+autopsy,examination,75
+bullet,projectile,76
+projectile,weapon,76
+mom,mother,77
+mother,parent,77
+formation,line,140
+removal,rinsing,141
+screen,surface,136
+blow,impact,84
+bang,blow,84
+attribute,space,79
+soil,till,80
+earth,soil,80
+earth,material,80
+increase,intensification,81
+exacerbation,intensification,81
+jazz,popular_music,60
+music_genre,popular_music,60
+scat,singing,60
+material,paper,60
+card,paper,60
+rate,speed,83
+contact,happening,84
+contact,impact,84
+artifact,cone,147
+floating,swimming,148
+artifact,block,144
+beneficiary,recipient,145
+education,university_extension,140
+arrangement,formation,140
+expressive_style,music_genre,60
+jazz,scat,60
+crunch,noise,179
+13,large_integer,180
+geological_formation,slope,181
+bank,slope,181
+disappointment,dissatisfaction,181
+discontentment,dissatisfaction,181
+disappointment,frustration,181
+act,production,176
+dead-man's_float,floating,148
+election,primary,150
+election,vote,150
+group_action,vote,150
+lawsuit,proceeding,152
+consumer,drinker,153
+drinker,drunk,153
+pollard,tree,179
+baccarat,card_game,158
+fault,nonaccomplishment,158
+headmastership,headship,159
+accomplishment,haymaking,159
+ablation,meniscectomy,156
+concoction,mix,156
+food,foodstuff,156
+concoction,foodstuff,156
+copy,written_record,137
+friend,pal,138
+hassle,perturbation,159
+activity,perturbation,159
+fractional_monetary_unit,monetary_unit,162
+fractional_monetary_unit,sen,162
+city,state_capital,163
+Charleston,state_capital,163
+change_of_state,wetting,61
+sparge,watering,61
+watering,wetting,61
+mercantile_establishment,store,62
+arm_exercise,pushup,63
+arm_exercise,exercise,63
+conversation,crossfire,174
+simpleton,stupid,164
+formalisation,systematization,49
+darling,lover,68
+chosen,darling,68
+duty,requirement,71
+crime,thuggery,72
+calendar_day,time_period,73
+freeze,phase_change,66
+night,time_period,67
+total,whole,173
+compartment,locker,52
+compartment,room,52
+organ,wing,46
+body_part,organ,46
+property,rental,47
+blunder,slip,48
+constructive_fraud,fraud,48
+making,production,176
+geographic_point,workplace,178
+destination,end,178
+vascular_plant,woody_plant,179
+tree,woody_plant,179
+increase,process,172
+accretion,backup,172
+accretion,increase,172
+relinquishment,renunciation,183
+giving_up,relinquishment,183
+fact,particular,187
+animal_disease,disease,208
+eats,fare,209
+fare,food,209
+pain,smart,211
+evidence,symptom,211
+appraisal,review,188
+resolve,trait,190
+goosebump,reflex,192
+desire,longing,181
+discontentment,longing,181
+apprehension,fear,181
+renunciation,resignation,183
+resignation,speech_act,183
+estate,real_property,194
+property,real_property,194
+entail,estate,194
+agent,vasoconstrictor,194
+coldness,vasoconstrictor,194
+decrease,discount,194
+fact,specific,187
+action,fetch,188
+building,house,167
+line_triple,triple,168
+day,tomorrow,169
+affect,feeling,194
+cooking,frying,195
+change_of_state,cooking,195
+Boyne,pitched_battle,195
+fraud,intrinsic_fraud,193
+road,thoroughfare,50
+street,thoroughfare,50
+interdepartmental_support,logistic_support,205
+day,time_period,205
+illumination,state,198
+illumination,lighting,198
+dancing,mambo,200
+acknowledgment,thanks,201
+closer,person,58
+false_pretence,misdemeanor,59
+crime,misdemeanor,59
+idolatry,worship,53
+gyneolatry,idolatry,53
+pause,wait,55
+destruction,termination,50
+destruction,vandalism,50
+month,time_period,202
+nihil_obstat,sanction,203
+beginning,start,204
+opening,space,204
+starting,turn,204
+logistic_support,support,205
+folk_dancing,ring_dance,32
+musical_composition,suite,32
+pain,symptom,211
+accruement,increase,211
+afternoon,day,205
+chart,profile,207
+chart,visual_communication,207
+manhunt,search,208
+indefinite_quantity,worth,208
+animal_disease,distemper,208
+capitulation,document,216
+choice,decision_making,233
+listing,organization,234
+inventory,listing,234
+inventory,stocktake,234
+dirge,keen,234
+dirge,song,234
+imaging,sonography,235
+news,reporting,218
+legal_document,license,220
+annuity,annuity_in_advance,220
+annuity,regular_payment,220
+continuance,repetition,212
+activity,continuance,212
+reiteration,repetition,212
+concern,matter,213
+ammunition,weaponry,220
+ammunition,shell,220
+document,report,220
+16,large_integer,220
+extremity,limit,216
+limit,reach,216
+breakage,change_of_integrity,218
+breakage,chipping,218
+administrative_unit,commission,222
+disorder,physical_condition,223
+geophagia,pica,223
+eating_disorder,pica,223
+disorder,eating_disorder,223
+reconstruction,repair,223
+annuity_in_advance,rent,220
+instrumentality,weaponry,220
+actor,extra,245
+entertainer,performer,245
+entertainer,person,245
+folly,trait,248
+frame,framework,242
+framework,supporting_structure,242
+decapitation,execution,243
+corporal_punishment,execution,243
+computer,website,226
+site,tract,226
+message,promotion,227
+endorsement,promotion,227
+astonishment,wonder,228
+injustice,wrong,245
+injustice,unrighteousness,245
+actor,performer,245
+cause,factor,233
+astonishment,feeling,228
+enrollee,person,229
+enrollee,student,229
+alert,readiness,230
+anastylosis,reassembly,223
+reassembly,reconstruction,223
+computer,machine,226
+imaging,pictorial_representation,235
+experiment,test,231
+experiment,inquiry,231
+time_of_life,years,232
+time_period,week,232
+minutes,written_record,232
+natural_process,stimulation,233
+activation,stimulation,233
+80,large_integer,35
+backpacking,carry,36
+dramatic_performance,performance,37
+cut,share,240
+structure,supporting_structure,242
+A-scan_ultrasonography,sonography,235
+entire,male_horse,235
+animal,male,235
+blockage,obstruction,42
+dutch_auction,selling,43
+ball_game,baseball,40
+field_game,outdoor_game,40
+ball_game,field_game,40
+baseball,no-hit_game,40
+person,traveler,40
+courier,traveler,40
+decline,decrease,239
+decrease,process,239
+guard,watchman,19
+adult,professional,20
+eye_movement,motion,41
+eye_movement,saccade,41
+obstruction,structure,42
+blockage,plug,42
+radical,revolutionist,244
+revolutionist,villa,244
+person,radical,244
+immorality,unrighteousness,245
+box,strongbox,238
+box,container,238
+body_part,small,238
+short,tract,238
+hell,region,275
+anticipatory_breach,breach_of_contract,277
+breach,breach_of_contract,277
+arousal,excitation,277
+chiller,excitation,277
+material,rock,272
+rock,shingling,272
+exercise,isometrics,273
+ill-usage,mistreatment,250
+lame,simpleton,250
+organism,somebody,251
+decrease,easing,251
+easing,liberalisation,251
+weather,wind,273
+examination,survey,274
+common,tract,275
+flit,motion,256
+hurry,urgency,257
+end,tip,263
+cronyism,discrimination,252
+blow,counterblow,253
+decision_making,reject,254
+embarrassment,shame,255
+feeling,shame,255
+male,male_horse,235
+beach,geological_formation,235
+family,unit,236
+safe,strongbox,238
+decoration,design,264
+design,emblem,264
+emblem,flag,264
+embarrassment,mortification,255
+inquiring,request,296
+pay,regular_payment,296
+gas,state_of_matter,285
+confirmation,information,286
+confirmation,documentation,286
+hose,tube,286
+airline,hose,286
+accomplishment,arrival,287
+deception,pretending,267
+falsification,wrongdoing,267
+comparing,examination,288
+besieging,blockade,291
+creating_from_raw_materials,recording,293
+lip_synchronization,recording,293
+creating_from_raw_materials,creation,293
+convert,person,295
+Naseby,town,271
+object,web,271
+head,leader,265
+Secretary_of_Housing_and_Urban_Development,secretary,265
+head,secretary,265
+movement,transfer,265
+regular_payment,salary,266
+deception,falsification,267
+chance,possibility,273
+being,possibility,273
+active,chemical_agent,273
+agent,chemical_agent,273
+breeze,wind,273
+fair,show,268
+categorization,grouping,271
+categorization,typology,271
+possibility,possible,304
+payment,penalty,305
+fine,penalty,305
+incentive,rational_motive,307
+idea,ideal,308
+cost,expense,300
+alteration,happening,300
+assets,funds,300
+drug,medicine,279
+foul,violation,279
+commodity,export,309
+region,unknown,309
+stage,time_period,310
+paper_route,path,311
+familiar,servant,312
+option,possibility,304
+examination,health_check,284
+chemical_phenomenon,state_of_matter,285
+artifact,duplicate,277
+incentive_stock_option,option,278
+indefinite_quantity,limit,278
+cutoff,limit,278
+medicine,prescription_drug,279
+prescription_drug,refill,279
+greeting,hello,287
+consequence,wages,288
+violation,wrongdoing,279
+foul,foul_ball,279
+badminton,court_game,280
+badminton,singles,280
+athletic_game,court_game,280
+clutches,grasping,283
+blood_feud,feud,21
+origin,point,23
+sorting,triage,303
+device,trick,296
+device,maneuver,296
+button,fastener,297
+strappado,torture,298
+highway,road,299
+payment,underpayment,25
+bowling,skittles,26
+bosie_ball,bowling,26
+bowling,throw,26
+educator,professional,20
+teacher,tutor,20
+educator,teacher,20
+conflict,feud,21
+attitude,cognition,347
+perception,seeing,347
+basic_cognitive_process,perception,347
+latest,news,350
+extortion,felony,352
+stand,support,29
+device,support,29
+animal,pet,25
+game,game_of_chance,302
+lottery,sweepstakes,302
+game_of_chance,lottery,302
+Secretary_of_War,secretaryship,356
+anti-takeover_defense,resistance,356
+couple,pair,346
+attitude,orientation,347
+orientation,view,347
+servant,worker,312
+higher_cognitive_process,linguistic_process,314
+reading,studying,314
+linguistic_process,reading,314
+collection,vegetation,314
+browse,vegetation,314
+scarf,stole,314
+garment,scarf,314
+increase,indefinite_quantity,315
+Secretary_of_Commerce_and_Labor,secretaryship,317
+gather,sewing,317
+ceremony,wedding,318
+password,secret,319
+information,secret,319
+cancel,musical_notation,322
+notation,writing,322
+musical_notation,notation,322
+rebate,refund,323
+crying,sobbing,323
+idea,impression,323
+admission,matric,325
+agitation,tailspin,326
+asset,resource,327
+aid,resource,327
+bypass,highway,299
+herb,simple,327
+herb,vascular_plant,327
+artistic_movement,van,329
+artistic_movement,movement,329
+daily,newspaper,331
+newspaper,press,331
+press,print_media,331
+magnitude,size,8
+cut,incision,3
+okay,sanction,2
+narration,telling,1
+informing,report,1
+narration,report,1
+imperative,mood,384
+activity,assist,353
+activity,dismantlement,373
+bacteria_genus,genus_Rhizobium,374
+course,refresher_course,374
+bacteria,pus-forming_bacteria,375
+difference,discrepancy,375
+funding,resource,375
+Ardennes_counteroffensive,pitched_battle,12
+change_of_integrity,opening,3
+hybridization,reciprocal_cross,376
+holder,owner,377
+holder,landowner,377
+landlord,landowner,377
+owner,person,377
+large_indefinite_quantity,pack,377
+depravity,immorality,378
+falsehood,prevarication,381
+falsehood,statement,381
+change,updating,382
+enterostomy,operation,383
+care,nurturance,383
+linguistic_relation,relation,384
+grammatical_relation,linguistic_relation,384
+grammatical_relation,mood,384
+degradation,subversion,7
+increase,raise,16
+amount,increase,16
+commerce,trade,16
+skinny-dip,swimming,17
+rectification,refining,18
+incision,valvotomy,3
+retaliation,return,93
+category,collection,93
+common_fraction,fraction,18
+common_fraction,half,18
+rational_number,real_number,18
+complex_number,real_number,18
+lookout,watchman,19
+defender,guard,19
+cyanobacteria,eubacteria,15
+Bunker_Hill,pitched_battle,16
+arrangement,ordering,371
+command,order,371
+decorativeness,finish,372
+herpes,herpes_simplex_virus,373
+animal_virus,herpes,373
+go-slow,job_action,373
+processing,refining,18
+fraction,rational_number,18
+act,recovery,354
+redemption,remission_of_sin,354
+recovery,rescue,354
+redemption,rescue,354
+assets,resource,375
+coat,jacket,375
+reflex,yawn,370
+action,saving,370

@@ -1,0 +1,130 @@
+# Experiment 6 - FROZEN class-concept specification.
+#
+# Built from published class names and predefined synonym sets ONLY. No dataset
+# example, classifier coefficient, validation score or test outcome was
+# inspected while writing or revising this file.
+#
+# Synsets are named explicitly rather than resolved by a first-sense rule, which
+# would map "rage" to fad.n.01 (an interest
+# followed with exaggerated zeal), "love" to beloved.n.01 (a beloved person),
+# "computer" to calculator.n.01 (an expert at calculation) and "diplomacy" to
+# delicacy.n.06 (subtly skillful handling of a situation). Each identifier below
+# was chosen against its WordNet definition.
+#
+# The AG News entries are OPERATIONAL CLASS SPECIFICATIONS. They do not claim
+# that WordNet holds one definitive sense for "World" or "Sci/Tech"; they are
+# frozen concept families, declared in advance, whose scores combine by a fixed
+# rule.
+
+specification_version: 1
+built_from: [published class names, predefined synonym sets, WordNet 3.0 synsets]
+inspected_dataset_examples: false
+inspected_classifier_coefficients: false
+inspected_validation_performance: false
+inspected_test_outcomes: false
+
+# How relation scores become a class-level dimension score, for every class and
+# every method identically.
+aggregation:
+  rule: mean_over_relations_of_per_dimension_score
+  detail: >
+    A class's concept family expands to WordNet relations (adjacent sense pairs)
+    reachable from its seed synsets under `relations`. Each method already emits
+    score[relation][dimension]; the class score for a dimension is the MEAN over
+    that class's relations. Mean, not sum, so a class with more relations does
+    not automatically win a larger score.
+  missing_relation: skipped and counted; never imputed
+  ties: broken by ascending dimension index, as in Experiments 3-5
+
+# WordNet accessor stems; the code appends 's' (hypernyms, hyponyms, ...).
+relations: [hypernym, hyponym, part_meronym, member_holonym, similar_to]
+
+selection:
+  dimensions_per_class: 8        # identical for every method and the control
+  polarity_rule: >
+    +1 if the class's seed words sit above the discovery-mean on that dimension,
+    -1 otherwise. Computed from DISCOVERY/TRAIN data only, frozen before any
+    intervention.
+  ambiguous_sense: >
+    A term whose intended synset is listed explicitly is used as listed. A term
+    with no listed synset is DROPPED and recorded, never silently resolved to a
+    first sense.
+  missing_sense: dropped and counted in the mappability report
+
+datasets:
+  emotion:
+    hf_id: dair-ai/emotion
+    configuration: split
+    label_order_source: official dataset label ordering
+    classes:
+      - canonical_name: sadness
+        label_index: 0
+        terms: [sadness, sorrow, unhappiness, grief]
+        synsets: [sadness.n.01, sorrow.n.01, unhappiness.n.01, grief.n.01]
+      - canonical_name: joy
+        label_index: 1
+        terms: [joy, happiness, delight, gladness]
+        synsets: [joy.n.01, happiness.n.01, delight.n.01, gladness.n.01]
+      - canonical_name: love
+        label_index: 2
+        terms: [love, affection, fondness, tenderness]
+        synsets: [love.n.01, affection.n.01, fondness.n.03, tenderness.n.02]
+      - canonical_name: anger
+        label_index: 3
+        terms: [anger, rage, fury, irritation]
+        synsets: [anger.n.01, rage.n.02, fury.n.01, irritation.n.03]
+      - canonical_name: fear
+        label_index: 4
+        terms: [fear, fright, anxiety, dread]
+        synsets: [fear.n.01, fright.n.01, anxiety.n.01, dread.n.01]
+      - canonical_name: surprise
+        label_index: 5
+        terms: [surprise, astonishment, amazement, wonder]
+        synsets: [surprise.n.01, astonishment.n.01, amazement.n.01, wonder.n.01]
+
+  ag_news:
+    hf_id: fancyzhx/ag_news
+    configuration: default
+    label_order_source: official dataset label ordering
+    note: >
+      World and Sci/Tech are broad editorial categories, not single WordNet
+      senses. Each is specified as a family of concepts combined by the fixed
+      aggregation rule above. This is an operational specification and is
+      reported as such.
+    classes:
+      - canonical_name: World
+        label_index: 0
+        concept_families:
+          - name: international_affairs
+            terms: [nation, government, diplomacy, politics]
+            synsets: [nation.n.02, government.n.01, diplomacy.n.01, politics.n.01]
+          - name: conflict
+            terms: [war, conflict, military]
+            synsets: [war.n.01, conflict.n.01, military.n.01]
+        family_combination: mean_over_families
+      - canonical_name: Sports
+        label_index: 1
+        concept_families:
+          - name: sport
+            terms: [sport, athletics, tournament, athlete]
+            synsets: [sport.n.01, athletics.n.02, tournament.n.01, athlete.n.01]
+        family_combination: mean_over_families
+      - canonical_name: Business
+        label_index: 2
+        concept_families:
+          - name: commerce
+            terms: [business, commerce, finance, economy, market]
+            synsets: [business.n.01, commerce.n.01, finance.n.01, economy.n.01,
+                      market.n.01]
+        family_combination: mean_over_families
+      - canonical_name: Sci/Tech
+        label_index: 3
+        concept_families:
+          - name: science
+            terms: [science, research, scientist]
+            synsets: [science.n.01, research.n.01, scientist.n.01]
+          - name: technology
+            terms: [technology, computer, software, engineering]
+            synsets: [technology.n.01, computer.n.01, software.n.01,
+                      engineering.n.02]
+        family_combination: mean_over_families

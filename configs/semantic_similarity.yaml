@@ -1,0 +1,55 @@
+# Task 4: semantic similarity via dimension tuning (paper Section 5.3, Table 4).
+#
+# For each sentence pair, every non-stopword token is compared with the sense
+# descriptors of the WeInterpret mapping (20 Newsgroups seed words); a token
+# flags the dimensions of every sense whose cosine similarity with it is at
+# least the threshold. The union of the two sentences' flagged dimensions is
+# boosted and the remaining coordinates are dampened before taking the cosine.
+# (b, d) is selected on the official development split by Spearman correlation;
+# the full test split is scored once. The null replaces the flagged set of each
+# pair by a random set of the same size and repeats the selection (1,000 draws).
+
+dataset:
+  hf_id: PhilipMay/stsb_multi_mt
+  revision: 3acaa3dd8c91649e0b8e627ffad891f059e47c8c
+  files: {dev: en/dev-00000-of-00001.parquet, test: en/test-00000-of-00001.parquet}
+  gold_scale: 5.0
+
+models:
+  multi-qa-mpnet-base-dot-v1: 17997f24dca0df1a4fed68894fb0e1e133e60482
+  all-mpnet-base-v2:          e8c3b32edf5434bc2275fc9bab85f82640a19130
+  all-MiniLM-L12-v2:          a50ef00143b4d5391434df20ae11632588ac25be
+  all-MiniLM-L6-v2:           1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+  paraphrase-MiniLM-L6-v2:    c9a2bfebc254878aee8c3aca9e6844d5bbb102d1
+  all-distilroberta-v1:       842eaed40bee4d61673a81c92d5689a8fed7a09f
+
+mapping:
+  dir: data/mappings/20NG
+  file: "peculiar_df_{model}_20NG.csv"
+
+flagging:
+  tokenizer: "re.findall(r'\\b\\w+\\b', text.lower())"
+  stopwords: data/stopwords/sts_stopwords.json
+  similarity_threshold: 0.7
+  combine: union of the two sentences' flagged dimensions
+
+grid:
+  boost: [1.0, 1.2, 1.5, 1.8, 2.0]
+  dampen: [0.5, 0.8, 1.0]
+
+selection:
+  split: dev
+  metric: spearman
+  tie_break: [identity_first, smallest_abs_boost_minus_1_plus_1_minus_dampen]
+
+"null":
+  construction: per pair, a uniformly random set of dimensions of the same size as the flagged set
+  n_draws: 1000
+  seed: sha256("table1_null", model, "20NG", draw)
+
+statistics:
+  bootstrap_resamples: 10000
+  bootstrap_unit: sentence pair, paired original vs tuned cosine
+  confidence_level: 0.95
+  null_p_value: "(1 + #draws with test delta >= observed) / (1 + n_draws), one-sided"
+  multiplicity: {family: "null p-values for Spearman, all 6 models", correction: holm, alpha: 0.05}

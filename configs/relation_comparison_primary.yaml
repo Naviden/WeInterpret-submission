@@ -1,0 +1,106 @@
+# Section 5.2, primary comparison (Table 1 and Table 2): WeInterpret against
+# SPINE's top-word interpretation and POLAR's antonym labels.
+#
+# Each base model is evaluated in three spaces: its native coordinates, its
+# SPINE representation and its POLAR representation. Relations are selected
+# independently of every method; within a base model and split, all spaces and
+# methods share the same relations, positive pairs and matched negative pairs.
+# Every method selects k dimensions per relation from discovery data only; the
+# held-out relation AUC scores the selected dimensions.
+
+research_question: weinterpret_versus_representation_specific_interpretations
+evidence_tier: publication_evidence
+dataset: wordnet-heldout-relations
+split: held_out
+
+primary_metric: held_out_relation_auc
+statistical_unit: relation
+top_level_replicate: seed
+
+# Candidate relations occur in at least `min_discovery_pairs` discovery pairs and
+# are tried in an order given by a hash of (split seed, relation).
+relation_selection: method_independent
+min_discovery_pairs: 30
+# A method without a score for a selected relation receives the matched random
+# selection for that relation (counted in each shard's metadata).
+missing_scores: matched_random
+
+embedding_models:
+  - all-mpnet-base-v2
+  - spine:all-mpnet-base-v2
+  - polar:all-mpnet-base-v2
+  - all-MiniLM-L6-v2
+  - spine:all-MiniLM-L6-v2
+  - polar:all-MiniLM-L6-v2
+
+transformed_spaces:
+  fit_vocabulary: data/fit_vocabulary/wordnet_nouns.json     # 97,204 WordNet nouns
+  spine: {hidden: 1000, rho: 0.15, lambda_asl: 1.0, lambda_psl: 1.0, epochs: 20, batch_size: 512,
+          learning_rate: 0.001, noise: 0.2, seed: 0}
+  polar: {n_axes: 500, selection: variance, seed: 0}
+
+# own_top_words: each dimension labelled by its 10 most active discovery words
+# (in signed spaces also its 10 least active); own_antonym_axes: each POLAR axis
+# labelled by its antonym pair. See src/evaluation/own_labels.py.
+own_labels:
+  top_n: 10
+  signed_poles: both
+
+sense_strategy: mfs
+cache_paths: true
+
+vocabulary: {n_words: 1000, pool_size: 5000, mode: random, seed: 42}
+discovery_fraction: 0.6
+
+weinterpret:
+  top_percent: 5.0
+  min_count: 100
+  normalization: rsca
+  top_threshold: 0.05          # delta; not used by this comparison (scores are RSCA values)
+  tie_tolerance: 1.0e-12
+
+max_relations: 25
+min_target_pairs: 3
+min_pairs_per_class: 10
+max_pairs_per_class: 60
+max_abs_pair_smd: 0.10
+min_eligible_relations: 10
+
+dims_per_relation: 2
+secondary_dims_per_relation: [1, 3]
+
+primary_methods:
+  - weinterpret_rsca
+  - own_top_words
+  - own_antonym_axes             # POLAR spaces only
+  - frequency_only
+  - mean_difference
+  - matched_random
+
+corpus: 20newsgroups
+corpus_window: document_level
+corpus_content_sha256: 66ac5979202d70007260c3163381816520a8a062c88cf673f5cb9c3537b9e2df
+enforce_structural_budget: true
+
+stability:
+  enabled: true
+  top_k: 5
+
+replication:
+  seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+statistics:
+  paired_test: wilcoxon
+  alternative: two-sided
+  confidence_level: 0.95
+  bootstrap_resamples: 10000
+
+# Eight prespecified comparisons (four per base model), one Bonferroni family:
+# intervals at 1 - 0.05/8 = 99.375%. Better / worse: interval above / below 0;
+# equivalent: interval within the margin; otherwise inconclusive.
+primary_family:
+  with_vs_without_spine:  weinterpret_rsca in SPINE space  minus  own_top_words in SPINE space
+  with_vs_without_polar:  weinterpret_rsca in POLAR space  minus  own_antonym_axes in POLAR space
+  head_to_head_spine:     weinterpret_rsca in native space minus  own_top_words in SPINE space
+  head_to_head_polar:     weinterpret_rsca in native space minus  own_antonym_axes in POLAR space
+equivalence_margin: 0.02

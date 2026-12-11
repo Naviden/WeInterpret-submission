@@ -1,0 +1,120 @@
+# Paper: appendix "Extension beyond Nouns". This design is kept as it was fixed before
+# running. Its experiment numbers are the authors' internal ones: 3 = relation recovery
+# with relations selected from WeInterpret's discovery mapping
+# (pos_extension/relation_comparison_nouns.yaml), 4 = mapping stability
+# (experiments/mapping_stability), 6 = class-concept mappability gate
+# (analysis/class_concept_mappability.py, configs/concepts/). Config file names
+# method_comparison*.yaml correspond to pos_extension/relation_comparison_*.yaml here.
+#
+# Experiment 7: does extending WeInterpret beyond WordNet NOUNS fix the gaps the
+# noun-only pipeline left?
+#
+# Frozen before any outcome below was computed.
+#
+# THE LIMITATION. Every vocabulary frame in Experiments 1-6 is WordNet noun
+# lemmas (src/data/vocabulary.py: wordnet_noun_lemmas), and the Experiment 6
+# class concepts are noun synsets. WordNet has hypernym hierarchies only for
+# nouns and verbs; adjectives and adverbs have none (the lowest common hypernym
+# of happy.a.01 and sad.a.01 is empty), so they could never produce a path.
+#
+# THE EXTENSION (src/senses/pos_extension.py). Non-noun words are bridged into
+# the noun hierarchy through WordNet's own links - adjective attributes and
+# derivational forms, adverb pertainyms, verb derivational forms as a fallback.
+# The sense strategy `mfs-posx` first tries exactly the original native sense
+# pairs in the original order, so every pair the original connects is connected
+# identically (tested), and only then tries pairs involving a bridged sense.
+
+experiment: pos_extension
+experiment_number: 7
+frozen_before_running: true
+
+arms:
+  N_nouns:                           # control: the pipeline as in Experiments 3, 4, 6
+    sense_strategy: mfs
+    frame: wordnet_noun_lemmas
+    concept_anchors: noun synset lemmas and relation-expanded names (Exp 6 policy)
+  X_pos_extended:                    # treatment
+    sense_strategy: mfs-posx
+    frame: pos_extended_lemmas
+    concept_anchors: >
+      Exp 6 policy plus a tier of derived non-noun forms of the declared synsets
+      (derivational forms and attribute adjectives), inserted after the synset
+      lemmas; antonym pairs among them resolved by WordNet links only
+      (src/data/concept_vocabulary.py: derived_non_noun_forms)
+
+# Frames. The extended frame uses the noun frame's own rule per part of speech:
+# the first `quota` unique lemmas in wordnet.all_synsets(pos) order not already
+# taken, restricted to lemmas that can enter a path. Frame SIZE and SAMPLE SIZE
+# are identical between arms; only part-of-speech composition differs.
+frames:
+  stability_and_gate:                # Experiments 4 and 6, 2,000 lemmas each
+    N_sha256: 5884d8e504a9c1cfbe788d5d47e5d68b91e48d98f297ad0bbe84469fe7ae825c
+    X_composition: {n: 1000, v: 500, a: 400, r: 100}
+    X_sha256: 88dcb34f384b027f6502350ccdfe69fd68956a506bc58ea7e5895efa11db3b7d
+  method_comparison:                 # Experiment 3, 5,000-lemma pool
+    N: wordnet_noun_lemmas(5000)
+    X_composition: {n: 2500, v: 1250, a: 1000, r: 250}
+    X_sha256: 512270b8c013656db6d2c527d0a3090ee79db92848dd2f7f1c27a039ac5287b1
+
+# Both arms are RUN under the current code. No earlier result is reused, so no
+# comparison depends on a code-version difference.
+parts:
+  A_concept_coverage:
+    question: does the extended frame contain more of the downstream class concepts?
+    measure: >
+      share of each Experiment 6 class's concept names present in the frame, for
+      (i) the noun concept names used in Experiment 6 and (ii) those names plus
+      the derived non-noun forms
+    inference: none - deterministic counts, reported per class
+  B_mapping_stability:               # PRIMARY
+    protocol: Experiment 4, primary condition only (500 words, 20 replicate pairs, both models)
+    configs: [pos_extension/mapping_stability_nouns.yaml, pos_extension/mapping_stability_posx.yaml]
+    outcome: WeInterpret chance-corrected top-2 agreement per replicate pair
+    estimand: mean(X) - mean(N) per model
+    interval: percentile bootstrap, replicates resampled independently within each arm, 10,000
+    test: Mann-Whitney U, two-sided, Holm across the two models
+    secondary:
+      - WeInterpret minus frequency_only agreement, paired per replicate, per arm, and its X-N difference
+      - k = 1 and k = 3
+      - relations shared per replicate, and the share of relations touching a non-noun word
+    excluded: >
+      matched_random cells; the analytic chance correction is the control, as in
+      Experiment 4
+  C_method_comparison:
+    protocol: Experiment 3 (held-out relation AUC, 5 seeds, both models, 20 Newsgroups corpus)
+    configs: [method_comparison.yaml, pos_extension/method_comparison_posx.yaml]
+    outcome: AUC(WeInterpret) - AUC(baseline), paired within relation, equal seed weighting
+    interval: hierarchical bootstrap (seeds, then relations), as in Experiment 3
+    arm_difference: difference of seed-mean estimands, bootstrap over seeds
+    role: SECONDARY - five seeds give low power for an arm-by-method contrast
+  D_mappability_gate:
+    protocol: Experiment 6 mappability gate, thresholds UNCHANGED (configs/concepts/mappability_gate.yaml)
+    outcome: classes passing per model and dataset; dataset rules as in Experiment 6
+    control_reproduction: >
+      the N arm must reproduce the committed Experiment 6 pass pattern exactly;
+      if it does not, the comparison is reported as invalid, not repaired
+    expected_N_pass:
+      all-mpnet-base-v2: {emotion: [fear, joy], ag_news: [Business, Sci/Tech]}
+      all-MiniLM-L6-v2:  {emotion: [sadness], ag_news: [Business]}
+    stops_at_gate: >
+      No classifier is trained and no intervention run. A gate that passes makes
+      a downstream experiment possible; it is not itself downstream evidence.
+
+# Interpretation, fixed in advance.
+decision_rules:
+  coverage_resolved: every emotion class has non-zero coverage in X (joy and anger are 0% in N)
+  stability_not_harmed: lower 95% bound of X - N agreement > -0.05 on both models
+  stability_improved: lower 95% bound of X - N agreement > 0 on both models
+  mappability_improved: X passes more classes than N in total over both models and datasets
+  scope_failure_resolved: >
+    emotion passes all six classes on at least one model, or AG News passes at
+    least three on at least one model
+  method_advantage: >
+    only a Holm-significant WeInterpret > frequency_only estimand within X
+    supports "the extension makes WeInterpret better than frequency counting"
+
+known_limitations:
+  - The extended frame fixes one composition (50/25/20/5% n/v/a/r). It is not a sample of English.
+  - "fear gains the anchor `fearless`: WordNet does not record fearful/fearless as antonyms, so the frozen rule keeps it. Not patched by hand."
+  - Bridged words enter paths through a related noun sense, so a relation's endpoint can be an adjective standing for a noun concept.
+  - Stability for Part D is conditional on fixed anchors, as in Experiment 6.

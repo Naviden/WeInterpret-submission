@@ -1,0 +1,245 @@
+level_0,level_1,flagged_columns
+computer_network,net,"24, 30, 86"
+car,convertible,"12, 19, 85"
+cholesterol,sterol,"44, 89"
+greeting,hi,"51, 58"
+natural_object,rock,"42, 50"
+graphics,visual_communication,"14, 33"
+alcohol,sterol,"44, 89"
+alcohol,liquid,"44, 89"
+association,organization,"12, 39"
+association,league,"12, 39"
+innings,turn,"9, 61"
+activity,turn,"9, 61"
+bike,motor_vehicle,"8, 58"
+acknowledgment,greeting,"51, 58"
+rock,tor,"42, 50"
+dose,medicine,"23, 74"
+adjudicator,person,"25, 98"
+official,umpire,"25, 98"
+duplicator,fax,"52, 93"
+loss,transferred_property,"24, 80"
+adjudicator,official,"25, 98"
+apparatus,equipment,"52, 93"
+apparatus,duplicator,"52, 93"
+annual,plant,69
+chi,energy,65
+force,military,70
+material,particulate,62
+breast,external_body_part,63
+military_vehicle,tank,64
+good_health,physical_condition,65
+energy,good_health,65
+large_indefinite_quantity,mint,66
+evolution,process,65
+head,secretary,68
+indefinite_quantity,large_indefinite_quantity,66
+bird,vertebrate,67
+force,military_service,70
+dust,particulate,62
+domestic_fowl,gallinaceous_bird,67
+domestic_fowl,turkey,67
+mission,nongovernmental_organization,67
+nongovernmental_organization,organization,67
+army,military_service,70
+bird,gallinaceous_bird,67
+mac,raincoat,54
+personal_property,property,62
+dealer,merchant,57
+contest,playoff,55
+husk,sheath,55
+covering,natural_object,55
+cod,husk,55
+covering,sheath,55
+drive,propulsion,55
+comp,examination,56
+letter,mu,56
+fat-soluble_vitamin,vitamin,56
+retinol,vitamin_A,56
+fat-soluble_vitamin,vitamin_A,56
+motor_vehicle,motorcycle,58
+effects,personal_property,62
+fungus,organism,59
+candida,fungus,59
+American,inhabitant,59
+American,wolverine,59
+spirit,spiritual_being,59
+evil_spirit,spirit,59
+evil_spirit,hobgoblin,59
+concept,part,60
+inning,part,60
+aid,boost,71
+force,propulsion,55
+activity,aid,71
+component,hardware,1
+air,gas,72
+gm,metric_weight_unit,73
+device,indicator,87
+adult,host,88
+measure,volume,88
+direction,message,89
+direction,rule,89
+canon,rule,89
+corporate_executive,president,90
+corporate_executive,executive,90
+administrator,executive,90
+discharge,explosion,91
+electronic_equipment,modem,92
+acrobatic_stunt,stunt,93
+feat,stunt,93
+acrobatic_stunt,split,93
+buy,purchase,94
+acquisition,transferred_property,94
+inquiry,probe,95
+God,Godhead,96
+Son,christ,96
+Son,hypostasis,96
+Godhead,hypostasis,96
+Jew,person,96
+Jew,christ,96
+design,emblem,97
+colors,flag,97
+emblem,flag,97
+auto,motor_vehicle,99
+cursor,indicator,87
+belief,opinion,86
+order,peace,86
+eager_beaver,gopher,80
+cult,religion,75
+coat,overgarment,54
+batch,collection,76
+band,strip,77
+band,hoop,77
+hoop,tire,77
+ligament,wire,77
+attachment,ligament,77
+attachment,connection,77
+connection,instrumentality,77
+gamma,letter,78
+ballplayer,batter,79
+actor,eager_beaver,80
+order,state,86
+actor,person,80
+design,motif,81
+speech,words,82
+gay,person,83
+legal_status,status,83
+legal_status,marital_status,83
+marital_status,marriage,83
+homosexual,person,83
+leaven,substance,84
+leaven,yeast,84
+commerce,commercial_enterprise,84
+commercial_enterprise,shipping,84
+coat,raincoat,54
+privacy,reclusiveness,51
+garment,overgarment,54
+national,person,17
+100,large_integer,11
+advocate,person,13
+supporter,voucher,13
+advocate,supporter,13
+penalty,social_control,13
+communication,display,14
+display,viewing,14
+depression,psychological_state,15
+18,large_integer,15
+mouse,rodent,16
+placental,rodent,16
+natural_process,process,17
+slope,upgrade,10
+chemical_process,natural_process,17
+chemical_process,reaction,17
+natural_object,universe,18
+attribute,space,18
+graphic_art,painting,19
+monochrome,painting,19
+art,graphic_art,19
+shifter,stagehand,20
+employee,stagehand,20
+font,type,21
+character,type,21
+rate,rpm,11
+geological_formation,slope,10
+clothing,garment,54
+experiment,inquiry,5
+memory,memory_device,1
+memory,volatile_storage,1
+ram,volatile_storage,1
+foreign_policy,interference,2
+argumentation,reasoning,2
+reasoning,thinking,2
+argumentation,policy,2
+foreign_policy,policy,2
+prayer,worship,3
+activity,worship,3
+pat,sound,4
+experiment,test,5
+assault,battle,10
+lipid,oil,6
+commodity,export,6
+unit_of_measurement,volume_unit,7
+metric_capacity_unit,volume_unit,7
+metric_capacity_unit,ml,7
+organization,polity,7
+government,polity,7
+mariner,sailor,7
+sailor,skilled_worker,7
+attempt,batting,9
+battle,military_action,10
+field_game,hockey,22
+sin,unrighteousness,23
+chromium,metallic_element,24
+danger,risk,49
+medical_science,medicine,44
+button,fastener,45
+religious,religious_person,46
+person,religious_person,46
+area,enclosure,47
+cage,enclosure,47
+compound,whole,48
+placental,primate,49
+hominid,primate,49
+hominid,human,49
+goal,objective,49
+aloneness,reclusiveness,51
+room,seats,26
+attribute,trait,51
+nature,trait,51
+disposition,nature,51
+aloneness,disposition,51
+hardware,memory,1
+clutch,grasping,51
+goalie,soccer_player,53
+athlete,soccer_player,53
+fabric,macintosh,54
+shareware,software,54
+clothing,covering,54
+device,key,43
+mercantile_establishment,store,41
+mercantile_establishment,place_of_business,41
+metric_linear_unit,mm,40
+position,room,26
+distance,mileage,27
+collection,law,28
+band,social_group,29
+hindrance,prevention,29
+act,hindrance,29
+coating,covering,30
+coating,paint,30
+dramatic_composition,play,31
+dramatic_composition,writing,31
+point,topographic_point,32
+holy,topographic_point,32
+mo,time,33
+time,time_period,33
+broadcasting,radio,34
+educator,professional,35
+academician,educator,35
+academician,professor,35
+drop,small_indefinite_quantity,36
+drop,tear,36
+ethnic,person,37
+container,cup,38
+mph,rate,40
+meaning,moral,100
