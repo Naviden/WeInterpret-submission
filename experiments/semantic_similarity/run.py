@@ -1,4 +1,4 @@
-"""Task 4: STS-B under dimension tuning (Section 5.3, Table 4).
+"""Task 4: STS-B under dimension tuning (Section 5.5, Table 6).
 
 Flags, for each sentence pair, the dimensions associated with its words through
 the WeInterpret mapping, boosts them and dampens the rest, and correlates the

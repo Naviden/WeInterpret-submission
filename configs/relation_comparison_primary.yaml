@@ -95,7 +95,7 @@ statistics:
   confidence_level: 0.95
   bootstrap_resamples: 10000
 
-# Eight prespecified comparisons (four per base model), one Bonferroni family:
+# Eight primary comparisons (four per base model), one Bonferroni family:
 # intervals at 1 - 0.05/8 = 99.375%. Better / worse: interval above / below 0;
 # equivalent: interval within the margin; otherwise inconclusive.
 primary_family:

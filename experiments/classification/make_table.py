@@ -1,7 +1,7 @@
-"""Tables 3 and 6: classification changes from the per-cell results.
+"""Tables 5 and 10: classification changes from the per-cell results.
 
 Applies Holm's correction over the 31 null p-values for macro-F1 and prints the
-full table (Table 6) as text; with --tex, writes it as LaTeX.
+full table (Table 10) as text; with --tex, writes it as LaTeX.
 
     python -m experiments.classification.make_table [--tex tables/classification.tex]
 """

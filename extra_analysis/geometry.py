@@ -1,4 +1,4 @@
-"""Rebuild Table 3 query statistics from frozen numerical inputs, without training."""
+"""Rebuild Table 4 query statistics from frozen numerical inputs, without training."""
 import argparse
 import csv
 import gzip

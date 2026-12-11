@@ -1,8 +1,8 @@
-"""Appendix A, Table 5: senses, senses per dimension and dimension coverage.
+"""Appendix A, Table 7: senses, senses per dimension and dimension coverage.
 
 For each ablation mapping: the number of distinct senses (relation endpoints),
 the mean number of senses per annotated dimension, and the number of annotated
-dimensions; Table 5 averages these over the three seed-word datasets, and
+dimensions; Table 7 averages these over the three seed-word datasets, and
 coverage is the share of the model's coordinates that receive an annotation.
 
     python scripts/ablation/summarize.py [--mappings results/ablation/mappings]

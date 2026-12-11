@@ -1,4 +1,5 @@
-# Task 3: classification via dimension tuning (paper Section 5.3, Table 3 and Table 6).
+# Task 3: classification via dimension tuning (§5.5, Tables 5 and 10).
+# Historical RNG tag "table2_null" below is part of the original random seed.
 #
 # For every (dataset, model) cell: embed the first 3,000 training texts, boost the
 # coordinates whose WeInterpret sense words occur in a text and dampen the others,

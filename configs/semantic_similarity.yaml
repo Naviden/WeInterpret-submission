@@ -1,4 +1,5 @@
-# Task 4: semantic similarity via dimension tuning (paper Section 5.3, Table 4).
+# Task 4: semantic similarity via dimension tuning (§5.5, Table 6).
+# Historical RNG tag "table1_null" below is part of the original random seed.
 #
 # For each sentence pair, every non-stopword token is compared with the sense
 # descriptors of the WeInterpret mapping (20 Newsgroups seed words); a token

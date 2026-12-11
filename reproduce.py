@@ -2,17 +2,20 @@
 """Reproduce the numeric JDSA table bodies from public aggregate evidence, offline.
 
 python reproduce.py --table all
-python reproduce.py --table 8 --json
-Only Tables 1, 2 and 8 require NumPy. All inputs are local, read-only JSON.
+python reproduce.py --table 3 --json
+Tables 1, 2, 3, 9 and 11 use NumPy. Inputs are bundled; no network or retraining.
 """
 import argparse
 from collections import defaultdict
 from functools import lru_cache
 import hashlib
 import json
-import math
 from pathlib import Path
 from statistics import mean
+import sys
+
+if __name__ == '__main__':
+    sys.dont_write_bytecode = True
 
 ROOT=Path(__file__).resolve().parent
 EVIDENCE_SHA='e763d232449e7173baada35c873d74f3d1c3bee36496c291bf4c0a239537821e'
@@ -20,16 +23,19 @@ MODELS=('all-mpnet-base-v2','all-MiniLM-L6-v2')
 WIDTHS={'all-MiniLM-L12-v2':384,'all-MiniLM-L6-v2':384,'all-distilroberta-v1':768,
         'all-mpnet-base-v2':768,'fasttext':300,'glove':100,'multi-qa-mpnet-base-dot-v1':768,
         'paraphrase-MiniLM-L6-v2':384,'roberta-base-emotion':768,'word2vec':300}
-TABLES=('1','2','4','5','6','7','8','9','human')
+TABLES=tuple(str(n) for n in range(1,12))+('human',)
 LABELS={
     '1':'Interpretation comparisons, paired AUC difference; Bonferroni 99.375% CI (8 tests)',
     '2':'WeInterpret minus matched random, paired AUC difference; post hoc Bonferroni 99.167% CI (6 tests)',
-    '4':'Classification test performance changes (percentage points); original archived runs',
-    '5':'STS-B after validation selection; stored paired 95% CIs and one-sided null p, recomputed Holm',
-    '6':'Cumulative ablation: equal-weight means of 20NG, Emotion, SMS Spam; coverage is percent of all dimensions',
-    '7':'Native held-out relation AUC at two coordinates: mean of ten split means',
-    '8':'Noun-only (N) versus POS extension (X): stability, paired relation recovery, mappable classes',
-    '9':'Full classification table (original archived runs); stored 95% CIs and one-sided null p, recomputed Holm',
+    '3':'Specificity of released coordinate–label assignments; paired AUC difference, 97.5% crossed-bootstrap intervals',
+    '4':'Cosine neighbours before and after transformation; 5,000 queries per encoder and transform',
+    '5':'Classification test performance changes (percentage points); original archived runs',
+    '6':'STS-B after validation selection; stored paired 95% CIs and one-sided null p, recomputed Holm',
+    '7':'Cumulative ablation: equal-weight means of 20NG, Emotion, SMS Spam; coverage is percent of all dimensions',
+    '8':'Native held-out relation AUC at two coordinates: mean of ten split means',
+    '9':'Noun-only (N) versus POS extension (X): stability, paired relation recovery, mappable classes',
+    '10':'Full classification table (original archived runs); stored 95% CIs and one-sided null p, recomputed Holm',
+    '11':'Coordinate specificity of rebuilt RSCA and raw counts; paired AUC difference, unadjusted 95% crossed-bootstrap intervals',
     'human':'Historical intruder accuracy on 30 selected lists: published aggregate counts only',
 }
 def evidence():
@@ -146,11 +152,17 @@ def pos(z):
 
 def records(z,i):
     if i in ('1','2'):return relation(z,i)
-    if i in ('4','9'):return classification(z,i=='9')
-    if i=='5':return stsb(z)
-    if i=='6':return ablation(z)
-    if i=='7':return grid(z)
-    if i=='8':return pos(z)
+    if i in ('3','11'):
+        from coordinate_specificity.reproduce import table_rows
+        return table_rows(i)
+    if i=='4':
+        from extra_analysis.reproduce import geometry_rows
+        return geometry_rows()
+    if i in ('5','10'):return classification(z,i=='10')
+    if i=='6':return stsb(z)
+    if i=='7':return ablation(z)
+    if i=='8':return grid(z)
+    if i=='9':return pos(z)
     if i=='human':
         h=z['human'];assert h['n_responses']==h['n_lists']*h['n_participants']
         return [dict(correct=h['n_correct'],responses=h['n_responses'],accuracy_percent=100*h['n_correct']/h['n_responses'])]
@@ -162,7 +174,11 @@ def cell(v,dec):
     return '—' if v is None else str(v)
 
 def main():
-    a=argparse.ArgumentParser(description=__doc__);a.add_argument('--table',choices=('all',*TABLES),default='all')
+    a=argparse.ArgumentParser(description=__doc__)
+    group=a.add_mutually_exclusive_group()
+    group.add_argument('--table',choices=('all',*TABLES),default='all')
+    group.add_argument('--all',dest='table',action='store_const',const='all',default=argparse.SUPPRESS,
+                       help='show all manuscript tables and the historical human summary (default)')
     a.add_argument('--json',action='store_true',help='emit machine-readable full-precision values on stdout')
     args=a.parse_args();z=evidence();out={t:list(records(z,t)) for t in (TABLES if args.table=='all' else [args.table])}
     if args.json:print(json.dumps(out,indent=2,allow_nan=False));return
@@ -172,8 +188,9 @@ def main():
         for row in rows:
             if tuple(row)!=header:header=tuple(row);print(' | '.join(header))
             print(' | '.join(cell(v,3 if k in ('p','p_holm','p_spearman') else
-                2 if t in ('4','9','human') else 1 if t=='6' else 4 if t=='5' and k!='untuned_spearman' else 3) for k,v in row.items()))
-    if not args.json and any(t in out for t in ('4','9')):
+                2 if t in ('5','10','human') else 1 if t=='7' or (t=='4' and k=='retention10_pct') else
+                4 if t in ('3','11') or (t=='6' and k!='untuned_spearman') else 3) for k,v in row.items()))
+    if not args.json and any(t in out for t in ('5','10')):
         print("\nBanking77/MultiQA displays the original archived cell, not a confirmed independent rerun; see DATA_NOTICES.md.")
 
 if __name__=='__main__':main()

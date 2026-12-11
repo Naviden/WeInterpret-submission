@@ -27,7 +27,8 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def geometry(queries):
+def geometry_rows(queries=HERE/'geometry_queries.csv.gz'):
+    """Recompute the four Table 4 rows from per-query counts and correlations."""
     with (HERE/'geometry_expected.csv').open() as f:
         ref={(r['model'],r['space']):r for r in csv.DictReader(f)}
     grouped=defaultdict(list)
@@ -38,15 +39,25 @@ def geometry(queries):
             must(all(0<=i<=k for i,k in zip(inter,(10,25,50))) and -1<=corr<=1,'invalid geometry row')
             grouped[r['encoder'],r['space']].append((inter[0]/10,*[i/(2*k-i) for i,k in zip(inter,(10,25,50))],corr))
     must(set(grouped)==set(ref)==set(TABLE),'missing geometry groups')
-    print('Table 3: encoder, transform, R10 (%), J10, J25, J50, mean rank correlation')
-    for key,rs in grouped.items():
+    rows=[]
+    for key in TABLE:
+        rs=grouped[key]
         must(len(rs)==5000==int(ref[key]['n_words']),'expected exactly 5000 queries per row')
         vals=list(map(stats.fmean,zip(*rs)))
         for i,col in enumerate(('recall_k10','jaccard_k10','jaccard_k25','jaccard_k50','cosine_rank_spearman')):
             must(abs(vals[i]-float(ref[key][col]))<1e-10,'geometry mismatch vs original full-precision aggregate')
         disp=[f'{100*vals[0]:.1f}',*[f'{x:.3f}'.lstrip('0') for x in vals[1:]]]
         must(tuple(disp)==TABLE[key],'geometry mismatch vs manuscript')
-        print(' ',*key,*disp)
+        rows.append(dict(encoder=key[0],space=key[1],retention10_pct=100*vals[0],
+                         jaccard10=vals[1],jaccard25=vals[2],jaccard50=vals[3],mean_spearman=vals[4]))
+    return rows
+
+
+def geometry(queries):
+    print('Table 4: encoder, transform, R10 (%), J10, J25, J50, mean rank correlation')
+    for row in geometry_rows(queries):
+        print(' ',row['encoder'],row['space'],f"{row['retention10_pct']:.1f}",
+              *(f'{row[k]:.3f}' for k in ('jaccard10','jaccard25','jaccard50','mean_spearman')))
 
 
 def coverage(repo):
@@ -115,5 +126,8 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--repo',type=Path,help='review package root containing data/mappings (recommended for full recount)')
     p.add_argument('--queries',type=Path,default=HERE/'geometry_queries.csv.gz')
+    p.add_argument('--diagnostics-only',action='store_true',help='skip Table 4 if already checked via reproduce.py --table all')
     args=p.parse_args()
-    geometry(args.queries); coverage(args.repo); rotations(); cases()
+    if not args.diagnostics_only:
+        geometry(args.queries)
+    coverage(args.repo); rotations(); cases()

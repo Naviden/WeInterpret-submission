@@ -1,4 +1,4 @@
-"""Task 3: classification via dimension tuning (Section 5.3, Tables 3 and 6).
+"""Task 3: classification via dimension tuning (Section 5.5, Tables 5 and 10).
 
 For each (dataset, model) cell the runner embeds the texts, marks for each text
 the coordinates whose WeInterpret sense words it contains, multiplies marked

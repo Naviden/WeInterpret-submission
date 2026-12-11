@@ -7,7 +7,7 @@ half of the ten splits). Differences are held-out relation AUC at k = 2, paired
 within (split, relation); intervals are hierarchical percentile bootstraps
 (10,000 resamples; splits, then relations within each drawn split).
 
-* Table 1: the eight prespecified comparisons, Bonferroni-adjusted to 99.375%.
+* Table 1: the eight primary comparisons, Bonferroni-adjusted to 99.375%.
 * Table 2: WeInterpret minus matched random selection in each space; a post hoc
   Bonferroni correction over these six cells gives 99.167% intervals.
 * Text: antonym-label coverage, antonym labels minus random selection (95%), and

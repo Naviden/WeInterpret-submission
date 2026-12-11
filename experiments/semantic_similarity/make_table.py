@@ -1,4 +1,4 @@
-"""Table 4: STS-B changes from the per-model results, with Holm's correction over
+"""Table 6: STS-B changes from the per-model results, with Holm's correction over
 the six null p-values for Spearman.
 
     python -m experiments.semantic_similarity.make_table
